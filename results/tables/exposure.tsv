@@ -20,3 +20,12 @@ paper_id	method_or_resource	route	unit	N	confirmed	unknown	refuted	structural_ze
 07	DoRothEA	A	experiment	130	0	14	116	0	own study PMID cited for same TF in 3; 11 without PMID	results/tables/p07_b1_pmid_overlap.tsv	0.0	0.1076923076923077	0.8923076923076924
 07	DoRothEA	C	experiment	130	0	0	0	130	no fitting on B1 expression (inferred evidence from GTEx)	docs/audits/07.md	0.0	0.0	1.0
 08	DoRothEA	C	experiment	92	0	0	0	92	fixed prior	docs/audits/08.md	0.0	0.0	1.0
+01	pySCENIC	A	perturbation	174	0	0	0	174	de novo GRN; cisTarget motif rankings are not derived from perturbation experiments	docs/audits/01.md	0.0	0.0	1.0
+01	pySCENIC	B	perturbation	174	0	0	0	174	de novo GRN; no perturbation-derived prior	docs/audits/01.md	0.0	0.0	1.0
+01	PISCES	A	perturbation	174	0	0	0	174	de novo ARACNe network; no external prior	docs/audits/01.md	0.0	0.0	1.0
+01	PISCES	B	perturbation	174	0	0	0	174	de novo ARACNe network; no external prior	docs/audits/01.md	0.0	0.0	1.0
+01	hdWGCNA	A	perturbation	174	0	0	0	174	co-expression modules; no external prior	docs/audits/01.md	0.0	0.0	1.0
+01	hdWGCNA	B	perturbation	174	0	0	0	174	co-expression modules; no external prior	docs/audits/01.md	0.0	0.0	1.0
+01	scMINER	A	perturbation	174	0	0	0	174	de novo SJARACNe network; no external prior	docs/audits/01.md	0.0	0.0	1.0
+01	scMINER	B	perturbation	174	0	0	0	174	de novo SJARACNe network; no external prior	docs/audits/01.md	0.0	0.0	1.0
+01	scRegulate	A	perturbation	174	0	33	141	0	CollecTRI prior (same PMID check as decoupleR)	results/tables/p01_collectri_pmid_overlap.tsv	0.0	0.1896551724137931	0.8103448275862069
