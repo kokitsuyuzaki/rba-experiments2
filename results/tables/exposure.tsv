@@ -1,2 +1,22 @@
-paper_id	setting	route	unit	N	confirmed	unknown_same_study	unknown_other	refuted	lower	upper	tracked	note
-02	CollecTRI x KnockTF388	A	experiment	388	0	28	360	0	0.0	1.0	0.0	28/388 experiments: own PMID cited for >=1 CollecTRI edge of the same TF (same_study_contrast_unclear). Remaining experiments: no PMID match, but text-mined/curated evidence from the same contrast is not excluded -> unknown. Bounds therefore [0,1] until sentence-level verification.
+paper_id	method_or_resource	route	unit	N	confirmed	unknown	refuted	structural_zero	evidence	source	lower	upper	tracked
+01	pySCENIC	C	perturbation	174	174	0	0	0	GRN (GRNBoost2+cisTarget) fit on all cells of each evaluation dataset (methord/scenic/scenic.py)	docs/audits/01.md	1.0	1.0	1.0
+01	PISCES	C	perturbation	174	174	0	0	0	ARACNe network built on the evaluation dataset (methord/pisces)	docs/audits/01.md	1.0	1.0	1.0
+01	hdWGCNA	C	perturbation	174	174	0	0	0	co-expression modules fit on the evaluation dataset	docs/audits/01.md	1.0	1.0	1.0
+01	scMINER	C	perturbation	174	174	0	0	0	SJARACNe network fit on the evaluation dataset	docs/audits/01.md	1.0	1.0	1.0
+01	TIGER	C	perturbation	174	174	0	0	0	prior weights adapted on the evaluation matrix	docs/audits/01.md	1.0	1.0	1.0
+01	metaTF	C	perturbation	174	174	0	0	0	PIDC/PUIC GRN inferred on all evaluation cells, merged with prior (metaTF_Merge.R)	docs/audits/01.md	1.0	1.0	1.0
+01	scRegulate	C	perturbation	174	174	0	0	0	prior adapted (VAE) on the evaluation cells	docs/audits/01.md	1.0	1.0	1.0
+01	decoupleR	C	perturbation	174	0	0	0	174	fixed CollecTRI prior, no fitting on evaluation cells	docs/audits/01.md	0.0	0.0	1.0
+01	decoupleR	A	perturbation	174	0	33	141	0	evaluation study PMIDs (GEO) never cited in CollecTRI; PRJNA831566 (33) has no PMID	results/tables/p01_collectri_pmid_overlap.tsv	0.0	0.1896551724137931	0.8103448275862069
+01	metaTF	A	perturbation	174	0	174	0	0	prior includes KnockTF v1 DEG targets; v1 table not obtained (KnockTF 2.0 proxy: 0 shared accessions)	docs/audits/01.md	0.0	1.0	0.0
+01	metaTF	B	perturbation	174	0	174	0	0	KnockTF v1 same-TF knockdowns in prior; v1 not obtained (KnockTF 2.0 proxy: same TF 87/174)	results/tables/p01_knocktf_presence.tsv	0.0	1.0	0.0
+02	CollecTRI	A	experiment	388	0	388	0	0	28 experiments' PMIDs cited for same TF (same study, contrast unclear); text-mined evidence from same contrast not excluded for others	docs/audits/02.md	0.0	1.0	0.0
+02	CollecTRI	C	experiment	388	0	0	0	388	fixed prior; signs set by rule, no fitting on KnockTF expression	docs/audits/02.md	0.0	0.0	1.0
+03	SCENIC	C	dataset	3	3	0	0	0	regulons inferred per evaluation dataset (output/in_vitro_benchmark/scenic/<dataset>)	docs/audits/03.md	1.0	1.0	1.0
+03	DoRothEA	A	dataset	3	0	0	2	1	Dixit PMID not cited (2 Perturb-seq sets); Ryan CRISPRi published after DoRothEA build	docs/audits/03.md	0.0	0.0	1.0
+03	DoRothEA	C	dataset	3	0	0	0	3	fixed prior	docs/audits/03.md	0.0	0.0	1.0
+06	ARCHS4_Coexpression	A	query	946	0	160	0	786	RNA-seq queries may be among ARCHS4 samples (sample list not public); microarray queries cannot be	docs/audits/06.md	0.0	0.16913319238900634	0.8308668076109936
+06	VIPER(GSE50588)	C	sample_set	1	1	0	0	0	ARACNe-AP network built on all 200 samples incl. 49 evaluation knockdowns	docs/audits/06.md	1.0	1.0	1.0
+07	DoRothEA	A	experiment	130	0	14	116	0	own study PMID cited for same TF in 3; 11 without PMID	results/tables/p07_b1_pmid_overlap.tsv	0.0	0.1076923076923077	0.8923076923076924
+07	DoRothEA	C	experiment	130	0	0	0	130	no fitting on B1 expression (inferred evidence from GTEx)	docs/audits/07.md	0.0	0.0	1.0
+08	DoRothEA	C	experiment	92	0	0	0	92	fixed prior	docs/audits/08.md	0.0	0.0	1.0
