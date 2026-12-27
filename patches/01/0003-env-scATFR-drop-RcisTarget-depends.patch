@@ -1,0 +1,21 @@
+--- a/scATFR/DESCRIPTION
++++ b/scATFR/DESCRIPTION
+@@ -14,7 +14,7 @@
+ Suggests: testthat, knitr, rmarkdown
+ VignetteBuilder: knitr
+ Depends: R (>= 3.5.0), SingleCellExperiment, GENIE3,
+-        SummarizedExperiment, Seurat, fgsea, RcisTarget, scLink, ppcor,
++        SummarizedExperiment, Seurat, fgsea, scLink, ppcor,
+         purrr, dplyr, qvalue, jaccard, scater, AUCell, PIDC, ROCR,
+         Radviz, cvTools, factoextra, glmnet, kSamples, pbapply,
+         progress, stringr
+--- a/scATFR/NAMESPACE
++++ b/scATFR/NAMESPACE
+@@ -98,7 +98,6 @@
+ importFrom(Radviz,get.optim)
+ importFrom(Radviz,make.S)
+ importFrom(Radviz,recenter)
+-importFrom(RcisTarget,cisTarget)
+ importFrom(S4Vectors,SimpleList)
+ importFrom(Seurat,Assays)
+ importFrom(Seurat,GetAssay)
