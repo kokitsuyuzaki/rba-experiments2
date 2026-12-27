@@ -1,0 +1,20 @@
+--- a/R/summary.R
++++ b/R/summary.R
+@@ -85,7 +85,7 @@
+   # Join AUROC, PRAUC, Coverage, and Comp time
+   roc_cov <- roc %>%
+     group_by(.data$name_lvl) %>%
+-    summarise(source_cov = .data$coverage,
++    reframe(source_cov = .data$coverage,
+               condition_cov = n,
+               roc_neg=.data$cn) %>%
+     distinct() %>%
+@@ -96,7 +96,7 @@
+ 
+   pr_cov <- pr %>%
+     group_by(.data$name_lvl) %>%
+-    summarise(pr_neg=.data$cn) %>%
++    reframe(pr_neg=.data$cn) %>%
+     distinct() %>%
+     ungroup() %>%
+     separate(col="name_lvl",

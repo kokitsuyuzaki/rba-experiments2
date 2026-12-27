@@ -72,6 +72,18 @@ paper_id	panel	method	metric	reported	ours	abs_diff	tolerance	status	value_sourc
 1	per-perturbation (WTX_DIFFEX, n=2)	ULM_CollecTRI	p01_auroc_mean	0.5120806145328545	0.5120806145328545	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0
 1	per-perturbation (WTX_DIFFEX, n=2)	ULM_CollecTRI	p01_ep_mean	0.0605636030654752	0.0605636030654752	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0
 1	per-perturbation (WTX_DIFFEX, n=2)	ULM_CollecTRI	p01_nrank_mean	0.4967563694564617	0.4967563694564617	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0
+1	per-perturbation (exp10, n=1)	ULM_CollecTRI	p01_ap_mean	0.4953702796080497	0.4953702796080497	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0
+1	per-perturbation (exp10, n=1)	ULM_CollecTRI	p01_auroc_mean	0.895593957777982	0.895593957777982	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0
+1	per-perturbation (exp10, n=1)	ULM_CollecTRI	p01_ep_mean	0.0	0.0	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0
+1	per-perturbation (exp10, n=1)	ULM_CollecTRI	p01_nrank_mean	0.1052540913006029	0.1052540913006029	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0
+1	per-perturbation (exp7, n=7)	ULM_CollecTRI	p01_ap_mean	0.1733456316705801	0.1733815280922658	3.58964216857216e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0002513
+1	per-perturbation (exp7, n=7)	ULM_CollecTRI	p01_auroc_mean	0.5446768098035422	0.5447141186512342	3.730884769204135e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0002612
+1	per-perturbation (exp7, n=7)	ULM_CollecTRI	p01_ep_mean	0.0648248359710429	0.0647960410942274	2.8794876815507745e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0002016
+1	per-perturbation (exp7, n=7)	ULM_CollecTRI	p01_nrank_mean	0.4553647191756446	0.4553825831817466	1.7864006102041863e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.000125
+1	per-perturbation (exp8, n=26)	ULM_CollecTRI	p01_ap_mean	0.1485709550770136	0.1484471076363041	0.0001238474407094	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.002234
+1	per-perturbation (exp8, n=26)	ULM_CollecTRI	p01_auroc_mean	0.5752342082429799	0.5746688515021474	0.0005653567408324	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.005322
+1	per-perturbation (exp8, n=26)	ULM_CollecTRI	p01_ep_mean	0.0638532156412081	0.0638635664297623	1.035078855426974e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.005988
+1	per-perturbation (exp8, n=26)	ULM_CollecTRI	p01_nrank_mean	0.4350270340497148	0.4355273707560893	0.0005003367063745	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.004483
 1	per-perturbation (extend_61, n=14)	ULM_CollecTRI	p01_ap_mean	0.1292877646660608	0.1293439740361074	5.620937004666149e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.01021
 1	per-perturbation (extend_61, n=14)	ULM_CollecTRI	p01_auroc_mean	0.6193678814935771	0.6164267783414771	0.0029411031521	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.03698
 1	per-perturbation (extend_61, n=14)	ULM_CollecTRI	p01_ep_mean	0.0842509445293251	0.0925083850695109	0.0082574405401858	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.02299
@@ -112,3 +124,37 @@ paper_id	panel	method	metric	reported	ours	abs_diff	tolerance	status	value_sourc
 6	Fig 1A	MeanRank	PR_AUC	0.78	0.7948608117075969	0.0148608117075969	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC
 6	Fig 1A	TopRank	ROC_AUC	0.77	0.7812220920175749	0.0112220920175748	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	
 6	Fig 1A	TopRank	PR_AUC	0.77	0.7785494068906859	0.0085494068906858	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mlm	AUROC_median	0.62	0.6185607657946618	0.0014392342053382	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mlm	AUPRC_median	0.667	0.6675593258938957	0.0005593258938956	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	consensus	AUROC_median	0.611	0.6110180007483212	1.800074832125631e-05	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	consensus	AUPRC_median	0.661	0.6602706355660417	0.0007293644339583	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	ulm	AUROC_median	0.589	0.5882157686038929	0.000784231396107	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	ulm	AUPRC_median	0.641	0.63932773630394	0.0016722636960599	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_wsum	AUROC_median	0.59	0.5907279687647586	0.0007279687647586	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_wsum	AUPRC_median	0.638	0.6385065996768912	0.0005065996768911	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_wmean	AUROC_median	0.59	0.5907279687647586	0.0007279687647586	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_wmean	AUPRC_median	0.638	0.6385065996768912	0.0005065996768911	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	ora	AUROC_median	0.604	0.6017641975227042	0.0022358024772958	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	ora	AUPRC_median	0.632	0.6302362974107372	0.0017637025892628	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	aucell	AUROC_median	0.612	0.6103437765901366	0.0016562234098633	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	aucell	AUPRC_median	0.629	0.6248103759902992	0.0041896240097007	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	corr_wsum	AUROC_median	0.573	0.572718384984035	0.0002816150159649	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	corr_wsum	AUPRC_median	0.628	0.6268716669856366	0.0011283330143634	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	viper	AUROC_median	0.557	0.5595292145376651	0.002529214537665	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	viper	AUPRC_median	0.613	0.6132929325817228	0.0002929325817228	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	wsum	AUROC_median	0.554	0.5529047719085888	0.0010952280914112	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	wsum	AUPRC_median	0.611	0.6114046062801815	0.0004046062801814	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_fgsea	AUROC_median	0.561	0.5607145254280502	0.0002854745719498	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_fgsea	AUPRC_median	0.599	0.5999182928404702	0.0009182928404701	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mdt	AUROC_median	0.561	0.5619655103570772	0.0009655103570771	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mdt	AUPRC_median	0.584	0.5869402849187231	0.0029402849187231	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	corr_wmean	AUROC_median	0.571	0.5692862156046063	0.0017137843953936	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	corr_wmean	AUPRC_median	0.58	0.5787824324556486	0.0012175675443513	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	fgsea	AUROC_median	0.555	0.5515486033883333	0.0034513966116667	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	fgsea	AUPRC_median	0.552	0.5505042101103519	0.0014957898896481	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	wmean	AUROC_median	0.543	0.5402177306889387	0.0027822693110612	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	wmean	AUPRC_median	0.544	0.5451309190279526	0.0011309190279525	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	gsva	AUROC_median	0.531	0.5331742586176119	0.0021742586176118	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	gsva	AUPRC_median	0.532	0.5325013596696995	0.0005013596696994	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	udt	AUROC_median	0.527	0.5264308303606756	0.0005691696393244	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
+8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	udt	AUPRC_median	0.658	0.6575849432972247	0.0004150567027753	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
