@@ -1,4 +1,4 @@
-# 進捗（最終更新 2026-12-27 14:45）
+# 進捗（最終更新 2026-12-27 21:45）
 
 ## 現在のフェーズ
 再現（01/02/06/08）と介入（01/02）。03/07 はデータ部分取得中。04 は環境作成中。
@@ -13,17 +13,16 @@
 - 08: 92 実験/40 TF 再現。decoupleRBench 0.1.0 + patch 08/0001。
 
 ## 実行中（バックグラウンド）
-- 01: 4 並列パイプライン `scripts/p01/pipeline_parallel.sh`（`/data/rba2/runs/r01_full_patched_v1/logs/status.txt`）。
-  RPE1_essential, PRJNA551220 などダウンロード待ち。dcp.py Dox 全手法（r01_dox_patched_v1）。
-- 08: 公式 RNA ベンチマーク（`/data/rba2/runs/r08_official_rna_v1/run_rna_bench.log`）。
-- 07/03: Zenodo 部分取得 `scripts/dl_p07_p03.sh`（07 zip は中央ディレクトリのオフセットが 4GiB 超で壊れており、
-  `scripts/zip_partial_fixoffset.py` で local header を名前一致で探索し CRC 検証）。
-- 04: rba2-metatf 環境（01 の metatf.yaml の R 版指定のみ）。
+- 01: PRJNA551220 の filter（Mixscape, >7 h）。metaTF C 制限 ctrl アームと rand1 アーム（各 ~6 h, `/data/rba2/runs/r01_metatf_crestrict_v1/status.txt`）。
+- 01: dcp.py Dox 全手法（r01_dox_patched_v1, 長時間）。
+
+## 完了（21:45 追加分）
+- 08 公式 RNA ベンチマーク一致（34/34）。03 Fig 3a 一致（12/12）と TF 単位 bootstrap。07 B1 再集計一致・PMID 経路A・設計選択 split-half・評価器の問題。
+- 01 全 16 データセット ULM 照合、自己 mRNA 基準線、metaTF Merge Dox 一致。文献 round 2 選別。経路暴露表（`results/tables/exposure.tsv`）。
 
 ## 次の作業
-1. 01: 残りデータセットの ULM 照合と自己発現。metaTF Merge/PUIC の経路C制限（対照細胞のみで PIDC を推定）を Dox で。
-2. 08: 結果を Supp. Fig. S3 と比較。
-3. 07: B1 の公式結果の再集計 → curated DB の PMID と B1 研究の照合（curated_databases を追加取得）。
-4. 03: in_vitro の配布出力から AUROC を再集計。SCENIC の経路C。
-5. 02: RegNetwork/Pathway Commons 比較、DoRothEA の A除去。
-6. 図 1–5、ノートブック、原稿。
+1. metaTF C 制限の結果（ctrl, rand1）を評価 → 介入表（paired.tsv）。乱数反復は計算量（1 アーム 6 h）のため 1–2 回に制限 → amendments に記録。
+2. 01 PRJNA551220 完了後に ULM 照合を確定。
+3. 図 2–5（暴露頻度, 暴露と性能, 介入, 積集合）とノートブック。
+4. 02: DoRothEA の A 除去, RegNetwork/Pathway Commons。04/05 の扱い（01 経由の監査に限定するか）。
+5. 原稿（ローカル）。最終報告で 05 の著者関係（COI）をユーザーに確認。
