@@ -1,0 +1,11 @@
+--- a/R/run.R
++++ b/R/run.R
+@@ -78,7 +78,7 @@
+                                     if (!any(is.na(consensus_crit))){
+                                       message(
+                                         stringr::str_glue("Setting consensus criteria {consensus_crit}"))
+-                                      if (consensus_crit == 'None'){
++                                      if (consensus_crit[1] == 'None'){
+                                         message(
+                                           stringr::str_glue("No consensus will not run."))
+                                         consensus_score <- FALSE
