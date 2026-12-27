@@ -1,20 +1,29 @@
-# 進捗（最終更新 2026-12-27）
+# 進捗（最終更新 2026-12-27 14:45）
 
 ## 現在のフェーズ
-Phase 0: 計画固定・環境・手計算テスト・01/02 試走
+再現（01/02/06/08）と介入（01/02）。03/07 はデータ部分取得中。04 は環境作成中。
 
 ## 完了
-- リポジトリ確認（remote = kokitsuyuzaki/rba-experiments2, main, 初期コミットのみ）。
-- 原著コード clone: /data/rba2/src/{p01_zhu,p02_collectri,p04_metatf,p05_tfactprofiler,p07_tfbenchmark,p08_decoupler}。
-- 環境 rba2-dcp（01 の dcp.yaml/pt.yaml の版に合わせる）作成。rba2-r 作成中。
-- 手計算テスト 15 件通過（tests/test_handcomputed.py）。
-- 01 Dox: LFS 実体取得（sha256 がポインタと一致）。filter.py 無修正は :121 `asType` で停止。
-  patch 0001（astype）適用後、著者 filtered.h5ad と細胞・順序・遺伝子・counts が完全一致（617 細胞）。
+- 台帳・計画 v1.0 固定（1b0fd71）、手計算テスト 17 件 pass。
+- 01: 著者CSV再集計 53/53 一致。Dox の pySCENIC/ULM 一致。8 手法の積集合 43/174。経路C コード確認。KnockTF2 照合。
+  CollecTRI の PMID 照合: 評価研究 PMID の引用 0（PRJNA831566 は未確認）。
+- 01 全データセット: 7/17 で ULM_CollecTRI を著者値に照合（Dox・WTX 完全一致、他は ≤0.0075）。
+- 02: 公式 1.2.0 再実行で一致。符号規則の split-half。PMID 除去介入（Δ=0.004）。共通集合で優位維持。
+- 06: ChEA3 再実装、6 ライブラリ読取誤差内。
+- 08: 92 実験/40 TF 再現。decoupleRBench 0.1.0 + patch 08/0001。
 
-## 実行中
-- 01 Dox decoupleR（collectri/tflink/chip）: /data/rba2/runs/r01_dox_patched_v1
-- 文献エージェント（01/04/05, 03/06+検索）
+## 実行中（バックグラウンド）
+- 01: 4 並列パイプライン `scripts/p01/pipeline_parallel.sh`（`/data/rba2/runs/r01_full_patched_v1/logs/status.txt`）。
+  RPE1_essential, PRJNA551220 などダウンロード待ち。dcp.py Dox 全手法（r01_dox_patched_v1）。
+- 08: 公式 RNA ベンチマーク（`/data/rba2/runs/r08_official_rna_v1/run_rna_bench.log`）。
+- 07/03: Zenodo 部分取得 `scripts/dl_p07_p03.sh`（07 zip は中央ディレクトリのオフセットが 4GiB 超で壊れており、
+  `scripts/zip_partial_fixoffset.py` で local header を名前一致で探索し CRC 検証）。
+- 04: rba2-metatf 環境（01 の metatf.yaml の R 版指定のみ）。
 
 ## 次の作業
-1. 01 Dox: auc.py を実行し著者出力 CSV の Dox 行と比較。pySCENIC 同梱出力の再集計。
-2. 02: KnockTF 388 実験の再構成・ULM・出典照合（エージェント報告の独立検証）。
+1. 01: 残りデータセットの ULM 照合と自己発現。metaTF Merge/PUIC の経路C制限（対照細胞のみで PIDC を推定）を Dox で。
+2. 08: 結果を Supp. Fig. S3 と比較。
+3. 07: B1 の公式結果の再集計 → curated DB の PMID と B1 研究の照合（curated_databases を追加取得）。
+4. 03: in_vitro の配布出力から AUROC を再集計。SCENIC の経路C。
+5. 02: RegNetwork/Pathway Commons 比較、DoRothEA の A除去。
+6. 図 1–5、ノートブック、原稿。
