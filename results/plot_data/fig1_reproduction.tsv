@@ -124,6 +124,11 @@ paper_id	panel	method	metric	reported	ours	abs_diff	tolerance	status	value_sourc
 6	Fig 1A	MeanRank	PR_AUC	0.78	0.7948608117075969	0.0148608117075969	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC
 6	Fig 1A	TopRank	ROC_AUC	0.77	0.7812220920175749	0.0112220920175748	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	
 6	Fig 1A	TopRank	PR_AUC	0.77	0.7785494068906859	0.0085494068906858	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC
+7	Fig. 5C B1 normal	DoRothEA level A	AUPRC	0.709	0.7084560548300967	0.0005439451699033	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0020; coverage 49 (paper read 49)
+7	Fig. 5C B1 normal	DoRothEA level B	AUPRC	0.627	0.6364533197716798	0.0094533197716798	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0037; coverage 55 (paper read 55)
+7	Fig. 5C B1 normal	DoRothEA level C	AUPRC	0.606	0.6130523024759078	0.0070523024759078	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0019; coverage 69 (paper read 69)
+7	Fig. 5C B1 normal	DoRothEA level D	AUPRC	0.611	0.6104481677506708	0.0005518322493291	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0017; coverage 84 (paper read 84)
+7	Fig. 5C B1 normal	DoRothEA level E	AUPRC	0.551	0.5570240449263221	0.006024044926322	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0023; coverage 93 (paper read 93)
 8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mlm	AUROC_median	0.62	0.6185607657946618	0.0014392342053382	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
 8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mlm	AUPRC_median	0.667	0.6675593258938957	0.0005593258938956	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003
 8	Supp. Fig. S3C (RNA, 92 exp/40 TF)	consensus	AUROC_median	0.611	0.6110180007483212	1.800074832125631e-05	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003

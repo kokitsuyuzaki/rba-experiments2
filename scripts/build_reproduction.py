@@ -58,8 +58,13 @@ if p.exists():
             add("06", "Fig 1A", lib, "ROC_AUC", ra, J[lib]["roc"], "figure_read", "independent_reimpl", "r06_chea3_reimpl_v1", 0.02)
             add("06", "Fig 1A", lib, "PR_AUC", rp, J[lib]["pr"], "figure_read", "independent_reimpl", "r06_chea3_reimpl_v1", 0.02,
                 "PR: sklearn AP vs PRROC")
+# ---- 07: B1 DoRothEA levels, re-aggregation of distributed NES with the official accuracy function
+p = T / "p07_b1_levels_vs_reported.tsv"
+if p.exists():
+    for r in pd.read_csv(p, sep="\t").itertuples():
+        add("07", r.panel, r.method, "AUPRC", r.reported, r.ours, r.value_source, "reaggregated_author_output", "r07_b1_reaggregate_v1", 0.02, r.note)
 # ---- 08: official RNA benchmark (filled when run finishes)
-p = DATA / "runs/r08_official_rna_v1/summary_vs_reported.tsv"
+p = T / "p08_rna_official_vs_reported.tsv"
 if p.exists():
     for r in pd.read_csv(p, sep="\t").itertuples():
         add("08", r.panel, r.method, r.metric, r.reported, r.ours, r.value_source, "official_rerun", "r08_official_rna_v1", 0.02, r.note)

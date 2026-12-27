@@ -1,0 +1,6 @@
+panel	method	metric	reported	ours	value_source	note
+Fig. 5C B1 normal	DoRothEA level A	AUPRC (official lib_accuracy, 100 downsamplings; mean of 5 seeds)	0.709	0.7084560548300967	figure_read	seed SD 0.0020; coverage 49 (paper read 49)
+Fig. 5C B1 normal	DoRothEA level B	AUPRC (official lib_accuracy, 100 downsamplings; mean of 5 seeds)	0.627	0.6364533197716798	figure_read	seed SD 0.0037; coverage 55 (paper read 55)
+Fig. 5C B1 normal	DoRothEA level C	AUPRC (official lib_accuracy, 100 downsamplings; mean of 5 seeds)	0.606	0.6130523024759078	figure_read	seed SD 0.0019; coverage 69 (paper read 69)
+Fig. 5C B1 normal	DoRothEA level D	AUPRC (official lib_accuracy, 100 downsamplings; mean of 5 seeds)	0.611	0.6104481677506708	figure_read	seed SD 0.0017; coverage 84 (paper read 84)
+Fig. 5C B1 normal	DoRothEA level E	AUPRC (official lib_accuracy, 100 downsamplings; mean of 5 seeds)	0.551	0.5570240449263221	figure_read	seed SD 0.0023; coverage 93 (paper read 93)
