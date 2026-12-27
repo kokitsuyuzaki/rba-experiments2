@@ -24,6 +24,13 @@ rows.append(dict(paper_id="02", intervention="A removal (edges supported only by
                  ci_unit="experiment bootstrap", null_median=float(np.median(j["O_mean_scaled_rank"] - rnd)), null_lo=float((j["O_mean_scaled_rank"] - rnd).min()),
                  null_hi=float((j["O_mean_scaled_rank"] - rnd).max()), null_desc=f"degree-matched random edge removal x{len(rnd)}",
                  run_type="additional_condition", run_id="r02_knocktf_reimpl_v1"))
+# 02 H4: CollecTRI - DoRothEA ABC difference on the common set, original vs both A-removed
+a, b = json.load(open(r02 / "common_set.json")), json.load(open(r02 / "common_set_Aremoved.json"))
+rows.append(dict(paper_id="02", intervention="H4 claim: CollecTRI minus DoRothEA ABC (common set) after A removal in both resources", unit="experiment", n=a["n_common_exp"],
+                 metric="scaled-rank difference", P_O=a["diff_scaled_rank"], P_int=b["diff_scaled_rank"], delta=a["diff_scaled_rank"] - b["diff_scaled_rank"],
+                 ci_unit="claim CI after intervention (study bootstrap)", ci_lo=np.nan, ci_hi=np.nan,
+                 note=f"original {a['diff_scaled_rank']:.3f} [{a['diff_ci'][0]:.3f},{a['diff_ci'][1]:.3f}]; A-removed {b['diff_scaled_rank']:.3f} [{b['diff_ci'][0]:.3f},{b['diff_ci'][1]:.3f}]",
+                 run_type="additional_condition", run_id="r02_knocktf_reimpl_v1"))
 # 02 sign rule selection (split-half by study)
 S = pd.read_csv(r02 / "sign_rule_split.tsv", sep="\t"); dd = S.auc_B_chosen - S.auc_B_published
 rows.append(dict(paper_id="02", intervention="selection: sign rule chosen on held-in half (vs published) evaluated on held-out half", unit="study split", n=len(S),
