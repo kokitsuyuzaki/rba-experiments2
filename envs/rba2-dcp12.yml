@@ -1,0 +1,16 @@
+# decoupler-py 1.2.0 as used by 02 CollecTRI benchmark notebooks (02_benchmark.ipynb output)
+name: rba2-dcp12
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - numpy=1.23
+  - pandas=1.5
+  - scipy=1.10
+  - scikit-learn=1.2
+  - numba
+  - matplotlib
+  - pytest
+  - ipykernel
+  - pip
+  - pip:
+      - decoupler==1.2.0

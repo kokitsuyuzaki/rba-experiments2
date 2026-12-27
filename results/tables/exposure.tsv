@@ -1,0 +1,2 @@
+paper_id	setting	route	unit	N	confirmed	unknown_same_study	unknown_other	refuted	lower	upper	tracked	note
+02	CollecTRI x KnockTF388	A	experiment	388	0	28	360	0	0.0	1.0	0.0	28/388 experiments: own PMID cited for >=1 CollecTRI edge of the same TF (same_study_contrast_unclear). Remaining experiments: no PMID match, but text-mined/curated evidence from the same contrast is not excluded -> unknown. Bounds therefore [0,1] until sentence-level verification.

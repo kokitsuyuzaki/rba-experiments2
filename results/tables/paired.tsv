@@ -1,0 +1,3 @@
+paper_id	setting	intervention	n_I	n_lost	metric	P_O	P_int	delta	random_delta_median	random_delta_min	random_delta_max	n_random	run_type	run_id
+02	CollecTRI ulm, KnockTF388	A_remove_eval_PMIDs_approx (signs not rebuilt)	279	0	mcAUROC_median	0.7229801775413984	0.7186315694813787	0.0043486080600196875	0.0003018974576379785	-0.003924666949294164	0.0022674426073662213	20	additional_condition	r02_knocktf_reimpl_v1
+02	CollecTRI ulm, KnockTF388	A_remove_eval_PMIDs_approx (signs not rebuilt)	279	0	mean_scaled_rank	0.7290322580645159	0.7243469908871552	0.00468526717736073	0.00025768969475437054	-0.003771640077775751	0.0022629840466654727	20	additional_condition	r02_knocktf_reimpl_v1

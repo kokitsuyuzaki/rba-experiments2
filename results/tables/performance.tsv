@@ -1,0 +1,11 @@
+paper_id	panel	task	method	prior	scorer	eval_unit	metric	higher_is_better	value	run_type	run_id
+01	per-perturbation metrics (result/auc)	cell_identification	pySCENIC	pySCENIC de novo	AUCell	TP53__Dox	cell_auroc	True	0.6743171380227218	reaggregated_author_output	r01_dox_patched_v1
+01	per-perturbation metrics (result/auc)	cell_identification	pySCENIC	pySCENIC de novo	AUCell	TP53__Dox	cell_auroc	True	0.6743171380227218	author_output_csv	author_b904196
+01	per-perturbation metrics (result/auc)	cell_identification	pySCENIC	pySCENIC de novo	AUCell	TP53__Dox	cell_ap	True	0.4325876854883833	reaggregated_author_output	r01_dox_patched_v1
+01	per-perturbation metrics (result/auc)	cell_identification	pySCENIC	pySCENIC de novo	AUCell	TP53__Dox	cell_ap	True	0.4325876854883833	author_output_csv	author_b904196
+01	per-perturbation metrics (result/auc)	tf_identification	pySCENIC	pySCENIC de novo	AUCell	TP53__Dox	nrank	False	0.3257445371560533	reaggregated_author_output	r01_dox_patched_v1
+01	per-perturbation metrics (result/auc)	tf_identification	pySCENIC	pySCENIC de novo	AUCell	TP53__Dox	nrank	False	0.3257445371560533	author_output_csv	author_b904196
+01	per-perturbation metrics (result/auc)	cell_enrichment	pySCENIC	pySCENIC de novo	AUCell	TP53__Dox	ep	True	0.1319796954314721	reaggregated_author_output	r01_dox_patched_v1
+01	per-perturbation metrics (result/auc)	cell_enrichment	pySCENIC	pySCENIC de novo	AUCell	TP53__Dox	ep	True	0.1319796954314721	author_output_csv	author_b904196
+02	Fig2B	tf_identification_pooled	CollecTRI	CollecTRI zenodo 8192729	ulm (decoupler-py 2.1.1)	KnockTF 388 filtered; scorable n_exp=279	mcAUROC_median	True	0.7229801775413984	independent_reimpl	r02_knocktf_reimpl_v1
+02	Fig2B	tf_identification_pooled	CollecTRI	CollecTRI (paper)	ulm consensus (decoupler 1.2.0)	KnockTF 388 filtered	mcAUROC_median	True	0.73	reported	paper_text

@@ -1,0 +1,11 @@
+--- a/result/auc/auc.py
++++ b/result/auc/auc.py
+@@ -82,7 +82,7 @@
+     if Type == 'Activation':
+         auroc = roc_auc_score(df['true'], df['pred'])
+         roc.loc[f"{i}__{name}",method] = auroc
+-
++        auprc = average_precision_score(df['true'], df['pred'])
+         prc.loc[f"{i}__{name}",method] = auprc
+         p = df['true'].mean()                                    
+ 

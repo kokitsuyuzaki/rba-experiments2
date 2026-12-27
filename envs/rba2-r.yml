@@ -2,7 +2,7 @@
 name: rba2-r
 channels: [conda-forge, bioconda]
 dependencies:
-  - r-base=4.4
+  - r-base=4.5
   - bioconductor-decoupler
   - bioconductor-omnipathr
   - r-tidyverse
@@ -17,6 +17,3 @@ dependencies:
   - bioconductor-viper
   - bioconductor-limma
   - bioconductor-biobase
-  - python=3.12
-  - pandas
-  - jupyter
