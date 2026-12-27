@@ -1,0 +1,13 @@
+panel	method	metric	reported	ours	value_source	note
+Fig. 3a (perturbseq_13)	DoRothEA	AUROC	0.5424876847290641	0.5424876847290641	author_output_rds	pos/neg 14/116, coverage 5
+Fig. 3a (perturbseq_7)	DoRothEA	AUROC	0.752	0.7518472906403941	text	pos/neg 14/116, coverage 5
+Fig. 3a (crispri)	DoRothEA	AUROC	0.608	0.6077771768523527	text	pos/neg 43/2150, coverage 17
+Fig. 3a (perturbseq_13)	D-AUCell	AUROC	0.5301724137931034	0.5301724137931034	author_output_rds	pos/neg 14/116, coverage 5
+Fig. 3a (perturbseq_7)	D-AUCell	AUROC	0.629	0.6286945812807881	text	pos/neg 14/116, coverage 5
+Fig. 3a (crispri)	D-AUCell	AUROC	0.626	0.6259167117360735	text	pos/neg 43/2150, coverage 17
+Fig. 3a (perturbseq_13)	metaVIPER	AUROC	0.4464285714285714	0.4464285714285714	author_output_rds	pos/neg 14/116, coverage 5
+Fig. 3a (perturbseq_7)	metaVIPER	AUROC	0.533	0.5326354679802956	text	pos/neg 14/116, coverage 5
+Fig. 3a (crispri)	metaVIPER	AUROC	0.5171660356949702	0.5171660356949702	author_output_rds	pos/neg 43/2150, coverage 17
+Fig. 3a (perturbseq_13)	SCENIC	AUROC	0.4744458128078818	0.4744458128078818	author_output_rds	pos/neg 14/116, coverage 5
+Fig. 3a (perturbseq_7)	SCENIC	AUROC	0.631	0.6311576354679803	text	pos/neg 14/116, coverage 5
+Fig. 3a (crispri)	SCENIC	AUROC	0.5243266630611141	0.5243266630611141	author_output_rds	pos/neg 43/2150, coverage 17

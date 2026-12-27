@@ -58,6 +58,12 @@ if p.exists():
             add("06", "Fig 1A", lib, "ROC_AUC", ra, J[lib]["roc"], "figure_read", "independent_reimpl", "r06_chea3_reimpl_v1", 0.02)
             add("06", "Fig 1A", lib, "PR_AUC", rp, J[lib]["pr"], "figure_read", "independent_reimpl", "r06_chea3_reimpl_v1", 0.02,
                 "PR: sklearn AP vs PRROC")
+# ---- 03: Fig 3a recomputed from distributed per-contrast scores (text values where quoted; else distributed performance rds)
+p = T / "p03_fig3a_vs_reported.tsv"
+if p.exists():
+    for r in pd.read_csv(p, sep="\t").itertuples():
+        add("03", r.panel, r.method, r.metric, r.reported, r.ours, r.value_source, "reaggregated_author_output", "r03_reaggregate_v1",
+            5e-4 if r.value_source == "text" else 1e-6, r.note)
 # ---- 07: B1 DoRothEA levels, re-aggregation of distributed NES with the official accuracy function
 p = T / "p07_b1_levels_vs_reported.tsv"
 if p.exists():
