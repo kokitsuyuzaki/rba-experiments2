@@ -1,0 +1,72 @@
+date	query_or_url	purpose	n_results_or_status
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093/bioinformatics/btaf638%22&format=json&resultType=core	C018 metadata/PMCID lookup	1 hits; pmcid=PMC12701802
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12701802/fullTextXML	C018 full text	HTTP 200; 115601 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002/advs.202410745%22&format=json&resultType=core	C019 metadata/PMCID lookup	1 hits; pmcid=PMC12199337
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12199337/fullTextXML	C019 full text	HTTP 200; 428196 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101/gr.265595.120%22&format=json&resultType=core	C020 metadata/PMCID lookup	1 hits; pmcid=PMC8256867
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8256867/fullTextXML	C020 full text	HTTP 200; 212628 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093/nargab/lqad106%22&format=json&resultType=core	C021 metadata/PMCID lookup	1 hits; pmcid=PMC10716740
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10716740/fullTextXML	C021 full text	HTTP 200; 272189 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038/s41467-025-58921-0%22&format=json&resultType=core	C022 metadata/PMCID lookup	1 hits; pmcid=PMC12003887
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12003887/fullTextXML	C022 full text	HTTP 500; 19606 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093/bioinformatics/bty194%22&format=json&resultType=core	C023 metadata/PMCID lookup	1 hits; pmcid=PMC6084568
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6084568/fullTextXML	C023 full text	HTTP 500; 150 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093/nar/gkq149%22&format=json&resultType=core	C024 metadata/PMCID lookup	1 hits; pmcid=PMC2887972
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2887972/fullTextXML	C024 full text	HTTP 200; 132267 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1007/s11427-014-4762-7%22&format=json&resultType=core	C025 metadata/PMCID lookup	1 hits; pmcid=PMC4779643
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186/s13059-024-03368-7%22&format=json&resultType=core	C026 metadata/PMCID lookup	1 hits; pmcid=PMC11323358
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038/s41467-025-59620-6%22&format=json&resultType=core	C027 metadata/PMCID lookup	1 hits; pmcid=PMC12062461
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038/s41467-018-03843-3%22&format=json&resultType=core	C028 metadata/PMCID lookup	1 hits; pmcid=PMC5902599
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101/2025.07.28.667192%22&format=json&resultType=core	C031 metadata/PMCID lookup	1 hits; pmcid=
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093/bioinformatics/btu446%22&format=json&resultType=core	C030 metadata/PMCID lookup	1 hits; pmcid=PMC4147899
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1007/s11427-014-4762-7%22&format=json&resultType=core	C025 metadata/PMCID lookup	1 hits; pmcid=PMC4779643
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093/bioinformatics/btz398%22&format=json&resultType=core	C029 metadata/PMCID lookup	1 hits; pmcid=
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1371/journal.pcbi.1007800%22&format=json&resultType=core	C032 metadata/PMCID lookup	1 hits; pmcid=PMC7162552
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093/nar/gkw355%22&format=json&resultType=core	C033 metadata/PMCID lookup	1 hits; pmcid=PMC4914117
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1158/0008-5472.can-17-1679%22&format=json&resultType=core	C034 metadata/PMCID lookup	1 hits; pmcid=PMC6522379
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11323358/fullTextXML	C026 full text	HTTP 200; 162336 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12062461/fullTextXML	C027 full text	HTTP 200; 352469 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6522379/fullTextXML	C034 full text	HTTP 500; 150 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186/s13059-017-1366-0%22&format=json&resultType=core	C036 metadata/PMCID lookup	1 hits; pmcid=PMC5738803
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038/nmeth.4463%22&format=json&resultType=core	C035 metadata/PMCID lookup	1 hits; pmcid=PMC5937676
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1371/journal.pcbi.1009762%22&format=json&resultType=core	C037 metadata/PMCID lookup	1 hits; pmcid=PMC8782462
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4779643/fullTextXML	C025 full text	HTTP 500; 150 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4914117/fullTextXML	C033 full text	HTTP 200; 121463 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7162552/fullTextXML	C032 full text	HTTP 200; 174901 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4147899/fullTextXML	C030 full text	HTTP 200; 95782 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.7490/f1000research.1117761.1%22&format=json&resultType=core	C039 metadata/PMCID lookup	0 hits; pmcid=
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093/biostatistics/kxag029%22&format=json&resultType=core	C038 metadata/PMCID lookup	1 hits; pmcid=
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8782462/fullTextXML	C037 full text	HTTP 200; 191608 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5937676/fullTextXML	C035 full text	HTTP 200; 89987 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5902599/fullTextXML	C028 full text	HTTP 500; 19606 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5738803/fullTextXML	C036 full text	HTTP 500; 19606 bytes
+2026-12-27	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12003887&rettype=xml	C022 full text (NCBI PMC efetch; Europe PMC fullTextXML returned 500)	HTTP 200; 312739 bytes
+2026-12-27	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6084568&rettype=xml	C023 full text (NCBI PMC efetch; Europe PMC fullTextXML returned 500)	HTTP 200; 10349 bytes
+2026-12-27	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4779643&rettype=xml	C025 full text (NCBI PMC efetch; Europe PMC fullTextXML returned 500)	HTTP 200; 141553 bytes
+2026-12-27	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5902599&rettype=xml	C028 full text (NCBI PMC efetch; Europe PMC fullTextXML returned 500)	HTTP 200; 112298 bytes
+2026-12-27	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6522379&rettype=xml	C034 full text (NCBI PMC efetch; Europe PMC fullTextXML returned 500)	HTTP 200; 116421 bytes
+2026-12-27	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5738803&rettype=xml	C036 full text (NCBI PMC efetch; Europe PMC fullTextXML returned 500)	HTTP 200; 187739 bytes
+2026-12-27	https://pmc.ncbi.nlm.nih.gov/articles/PMC6084568/	C023 full text HTML (PMC)	HTTP 200
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A31099391&format=json&resultType=lite&pageSize=10	C029 metadata lookup by PMID	1 hits
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101/296210%22&format=json&resultType=lite&pageSize=10	C029 preprint lookup	1 hits
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Accurate%20differential%20analysis%20of%20transcription%20factor%20activity%20from%20gene%20expression%22&format=json&resultType=lite&pageSize=10	C029 title search for preprint versions	2 hits
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101/2025.07.28.667192%22&format=json&resultType=lite&pageSize=10	C031 preprint lookup	1 hits
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22transfactor%22&format=json&resultType=lite&pageSize=10	C038 title search incl preprint	7 hits
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Transcription%20Factor%20Activity%20Inference%3A%20Does%20it%20really%20work%22&format=json&resultType=lite&pageSize=10	C039 title search	0 hits
+2026-12-27	https://api.biorxiv.org/details/biorxiv/10.1101/296210	C029 bioRxiv API metadata (versions, JATS link)	1 versions
+2026-12-27	https://api.biorxiv.org/details/biorxiv/10.1101/2025.07.28.667192	C031 bioRxiv API metadata (versions, JATS link)	1 versions
+2026-12-27	https://api.biorxiv.org/details/biorxiv/10.1101/2025.03.19.644088	C038 bioRxiv API metadata (versions, JATS link)	1 versions
+2026-12-27	https://www.biorxiv.org/content/early/2018/04/06/296210.source.xml	C029 preprint full text JATS (bioRxiv)	HTTP 200; 70283 bytes
+2026-12-27	https://www.biorxiv.org/content/early/2025/07/31/2025.07.28.667192.source.xml	C031 preprint full text JATS (bioRxiv)	HTTP 200; 113334 bytes
+2026-12-27	https://www.biorxiv.org/content/early/2025/03/19/2025.03.19.644088.source.xml	C038 preprint full text JATS (bioRxiv)	HTTP 200; 242367 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093%2Fbib%2Fbbaf715%22&format=json&resultType=lite	C031 published version lookup (Brief Bioinform)	1 hits
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12796816/fullTextXML	C031 published full text (Brief Bioinform 2026)	HTTP 200; 94408 bytes
+2026-12-27	https://academic.oup.com/bioinformatics/article/35/24/5018/5490853	C029 published version (publisher page)	HTTP 403
+2026-12-27	https://doi.org/10.1093/bioinformatics/btz398	C029 published version (publisher page)	HTTP 403
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31099391%20AND%20SRC:MED&format=json&resultType=core	C029 published-version abstract	1 hit
+2026-12-27	https://pmc.ncbi.nlm.nih.gov/articles/instance/12796816/bin/supplementary_table_1_bbaf715.xlsx	C031 Supplementary Table S1 (benchmark gene-set list)	HTTP 200
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12796816/supplementaryFiles	C031 supplementary files bundle (Europe PMC)	HTTP 200; 1824643 bytes
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12796816/supplementaryFiles	C031 supplementary bundle re-download (first attempt truncated)	HTTP 200; 1945332 bytes
+2026-12-27	https://api.crossref.org/works/10.7490/f1000research.1117761.1	C039 Crossref metadata	HTTP 200
+2026-12-27	https://doi.org/10.7490/f1000research.1117761.1	C039 poster landing page	HTTP 200
+2026-12-27	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4779643/fullTextXML	C025 full text (first attempt)	no response; aborted after >5 min (no timeout set), retried below
