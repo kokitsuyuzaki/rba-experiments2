@@ -1,0 +1,29 @@
+{
+ "n_own": {
+  "CollecTRI": 279,
+  "DoRothEA_ABC": 214
+ },
+ "n_sources_own": {
+  "CollecTRI": 766,
+  "DoRothEA_ABC": 297
+ },
+ "n_common_exp": 210,
+ "n_common_tf": 101,
+ "n_common_sources": 270,
+ "CollecTRI_own_pooled_auroc": 0.723087376118555,
+ "CollecTRI_common_pooled_auroc": 0.7362815163240017,
+ "DoRothEA_ABC_own_pooled_auroc": 0.6767873182598267,
+ "DoRothEA_ABC_common_pooled_auroc": 0.6804533461463891,
+ "scaled_rank_mean": {
+  "CollecTRI": 0.7468047442025137,
+  "DoRothEA_ABC": 0.6846167463267835
+ },
+ "diff_scaled_rank": 0.06218799787573021,
+ "diff_ci": [
+  0.019848354418152962,
+  0.10932838493574296
+ ],
+ "frac_collectri_better": 0.5523809523809524,
+ "frac_tie": 0.05714285714285714,
+ "n_studies": 120
+}
