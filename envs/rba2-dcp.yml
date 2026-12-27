@@ -1,0 +1,32 @@
+# 01 decoupleR / filter / evaluator environment; versions follow env/dcp.yaml & env/pt.yaml of the 01 repo (b904196)
+name: rba2-dcp
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.13
+  - decoupler-py=2.1.1
+  - scanpy=1.11.4
+  - anndata=0.12.2
+  - numpy=2.2.6
+  - pandas=2.3.2
+  - scikit-learn=1.7.1
+  - scipy=1.16.1
+  - python-igraph
+  - leidenalg
+  - matplotlib
+  - seaborn
+  - openpyxl
+  - pytest
+  - ipykernel
+  - nbconvert
+  - nbclient
+  - papermill
+  - pip
+  - pip:
+      - pertpy==1.0.2
+      - scikit-misc==0.5.1
+      - mudata==0.3.2
+      - scvi-tools==1.4.0
+      - jax==0.7.1
+      - jaxlib==0.7.1
+      - ott-jax==0.5.1
+      - lamin-utils==0.15.0

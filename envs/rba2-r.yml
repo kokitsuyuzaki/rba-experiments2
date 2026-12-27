@@ -1,0 +1,22 @@
+# R environment for 02 CollecTRI / 07 DoRothEA / 08 decoupleR manuscript benchmarks
+name: rba2-r
+channels: [conda-forge, bioconda]
+dependencies:
+  - r-base=4.4
+  - bioconductor-decoupler
+  - bioconductor-omnipathr
+  - r-tidyverse
+  - r-data.table
+  - r-yardstick
+  - r-pROC
+  - r-prroc
+  - r-irkernel
+  - r-devtools
+  - r-remotes
+  - r-optparse
+  - bioconductor-viper
+  - bioconductor-limma
+  - bioconductor-biobase
+  - python=3.12
+  - pandas
+  - jupyter

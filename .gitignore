@@ -1,0 +1,27 @@
+# data never committed
+*.h5ad
+*.h5
+*.loom
+*.rds
+*.RData
+*.parquet
+*.feather
+data/
+raw/
+/runs/
+# per-cell matrices / large intermediate
+results/**/cells_*
+results/**/*_act.csv
+# manuscript body/PDF kept local until explicit publication instruction
+manuscript/*.pdf
+manuscript/main.qmd
+manuscript/supplement.qmd
+manuscript/_freeze/
+manuscript/*_files/
+# envs / notebooks checkpoints
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.key

@@ -1,0 +1,22 @@
+--- a/dataset/filter.py
++++ b/dataset/filter.py
+@@ -118,8 +118,8 @@
+             tmp = adata.obs['gene'].value_counts()
+             df = df[df['TF'].isin(TFs)]
+             df.insert(0, 'dataset', name)
+-            df['Ncell'] = df['TF'].asType(str).map(tmp).fillna(0).asType(int)
+-            df['NP'] = df['TF'].asType(str).map(NPs).fillna(0).asType(int)
++            df['Ncell'] = df['TF'].astype(str).map(tmp).fillna(0).astype(int)
++            df['NP'] = df['TF'].astype(str).map(NPs).fillna(0).astype(int)
+             df['SPratio'] = df['Ncell'] / (df['NP'] + df['Ncell'])
+             df=df.round(4)
+             df.to_csv(f'{Type}/{name}/perturb.csv', index=False) ### perturbation results summary
+@@ -143,7 +143,7 @@
+ dataset = pd.read_csv('dataset.csv')
+ df=pd.read_csv(f'{Type}/{name}/perturb.csv')
+ 
+-adata.var.index = adata.var.index.asType(str)
++adata.var.index = adata.var.index.astype(str)
+ adata.layers['counts'] = adata.X.copy()
+ sc.pp.normalize_total(adata, target_sum=1e4)
+ adata.layers['norm'] = adata.X.copy()
