@@ -1,0 +1,5 @@
+paper	setting	full	common	fraction	key
+01	8 methods (perturbations)	174	43	0.2471264367816092	s01
+02	CollecTRI ∩ ABC (experiments)	279	210	0.7526881720430108	s02
+03	Perturb-seq (TFs)	10	5	0.5	s03a
+03	CRISPRi (TFs)	48	17	0.3541666666666667	s03b

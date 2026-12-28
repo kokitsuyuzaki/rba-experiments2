@@ -295,10 +295,14 @@ p06_mr_rep	0.79	rep
 p06_mr	0.806	rep
 p07_sel	−0.003	paired (chosen − A)
 p07_sel_ci	[−0.158, 0.061]	paired (chosen − A)
+p07_selA	+0.003	paired (A − chosen; Fig. 4c direction)
+p07_selA_ci	[−0.061, 0.158]	paired (A − chosen)
 p07_opt	+0.039	paired
 p07_opt_ci	[−0.109, 0.211]	paired
 p07_sel_int	−0.003	paired
 p07_sel_int_ci	[−0.081, 0.048]	paired
+p07_selA_int	+0.003	paired (A − chosen)
+p07_selA_int_ci	[−0.048, 0.081]	paired (A − chosen)
 p07_ch_2c	115	split json
 p07_ch_3c	60	split json
 p07_ch_A	16	split json

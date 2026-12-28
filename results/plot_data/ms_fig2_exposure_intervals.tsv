@@ -1,0 +1,18 @@
+paper_id	route	unit	N	confirmed	unknown	refuted	structural_zero	methods	lower	upper	tracked	order
+01	A	perturbation	174	0	33	141	0	decoupleR, scRegulate	0.0	0.1896551724137931	0.8103448275862069	10
+01	A	perturbation	174	0	174	0	0	metaTF	0.0	1.0	0.0	10
+01	B	perturbation	174	0	174	0	0	metaTF	0.0	1.0	0.0	11
+01	C	perturbation	174	174	0	0	0	pySCENIC, PISCES, hdWGCNA, scMINER, TIGER, metaTF, scRegulate	1.0	1.0	1.0	12
+01	C	perturbation	174	0	0	0	174	decoupleR	0.0	0.0	1.0	12
+02	A	experiment	388	0	388	0	0	CollecTRI	0.0	1.0	0.0	20
+02	C	experiment	388	0	0	0	388	CollecTRI	0.0	0.0	1.0	22
+03	A	dataset	3	0	0	2	1	DoRothEA	0.0	0.0	1.0	30
+03	C	dataset	3	3	0	0	0	SCENIC	1.0	1.0	1.0	32
+03	C	dataset	3	0	0	0	3	DoRothEA, D-AUCell, metaVIPER	0.0	0.0	1.0	32
+05	A	experiment	1423	0	1423	0	0	TFActProfiler	0.0	1.0	0.0	50
+05	C	experiment	1423	0	0	0	1423	TFActProfiler	0.0	0.0	1.0	52
+06	A	query	946	0	160	0	786	ARCHS4_Coexpression	0.0	0.16913319238900634	0.8308668076109936	60
+06	C	sample_set	1	1	0	0	0	VIPER(GSE50588)	1.0	1.0	1.0	62
+07	A	experiment	130	0	14	116	0	DoRothEA	0.0	0.1076923076923077	0.8923076923076924	70
+07	C	experiment	130	0	0	0	130	DoRothEA	0.0	0.0	1.0	72
+08	C	experiment	92	0	0	0	92	DoRothEA	0.0	0.0	1.0	82

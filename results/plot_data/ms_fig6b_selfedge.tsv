@@ -1,0 +1,7 @@
+eval_data	eval_data_source	network	network_source	metric	n	diff	ci_lo	ci_hi	resampling	cell_line
+sc01	Zhu benchmark (single cells)	TFActProfiler	TFActProfiler study	mean cell AUROC	154	0.04891896202043147	0.03150396447452068	0.06835540717759032	dataset (16)	
+sc01	Zhu benchmark (single cells)	CollecTRI	CollecTRI study	mean cell AUROC	121	0.024572106053579165	0.012225635408530553	0.04436236438517654	study	
+kd05	TFActProfiler study knockdown pseudobulk (RPE1)	TFActProfiler	TFActProfiler study	pooled AUROC	90	0.03991254553443602	0.01737704335183075	0.06284298152306624	perturbed TF (82)	RPE1
+kd05	TFActProfiler study knockdown pseudobulk (RPE1)	CollecTRI	CollecTRI study	pooled AUROC	78	0.06254246927517337	0.03308013169798567	0.10141350349908695	perturbed TF (73)	RPE1
+kd05	TFActProfiler study knockdown pseudobulk (K562)	TFActProfiler	TFActProfiler study	pooled AUROC	65	0.05142351900972586	0.02277434789395522	0.08181801982309629	perturbed TF (63)	K562
+kd05	TFActProfiler study knockdown pseudobulk (K562)	CollecTRI	CollecTRI study	pooled AUROC	51	0.06948885630579416	0.02959890345799162	0.11861295401323706	perturbed TF (51)	K562

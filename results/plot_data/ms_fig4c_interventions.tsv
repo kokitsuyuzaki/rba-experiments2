@@ -1,0 +1,13 @@
+row_id	paper_id	label_en	label_ja	metric	n	unit	delta	ci_lo	ci_hi	ci_unit
+02A	02	"CollecTRI: remove edges whose only
+evidence is the evaluation studies"	"CollecTRI：評価研究だけが根拠の
+エッジを除く"	mean scaled rank	279	experiment	0.00468526717736073	7.906388361796166e-05	0.01030313678637524	experiment bootstrap
+02S	02	"CollecTRI sign rule: published rule −
+rule chosen on the other half"	"CollecTRI の符号規則：公表規則 −
+他方の半分で選んだ規則"	AUROC (ulm)	200	study split	0.002139839578133986	-0.0	0.012383317407130398	split distribution
+07S	07	"DoRothEA design: level A −
+design chosen on the other half"	"DoRothEA の設計：信頼度 A −
+他方の半分で選んだ設計"	balanced AUPRC	200	study split	0.003202794977785938	-0.06124558325157197	0.1580479553076077	split distribution
+07O	07	"DoRothEA design chosen on one half:
+that half − the other half"	"片方の半分で選んだ DoRothEA の設計：
+その半分 − 他方の半分"	balanced AUPRC	200	study split	0.03903022810979404	-0.10871597449858836	0.21099106916905416	split distribution

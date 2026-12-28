@@ -36,8 +36,15 @@
 - 01 Prior vs Merge: 165 対、126 件 Merge 高、+0.133 [0.042, 0.212]（探索的）。
 - 照合: 01 の 43/174、順位、ρ を著者 CSV から独立再計算して一致。Dox 617/420/420 一致。
 
+## 2026-12-28 追記（原稿の全面改稿: 初代RBAの Genome Biology 形式に統一）
+- 構成・書式を ~/rba-experiments/manuscript に合わせた（Abstract B/R/C ≤250語、Keywords、Background→Results（番号付き）→Discussion（Limitations含む）→Conclusions→Methods→Supplementary information→Abbreviations→Declarations、[@key] 引用＋springer-vancouver CSL、図説明は figure_legends_{en,ja}.md、図は初出直後に埋め込み）。
+- 本文から内部記号（論文番号、経路 A/B/C、H1–H4、ファイル名）を除去し、研究名・経路名を平易な言葉に置換。build.py に lint・要旨語数・図表/補足表の初出順・引用キー日英一致の検査を追加。
+- 図は 6 枚に再構成（figures.py 全面改稿、日英別）。補足表 S1–S6 を RBA2_supplementary_tables.xlsx（scripts/manuscript/supplementary.py）に出力。
+- 文献 20 件を Crossref から作成（references.bib）。別モデルによる独立検証結果は docs/references_verification.tsv。
+- PDF は Markdown→Typst で生成（LibreOffice/Word なし。DOCX からの直接書き出しは不可）。
+
 ## 次の作業
-1. 著者による原稿確認（所属・資金・著者貢献は未記入）。補足資料（表2全行など）の日英版は未作成。
+1. 著者による原稿確認（研究資金・著者貢献・謝辞は未記入）。Genome Biology 投稿規定のページは取得不能（503）で本文語数上限は未確認。
 2. 用量反応実験（評価細胞の学習細胞中の割合を段階的に変える）は未実施。
 3. 02: RegNetwork / Pathway Commons。04 は 01 経由の監査に限定（metaTF）するかを amendments に記録。
 4. 原稿（ローカル）と最終報告。

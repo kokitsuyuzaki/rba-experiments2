@@ -1,79 +1,151 @@
-"""Build the English and Japanese manuscripts from manuscript/src/RBA2_{EN,JA}.md.
-Steps: (1) values (ms_values.py) and figures (figures.py) are produced beforehand into manuscript/build/;
-(2) {{key}} placeholders are substituted from build/numbers.json, {{TABLE:exposure}} is generated from results/tables/exposure.tsv;
-(3) consistency checks between languages (placeholder sets, every decimal number, figure/table references, citations);
-(4) pandoc -> DOCX and pandoc+typst -> PDF into manuscript/review/. Usage: python scripts/manuscript/build.py"""
-import re, json, sys, subprocess, pathlib, collections, pandas as pd
-ROOT = pathlib.Path(__file__).resolve().parents[2]; MS = ROOT / "manuscript"; B = MS / "build"; RV = MS / "review"; RV.mkdir(exist_ok=True)
-BIN = pathlib.Path("/data/conda/envs/rba2-doc/bin"); FONTS = "/data/rba/fonts"
-V = json.load(open(B / "numbers.json"))
-M = "−"
-def fx(x, d=2): return f"{x:.{d}f}".replace("-", M)
-def exposure_table(lang):
-    E = pd.read_csv(ROOT / "results/tables/exposure.tsv", sep="\t", dtype={"paper_id": str})
-    E = E[~((E.structural_zero == E.N) & (E.route.isin(["A", "B"])) & (E.paper_id == "01"))]  # 01 de novo A/B structural zeros summarised in text
-    hd = {"en": ["Study", "Method / resource", "Route", "Unit", "N", "c", "u", "Refuted", "Struct. zero", "[c/N, (c+u)/N]", "(N−u)/N"],
-          "ja": ["研究", "手法・資源", "経路", "単位", "N", "確証 c", "不明 u", "否定", "構造的ゼロ", "[c/N, (c+u)/N]", "(N−u)/N"]}[lang]
-    unit = {"en": {}, "ja": {"perturbation": "摂動", "experiment": "実験", "dataset": "データセット", "query": "クエリ", "sample_set": "試料集合"}}[lang]
-    w = [2, 8, 2, 4, 2, 2, 2, 2, 2, 4, 3]
-    rows = ["| " + " | ".join(hd) + " |", "|" + "|".join("-" * (3 * x) for x in w) + "|"]
-    key = ["paper_id", "route", "unit", "N", "confirmed", "unknown", "refuted", "structural_zero", "lower", "upper", "tracked"]
-    G = E.groupby(key, sort=True).method_or_resource.apply(lambda m: ", ".join(sorted(m))).reset_index().sort_values(["paper_id", "route"])
-    for r in G.itertuples():
-        rows.append(f"| {r.paper_id} | {r.method_or_resource} | {r.route} | {unit.get(r.unit, r.unit)} | {r.N} | {r.confirmed} | {r.unknown} | {r.refuted} | {r.structural_zero} | "
-                    f"[{fx(r.lower)}, {fx(r.upper)}] | {fx(r.tracked)} |")
-    return "\n".join(rows)
-def render(lang):
-    src = (MS / "src" / f"RBA2_{lang.upper()}.md").read_text()
-    keys = re.findall(r"\{\{([A-Za-z0-9_:]+)\}\}", src)
-    miss = [k for k in keys if not k.startswith("TABLE:") and k not in V]
-    if miss: sys.exit(f"[{lang}] missing values: {sorted(set(miss))}")
-    out = re.sub(r"\{\{TABLE:exposure\}\}", lambda m: exposure_table(lang), src)
-    out = re.sub(r"\{\{([A-Za-z0-9_]+)\}\}", lambda m: V[m.group(1)], out)
-    (B / f"RBA2_{lang.upper()}.md").write_text(out)
-    return src, out, keys
-res = {l: render(l) for l in ["en", "ja"]}
-# ---------------- consistency checks ----------------
-problems = []
-ken, kja = collections.Counter(res["en"][2]), collections.Counter(res["ja"][2])
-if set(ken) != set(kja): problems.append(f"placeholder sets differ: EN-only {sorted(set(ken) - set(kja))}, JA-only {sorted(set(kja) - set(ken))}")
-def body(t): return t.split("\n# References")[0].split("\n# 参考文献")[0]
-num = lambda t: collections.Counter(re.findall(r"[+−-]?\d+\.\d+", body(t).replace("-", M)))
-ne, nj = num(res["en"][1]), num(res["ja"][1])
-if ne != nj: problems.append(f"decimal numbers differ: EN-only {dict(ne - nj)}, JA-only {dict(nj - ne)}")
-fig = lambda t, pat: collections.Counter(re.findall(pat, body(t)))
-fe, fj = fig(res["en"][1], r"Fig\. (\d)"), fig(res["ja"][1], r"図(\d)")
-if set(fe) != set(fj): problems.append(f"figure references differ: {set(fe)} vs {set(fj)}")
-te, tj = fig(res["en"][1], r"Table (\d)"), fig(res["ja"][1], r"表(\d)")
-if set(te) != set(tj): problems.append(f"table references differ: {set(te)} vs {set(tj)}")
-ce = collections.Counter(re.findall(r"\[([1-9]\d*(?:[,–-]\s?\d+)*)\]", body(res["en"][1]))); cj = collections.Counter(re.findall(r"\[([1-9]\d*(?:[,–-]\s?\d+)*)\]", body(res["ja"][1])))
-if set(ce) != set(cj): problems.append(f"citations differ: EN-only {set(ce) - set(cj)}, JA-only {set(cj) - set(ce)}")
-refs = lambda t: t.split("\n# References")[-1] if "\n# References" in t else t.split("\n# 参考文献")[-1]
-re_en = re.findall(r"^(\d+)\. (.+)$", refs(res["en"][1]), re.M); re_ja = re.findall(r"^(\d+)\. (.+)$", refs(res["ja"][1]), re.M)
-if re_en != re_ja: problems.append("reference lists differ between languages")
-def expand(c):
-    out = []
-    for part in re.split(r",\s?", c):
-        a = re.split(r"[–-]", part); out += list(range(int(a[0]), int(a[-1]) + 1))
-    return out
-order = [n for c in re.findall(r"\[([1-9]\d*(?:[,–-]\s?\d+)*)\]", body(res["en"][1])) for n in expand(c)]
-first = list(dict.fromkeys(order))
-cited = set(order)
-if cited - {int(n) for n, _ in re_en}: problems.append(f"cited but not listed: {cited - {int(n) for n, _ in re_en}}")
-if {int(n) for n, _ in re_en} - cited: problems.append(f"listed but not cited: {({int(n) for n, _ in re_en}) - cited}")
-if first != sorted(first): problems.append(f"references not numbered in order of first citation: {first}")
-for l in ["en", "ja"]:
-    for p in re.findall(r"!\[[^\]]*\]\(([^)]+)\)", res[l][1]):
-        if not (B / p).exists(): problems.append(f"[{l}] missing figure file {p}")
-rep = B / "consistency_report.txt"
-rep.write_text("\n".join(problems) if problems else f"OK: {len(ken)} placeholders, {sum(ne.values())} decimal numbers, figures {sorted(fe)}, tables {sorted(te)}, {len(re_en)} references identical in EN/JA\n")
-print(rep.read_text())
-if problems: sys.exit(1)
+"""Build the English and Japanese manuscripts (DOCX and PDF) in the format of the first RBA manuscript (Genome Biology).
+
+    /data/conda/envs/rba2-doc/bin/python scripts/manuscript/build.py
+
+Sources (single master copies; DOCX and PDF are generated, never edited by hand):
+  manuscript/src/RBA2_{EN,JA}.md            body; numbers are {{key}} placeholders
+  manuscript/src/figure_legends_{en,ja}.md  one caption per figure ("## Figure N")
+  manuscript/src/references.bib             bibliography, cited as [@key]
+  manuscript/csl/springer-vancouver-brackets.csl
+  manuscript/build/numbers.json             written by scripts/manuscript/ms_values.py
+  manuscript/build/figures/{en,ja}/figN.png written by scripts/manuscript/figures.py
+Outputs: manuscript/review/RBA2_{EN,JA}.{docx,pdf}; manuscript/build/consistency_report.txt
+The build stops if any consistency or style check fails.
+"""
+import json, re, subprocess, sys, pathlib, collections
+ROOT = pathlib.Path(__file__).resolve().parents[2]; MS = ROOT / "manuscript"; SRC = MS / "src"; B = MS / "build"; OUT = MS / "review"
+DOC = "/data/conda/envs/rba2-doc/bin"; FONT_DIR = "/data/rba/fonts"
+NUM = json.loads((B / "numbers.json").read_text())
+NFIG = 6
+errors = []
+
+def sub(text, where):
+    def f(m):
+        k = m.group(1)
+        if k not in NUM: errors.append(f"{where}: unknown key {{{{{k}}}}}"); return m.group(0)
+        return NUM[k]
+    return re.sub(r"\{\{(\w+)\}\}", f, text)
+
+def legends(lang):
+    t = (SRC / f"figure_legends_{lang}.md").read_text(); caps = {}
+    for block in t.split("## Figure ")[1:]:
+        n = block.split("\n", 1)[0].strip(); body = block.split("\n", 1)[1].strip().split("\n---")[0].strip()
+        caps[n] = body
+    return caps
+
+def plain_caption(body, n):
+    body = re.sub(r"\s+", " ", body.replace("**", "").replace("*", ""))
+    return re.sub(rf"^(Figure|図)\s*{n}\s*[|｜]\s*", "", body)
+
+def prepare(lang):
+    L = lang.upper(); text = (SRC / f"RBA2_{L}.md").read_text(); caps = legends(lang.lower())
+    raw = text + "\n" + "\n".join(caps.values())
+    for n in range(1, NFIG + 1):
+        n = str(n); png = B / "figures" / lang.lower() / f"fig{n}.png"; marker = f"<!-- FIGURE {n} -->"
+        if not png.exists(): errors.append(f"{L}: missing {png}")
+        if text.count(marker) != 1: errors.append(f"{L}: {marker} appears {text.count(marker)} times")
+        if n not in caps: errors.append(f"{L}: no caption for figure {n}"); continue
+        cap = sub(plain_caption(caps[n], n), f"{L} legend {n}")
+        text = text.replace(marker, f"\n![{cap}]({png.relative_to(MS)}){{width=100%}}\n")
+    text = sub(text, L)
+    refs_h = "References" if lang == "EN" else "参考文献"
+    out = "\n".join([text.rstrip(), "", f"## {refs_h}", "", "::: {#refs}", ":::", ""])
+    (B / f"RBA2_{L}_built.md").write_text(out)
+    return raw, out
+
+raw = {}; built = {}
+for L in ["EN", "JA"]:
+    raw[L], built[L] = prepare(L)
+
+# ---------------- consistency checks between EN and JA ----------------
+rep = []
+ph = {L: collections.Counter(re.findall(r"\{\{(\w+)\}\}", raw[L])) for L in raw}
+if set(ph["EN"]) != set(ph["JA"]):
+    errors.append(f"placeholder sets differ: EN-only {sorted(set(ph['EN']) - set(ph['JA']))}, JA-only {sorted(set(ph['JA']) - set(ph['EN']))}")
+rep.append(f"placeholders: {len(set(ph['EN']))} distinct keys, identical sets in EN and JA: {set(ph['EN']) == set(ph['JA'])}")
+
+def body_only(t):  # drop image file paths, URLs and code spans
+    t = re.sub(r"\]\([^)]*\.png\)\{width=100%\}", "]", t)
+    return re.sub(r"https?://\S+|`[^`]*`", "", t)
+dec = {L: collections.Counter(re.findall(r"(?<![\w.])[−-]?\d+\.\d+", body_only(built[L]))) for L in built}
+if dec["EN"] != dec["JA"]:
+    errors.append(f"decimal numbers differ: EN-only {dict(dec['EN'] - dec['JA'])}, JA-only {dict(dec['JA'] - dec['EN'])}")
+rep.append(f"decimal numbers in body, captions and tables: {sum(dec['EN'].values())} in EN, identical multiset in JA: {dec['EN'] == dec['JA']}")
+
+def firsts(seq):
+    seen = []
+    for s in seq:
+        if s not in seen: seen.append(s)
+    return seen
+figref = {"EN": r"Figs?\.\s*(\d)", "JA": r"図\s*(\d)"}; tabref = {"EN": r"Table\s*(\d)", "JA": r"表\s*(\d)"}
+for name, pat in [("figure", figref), ("table", tabref)]:
+    o = {L: firsts(re.findall(pat[L], (SRC / f"RBA2_{L}.md").read_text())) for L in built}
+    if o["EN"] != o["JA"]: errors.append(f"{name} first-mention order differs: EN {o['EN']} JA {o['JA']}")
+    if o["EN"] != sorted(o["EN"], key=int): errors.append(f"{name}s are not first cited in numerical order: {o['EN']}")
+    rep.append(f"{name}s first cited in order {o['EN']} (EN) and {o['JA']} (JA)")
+for L in built:  # each figure is placed after its first mention
+    src = (SRC / f"RBA2_{L}.md").read_text()
+    for n in range(1, NFIG + 1):
+        m = re.search(figref[L].replace(r"(\d)", str(n)), src); k = src.find(f"<!-- FIGURE {n} -->")
+        if not m or m.start() > k: errors.append(f"{L}: figure {n} is placed before its first mention")
+sup = {L: firsts(re.findall(r"(?:Supplementary Table|補足表)\s*(S\d)", (SRC / f"RBA2_{L}.md").read_text().split("## Supplementary information")[0].split("## 補足資料")[0])) for L in built}
+if sup["EN"] != sup["JA"] or sup["EN"] != [f"S{i}" for i in range(1, len(sup["EN"]) + 1)]:
+    errors.append(f"supplementary tables not cited in order or differ: EN {sup['EN']} JA {sup['JA']}")
+rep.append(f"supplementary tables first cited in order {sup['EN']} (EN and JA)")
+
+cit = {L: collections.Counter(re.findall(r"\[@|;\s*@|(?<=@)([A-Za-z]\w+)", "")) for L in raw}
+cit = {L: collections.Counter(re.findall(r"(?<![\w.])@([A-Za-z]\w+)", re.sub(r"\S+@\S+\.\w+", "", raw[L]))) for L in raw}
+bib = set(re.findall(r"^@\w+\{([^,]+),", (SRC / "references.bib").read_text(), re.M))
+if cit["EN"] != cit["JA"]: errors.append(f"citations differ: EN-only {dict(cit['EN'] - cit['JA'])}, JA-only {dict(cit['JA'] - cit['EN'])}")
+if set(cit["EN"]) - bib: errors.append(f"cited but not in references.bib: {sorted(set(cit['EN']) - bib)}")
+if bib - set(cit["EN"]): errors.append(f"in references.bib but never cited: {sorted(bib - set(cit['EN']))}")
+rep.append(f"citations: {sum(cit['EN'].values())} citations of {len(set(cit['EN']))} works, identical in EN and JA; all {len(bib)} bibliography entries cited")
+
+# ---------------- style checks ----------------
+ab = built["EN"].split("## Abstract")[1].split("## Keywords")[0]
+ab = re.sub(r"\*\*(Background|Results|Conclusions)\.\*\*", "", ab)
+nw = len(re.findall(r"\S+", ab))
+if nw > 250: errors.append(f"abstract has {nw} words (limit 250)")
+rep.append(f"abstract: {nw} words (limit 250), headed Background / Results / Conclusions")
+lint = [(r"\b[Ss]tudy 0\d\b|研究0\d|研究 0\d", "internal study code"), (r"\b[Rr]oute [ABC]\b|経路 ?[ABC]\b", "route letter code"),
+        (r"\bH[1-4]\b", "hypothesis code"), (r"\w+\.(tsv|py|ipynb|json)\b", "file name"), (r"\{\{|\}\}", "unfilled placeholder"),
+        (r"\bp0\d_\w+|\brun_type\b|reaggregated_author_output", "internal identifier")]
+for L in built:
+    txt = built[L].split("**Availability of data and materials.**")[0].split("**データと資料の入手方法。**")[0]
+    txt = re.sub(r"\]\([^)]*\.png\)\{width=100%\}", "]", txt)
+    for pat, what in lint:
+        for m in re.finditer(pat, txt): errors.append(f"{L}: {what}: '{txt[max(0, m.start() - 30):m.end() + 30]}'")
+rep.append("style: no internal study codes, route letters, hypothesis codes, file names or identifiers in the text (checked)")
+
+(B / "consistency_report.txt").write_text("\n".join(rep + ([""] + ["ERRORS:"] + errors if errors else ["", "OK"])) + "\n")
+print("\n".join(rep))
+if errors:
+    print("\nERRORS:\n" + "\n".join(errors)); sys.exit(1)
+
 # ---------------- render ----------------
-env = dict(PATH=f"{BIN}:/usr/bin:/bin")
-for l in ["en", "ja"]:
-    md = f"RBA2_{l.upper()}.md"
-    subprocess.run([str(BIN / "pandoc"), md, "-o", str(RV / f"RBA2_{l.upper()}.docx"), "--resource-path=.", "--reference-doc", str(B / f"reference_{l}.docx")], cwd=B, env=env, check=True)
-    subprocess.run([str(BIN / "pandoc"), md, "-o", str(RV / f"RBA2_{l.upper()}.pdf"), "--pdf-engine=typst", f"--pdf-engine-opt=--font-path={FONTS}",
-                    "--resource-path=.", "--wrap=none", "--template", str(B / "template.typ")], cwd=B, env=env, check=True)
-print("written:", *sorted(p.name for p in RV.iterdir()))
+PRE_EN = """// Figures and tables may split across a page boundary instead of being overprinted.
+#show figure: set block(breakable: true)
+#set table(inset: 4pt)
+#show table: set par(justify: false)
+#show table: set text(size: 0.8em)
+#show figure.caption: set text(size: 0.9em)
+#show figure.caption: set par(justify: true, leading: 0.55em)
+#show figure.caption: set align(left)
+#set par(justify: true)
+"""
+PRE_JA = """#set text(font: ("Noto Sans JP", "DejaVu Sans"), lang: "ja")
+#show strong: set text(stroke: 0.022em)
+#show heading: set text(stroke: 0.03em)
+""" + PRE_EN
+(B / "preamble_en.typ").write_text(PRE_EN); (B / "preamble_ja.typ").write_text(PRE_JA)
+COMMON = ["--from=markdown+tex_math_dollars+pipe_tables", "--citeproc", f"--bibliography={SRC / 'references.bib'}",
+          f"--csl={MS / 'csl/springer-vancouver-brackets.csl'}", "--metadata=link-citations:true", f"--resource-path={MS}"]
+env = {"PATH": f"{DOC}:/usr/bin:/bin"}
+OUT.mkdir(exist_ok=True)
+for L in ["EN", "JA"]:
+    src = str(B / f"RBA2_{L}_built.md"); lang = ["--metadata=lang:" + ("en" if L == "EN" else "ja")]
+    subprocess.run([f"{DOC}/pandoc", *COMMON, *lang, "--toc", "--toc-depth=2", "-o", str(OUT / f"RBA2_{L}.docx"), src], check=True, env=env, cwd=MS)
+    subprocess.run([f"{DOC}/pandoc", *COMMON, *lang, "--pdf-engine=typst", f"--pdf-engine-opt=--font-path={FONT_DIR}",
+                    f"--include-in-header={B / ('preamble_' + L.lower() + '.typ')}", "-V", "margin.x=22mm", "-V", "margin.y=22mm",
+                    "-V", "fontsize=10pt", "-V", "papersize=a4", "-V", "mainfont=" + ("Libertinus Serif" if L == "EN" else "Noto Sans JP"), "--wrap=none", "-o", str(OUT / f"RBA2_{L}.pdf"), src], check=True, env=env, cwd=MS)
+print("written:", ", ".join(sorted(p.name for p in OUT.glob("RBA2_*.*"))))
