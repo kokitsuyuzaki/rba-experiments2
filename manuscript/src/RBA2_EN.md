@@ -195,10 +195,10 @@ AUPRC: area under the precision–recall curve; AUROC: area under the receiver o
 
 **Competing interests.** K.T. is a co-author of the TFActProfiler study [@sugimoto2026], one of the eight audited studies. It was audited with the same rules as the others, and results are reported with and without it. K.T. declares no other competing interests.
 
-**Funding.** [To be completed by the author.]
+**Funding.** This work was supported by JSPS KAKENHI (grant numbers 23K11312, 24K02011 and 24K21269) and JST A-STEP (grant number JPMJTR25UJ). Neither funder had any role in the design of the study, in the collection, analysis or interpretation of the data, or in writing the manuscript.
 
-**Authors' contributions.** [To be completed by the author.]
+**Authors' contributions.** K.T. is the sole author. K.T. conceived and designed the study, performed the audit and all analyses, prepared the figures and tables, and wrote the manuscript. K.T. read and approved the final manuscript.
 
-**Acknowledgements.** [To be completed by the author.]
+**Acknowledgements.** The author thanks the Data Science Core, and in particular Tomoyuki Nezu, for providing the AWS computing environment used for this study.
 
 **Use of generative AI and AI-assisted technologies.** Claude Code (Claude Opus 5.5, Anthropic) was used as a coding agent to implement the reproductions, analyses, figures and tables and to draft the manuscript, under the author's direction. A separate language model (Claude Sonnet) independently checked the bibliographic records and the statements attributed to each cited work. No AI system is an author. The author is responsible for the content.
