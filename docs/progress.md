@@ -20,9 +20,17 @@
 - 08 公式 RNA ベンチマーク一致（34/34）。03 Fig 3a 一致（12/12）と TF 単位 bootstrap。07 B1 再集計一致・PMID 経路A・設計選択 split-half・評価器の問題。
 - 01 全 16 データセット ULM 照合、自己 mRNA 基準線、metaTF Merge Dox 一致。文献 round 2 選別。経路暴露表（`results/tables/exposure.tsv`）。
 
+## 2026-12-28 05:40 追記
+- 01 metaTF C 制限（Dox TP53）: AUROC 全細胞 0.769 → 対照細胞のみ 0.670; 同数ランダム 0.780（1 反復）。
+- 01 PRJNA551220 完了: ULM 照合 16 データセット中 15 が許容内（extend_61 部分）。
+- 02: 両資源の A 近似除去後も CollecTRI > DoRothEA ABC（+0.055 [0.012, 0.100]）。
+- 05: ユーザー（Tsuyuzaki K）が共著者と確認。他論文と同基準で監査（批判含む）、COI 明記、05 除外の感度分析を併記。
+  01 データ: CollecTRI と差なし、自己 mRNA 未満。05 自身の KD ベンチ（RPE1/K562）: 自己 edge 除去で AUPRC −0.07〜−0.08、
+  T1（> CollecTRI）は維持、T2（学習係数の寄与）は約半分に縮小。TF 単位 bootstrap 実行中。
+- 図 4、主張表 claims.tsv、データ辞書、ノートブック 8 本を追加。
+
 ## 次の作業
-1. metaTF C 制限の結果（ctrl, rand1）を評価 → 介入表（paired.tsv）。乱数反復は計算量（1 アーム 6 h）のため 1–2 回に制限 → amendments に記録。
-2. 01 PRJNA551220 完了後に ULM 照合を確定。
-3. 図 2–5（暴露頻度, 暴露と性能, 介入, 積集合）とノートブック。
-4. 02: DoRothEA の A 除去, RegNetwork/Pathway Commons。04/05 の扱い（01 経由の監査に限定するか）。
-5. 原稿（ローカル）。最終報告で 05 の著者関係（COI）をユーザーに確認。
+1. 05 bootstrap 結果を記録。05 を含む/除く集計。
+2. 図 5（機構: 自己 edge・自己 mRNA 基準線・C 制限）、図 1/3 の仕上げ。
+3. 02: RegNetwork / Pathway Commons。04 は 01 経由の監査に限定（metaTF）するかを amendments に記録。
+4. 原稿（ローカル）と最終報告。
