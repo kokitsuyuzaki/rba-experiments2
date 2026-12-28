@@ -1,0 +1,21 @@
+run_type	analysis	outcome	control	n_perturbations	n_datasets	spearman_rho	ci_lo	ci_hi	mean_low_dose	mean_high_dose	within_dataset_rho	within_dataset_n
+reaggregated_author_output	dose_response_route_C	ULM_CollecTRI	none (raw AUROC)	155	16	0.063	-0.057	0.188	0.589	0.6	0.12	148
+reaggregated_author_output	dose_response_route_C	metaTF_Prior	none (raw AUROC)	166	17	-0.055	-0.213	0.109	0.563	0.535	0.028	158
+reaggregated_author_output	dose_response_route_C	metaTF_Merge	none (raw AUROC)	173	17	0.082	-0.214	0.345	0.659	0.704	0.137	165
+reaggregated_author_output	dose_response_route_C	pySCENIC	none (raw AUROC)	83	15	0.099	-0.266	0.41	0.621	0.668	0.113	73
+reaggregated_author_output	dose_response_route_C	PISCES	none (raw AUROC)	156	17	0.151	-0.118	0.5	0.567	0.616	0.051	148
+reaggregated_author_output	dose_response_route_C	hdWGCNA	none (raw AUROC)	117	15	-0.078	-0.329	0.118	0.556	0.548	-0.04	111
+reaggregated_author_output	dose_response_route_C	scMINER	none (raw AUROC)	158	17	0.058	-0.116	0.231	0.589	0.617	0.003	150
+reaggregated_author_output	dose_response_route_C	TIGER_CollecTRI	none (raw AUROC)	127	16	0.115	-0.065	0.284	0.56	0.582	0.054	119
+reaggregated_author_output	dose_response_route_C	scRegulate_CollecTRI	none (raw AUROC)	104	16	-0.058	-0.191	0.096	0.51	0.518	-0.078	95
+reaggregated_author_output	dose_response_route_C	metaTF_Merge	metaTF_Prior	165	17	0.089	-0.246	0.389	0.099	0.166	0.092	157
+reaggregated_author_output	dose_response_route_C	metaTF_Merge	ULM_CollecTRI	154	16	-0.053	-0.346	0.17	0.082	0.1	-0.074	147
+reaggregated_author_output	dose_response_route_C	pySCENIC	ULM_CollecTRI	82	15	-0.104	-0.379	0.123	0.049	0.037	-0.154	72
+reaggregated_author_output	dose_response_route_C	PISCES	ULM_CollecTRI	138	16	0.089	-0.1	0.349	-0.018	0.006	0.036	131
+reaggregated_author_output	dose_response_route_C	hdWGCNA	ULM_CollecTRI	112	15	-0.073	-0.337	0.189	-0.039	-0.062	-0.094	106
+reaggregated_author_output	dose_response_route_C	scMINER	ULM_CollecTRI	139	16	-0.044	-0.263	0.154	-0.0	0.013	-0.131	132
+reaggregated_author_output	dose_response_route_C	TIGER_CollecTRI	ULM_CollecTRI	122	15	0.041	-0.091	0.148	-0.02	-0.015	-0.08	115
+reaggregated_author_output	dose_response_route_C	scRegulate_CollecTRI	ULM_CollecTRI	104	16	-0.026	-0.234	0.114	-0.111	-0.09	-0.119	95
+reaggregated_author_output	same_TF_count_route_B_proxy	metaTF_Prior	none (raw AUROC)	166	17	0.078	-0.126	0.363	0.546	0.552		87
+reaggregated_author_output	same_TF_count_route_B_proxy	ULM_CollecTRI	none (raw AUROC)	155	16	-0.033	-0.22	0.178	0.603	0.588		84
+reaggregated_author_output	same_TF_count_route_B_proxy	metaTF_Prior	ULM_CollecTRI	154	16	0.07	-0.046	0.263	-0.044	-0.032		84
