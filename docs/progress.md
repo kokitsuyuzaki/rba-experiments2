@@ -29,8 +29,15 @@
   T1（> CollecTRI）は維持、T2（学習係数の寄与）は約半分に縮小。TF 単位 bootstrap 実行中。
 - 図 4、主張表 claims.tsv、データ辞書、ノートブック 8 本を追加。
 
+## 2026-12-28 07:10 追記（論文化）
+- 英語草稿と日本語全文を共通の数値表（manuscript/build/numbers.json, results/tables/manuscript_values.tsv）から生成。
+  manuscript/review/RBA2_{EN,JA}.{pdf,docx}（git 管理外）。日英整合検査 OK（差し込み 179、小数一致、図 1–5・表 1–3・文献 10 一致）。
+- 主解析: exposure_vs_performance.py。17 層中 12 層推定不能、5 層は記述値のみ（01 C: ρ=−0.082、非暴露 1 手法）。
+- 01 Prior vs Merge: 165 対、126 件 Merge 高、+0.133 [0.042, 0.212]（探索的）。
+- 照合: 01 の 43/174、順位、ρ を著者 CSV から独立再計算して一致。Dox 617/420/420 一致。
+
 ## 次の作業
-1. 05 bootstrap 結果を記録。05 を含む/除く集計。
-2. 図 5（機構: 自己 edge・自己 mRNA 基準線・C 制限）、図 1/3 の仕上げ。
+1. 著者による原稿確認（所属・資金・著者貢献は未記入）。補足資料（表2全行など）の日英版は未作成。
+2. 用量反応実験（評価細胞の学習細胞中の割合を段階的に変える）は未実施。
 3. 02: RegNetwork / Pathway Commons。04 は 01 経由の監査に限定（metaTF）するかを amendments に記録。
 4. 原稿（ローカル）と最終報告。

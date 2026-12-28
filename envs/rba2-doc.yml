@@ -1,0 +1,12 @@
+name: rba2-doc
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - pandoc=3.6
+  - typst
+  - python-docx
+  - pypdf
+  - pymupdf
+  - matplotlib
+  - pandas
+  - pyyaml

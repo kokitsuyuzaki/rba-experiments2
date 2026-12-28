@@ -15,17 +15,18 @@ A = pd.concat([B, add[["method", "n", "diff", "ci_lo", "ci_hi"]].assign(source="
 A.to_csv(PD / "fig5a_own_mrna.tsv", sep="\t", index=False)
 rows = []
 for r in P5[P5.comparator == "ulm_tfactprofiler_all_no_self"].itertuples():
-    rows.append(dict(label="01 sc data: TFActProfiler", diff=r.diff, ci_lo=r.ci_lo, ci_hi=r.ci_hi, paper="05"))
+    rows.append(dict(label="01 sc data: TFActProfiler", diff=r.diff, ci_lo=r.ci_lo, ci_hi=r.ci_hi, paper="05", eval_data_source="01 (single-cell)", network_source="05 TFActProfiler", metric="mean cell AUROC"))
 S = pd.read_csv(T / "p01_selfexpr.tsv", sep="\t").pivot_table(index=["perturbation", "dataset"], columns="condition", values="p01_auroc").dropna(subset=["ulm_collectri", "ulm_collectri_no_self"]).reset_index()
 S["x"] = S.ulm_collectri - S.ulm_collectri_no_self; g = {u: S.x[S.dataset == u].values for u in S.dataset.unique()}; rng = np.random.default_rng(5)
 bs = [np.concatenate([g[u] for u in rng.choice(list(g), len(g))]).mean() for _ in range(2000)]
-rows.append(dict(label="01 sc data: CollecTRI", diff=S.x.mean(), ci_lo=np.percentile(bs, 2.5), ci_hi=np.percentile(bs, 97.5), paper="01"))
+rows.append(dict(label="01 sc data: CollecTRI", diff=S.x.mean(), ci_lo=np.percentile(bs, 2.5), ci_hi=np.percentile(bs, 97.5), paper="01", eval_data_source="01 (single-cell)", network_source="02 CollecTRI", metric="mean cell AUROC"))
 kb = T / "p05_kd_bench_bootstrap.tsv"
 if kb.exists():
     K = pd.read_csv(kb, sep="\t")
     for r in K[(K.arm.isin(["TFActProfiler", "CollecTRI"])) & K.comparator.str.endswith("_noself")].itertuples():
-        rows.append(dict(label=f"05 KD {r.cell_line}: {r.arm}", diff=r.diff, ci_lo=r.ci_lo, ci_hi=r.ci_hi, paper="05" if r.arm == "TFActProfiler" else "01"))
-SE = pd.DataFrame(rows); SE.to_csv(PD / "fig5b_selfedge.tsv", sep="\t", index=False)
+        rows.append(dict(label=f"05 KD {r.cell_line}: {r.arm}", diff=r.diff, ci_lo=r.ci_lo, ci_hi=r.ci_hi, paper="05" if r.arm == "TFActProfiler" else "01",
+                          eval_data_source=f"05 KD pseudobulk ({r.cell_line})", network_source="05 TFActProfiler" if r.arm == "TFActProfiler" else "02 CollecTRI", metric="pooled AUROC (TF bootstrap)"))
+SE = pd.DataFrame(rows).rename(columns={"paper": "colour_slot_legacy"}); SE.to_csv(PD / "fig5b_selfedge.tsv", sep="\t", index=False)
 M = pd.read_csv("/data/rba2/runs/r01_metatf_crestrict_v1/eval_arms.tsv", sep="\t") if pathlib.Path("/data/rba2/runs/r01_metatf_crestrict_v1/eval_arms.tsv").exists() else pd.read_csv(PD / "fig5c_metatf.tsv", sep="\t")
 M = M[["arm", "p01_auroc", "p01_ap"]]; M.to_csv(PD / "fig5c_metatf.tsv", sep="\t", index=False)
 fig, axes = plt.subplots(1, 3, figsize=(13, 4.4), gridspec_kw=dict(width_ratios=[1.25, 1.2, 0.75]))
@@ -38,7 +39,7 @@ ax.set_xlabel("AUROC difference: method − TF own mRNA", color=INK2)
 ax.set_title("a  01: no method exceeds own-mRNA baseline", loc="left", fontsize=10, color=INK)
 ax = axes[1]
 for i, r in SE.iterrows():
-    c = C05 if r.paper == "05" else C01
+    c = C05 if r.network_source.startswith("05") else C01
     ax.plot([r.ci_lo, r.ci_hi], [i, i], color=c, lw=1.6); ax.plot(r["diff"], i, "o", color=c, ms=6)
 ax.axvline(0, color=GRID, lw=1, zorder=0); ax.set_yticks(range(len(SE))); ax.set_yticklabels(SE.label, fontsize=7.5, color=INK2); ax.invert_yaxis()
 ax.set_xlabel("AUROC loss when self-edges are removed", color=INK2)

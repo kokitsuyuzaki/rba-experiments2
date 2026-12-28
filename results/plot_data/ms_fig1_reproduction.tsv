@@ -1,0 +1,177 @@
+paper_id	panel	method	metric	reported	ours	abs_diff	tolerance	status	value_source	run_type	run_id	note	pid
+01	text/Fig summary	metaTF	coverage	0.994	0.994253	0.00025300000000005873	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=173; reaggregate status=match	01
+01	text/Fig summary	pySCENIC	coverage	0.477	0.477011	1.1000000000038757e-05	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=83; reaggregate status=match	01
+01	text/Fig summary	decoupleR	coverage	0.891	0.890805	0.00019500000000005624	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	PISCES	coverage	0.897	0.896552	0.00044800000000000395	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=156; reaggregate status=match	01
+01	text/Fig summary	hdWGCNA	coverage	0.672	0.672414	0.00041399999999991444	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=117; reaggregate status=match	01
+01	text/Fig summary	scMINER	coverage	0.908	0.908046	4.599999999999049e-05	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=158; reaggregate status=match	01
+01	text/Fig summary	TIGER	coverage	0.736	0.735632	0.00036800000000003497	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=128; reaggregate status=match	01
+01	text/Fig summary	scRegulate	coverage	0.598	0.597701	0.0002989999999999382	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=104; reaggregate status=match	01
+01	text/Fig summary	metaTF	auroc_mean	0.681	0.681481	0.0004809999999999537	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=173; reaggregate status=match	01
+01	text/Fig summary	pySCENIC	auroc_mean	0.645	0.644724	0.000276000000000054	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=83; reaggregate status=match	01
+01	text/Fig summary	decoupleR	auroc_mean	0.597	0.596549	0.0004509999999999792	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	PISCES	auroc_mean	0.591	0.591296	0.000296000000000074	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=156; reaggregate status=match	01
+01	text/Fig summary	hdWGCNA	auroc_mean	0.552	0.551718	0.00028200000000000447	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=117; reaggregate status=match	01
+01	text/Fig summary	scMINER	auroc_mean	0.603	0.603198	0.00019800000000003148	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=158; reaggregate status=match	01
+01	text/Fig summary	TIGER	auroc_mean	0.543	0.54324	0.00023999999999990695	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=128; reaggregate status=match	01
+01	text/Fig summary	scRegulate	auroc_mean	0.514	0.51372	0.000280000000000058	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=104; reaggregate status=match	01
+01	text/Fig summary	random	auroc_mean	0.505	0.505349	0.0003490000000000437	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=174; reaggregate status=match	01
+01	text/Fig summary	metaTF	ap_median	0.179	0.17893	6.999999999998674e-05	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=173; reaggregate status=match	01
+01	text/Fig summary	pySCENIC	ap_median	0.146	0.145693	0.0003070000000000017	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=83; reaggregate status=match	01
+01	text/Fig summary	decoupleR	ap_median	0.102	0.101972	2.8000000000000247e-05	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	PISCES	ap_median	0.094	0.093748	0.0002520000000000022	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=156; reaggregate status=match	01
+01	text/Fig summary	hdWGCNA	ap_median	0.102	0.102416	0.0004159999999999997	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=117; reaggregate status=match	01
+01	text/Fig summary	scMINER	ap_median	0.099	0.098906	9.400000000001074e-05	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=158; reaggregate status=match	01
+01	text/Fig summary	TIGER	ap_median	0.099	0.09925	0.0002500000000000002	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=128; reaggregate status=match	01
+01	text/Fig summary	scRegulate	ap_median	0.079	0.078972	2.8000000000000247e-05	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=104; reaggregate status=match	01
+01	text/Fig summary	random	ap_median	0.06	0.060113	0.00011300000000000199	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=174; reaggregate status=match	01
+01	text/Fig summary	metaTF	nrank_mean	0.327	0.327317	0.0003170000000000117	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=173; reaggregate status=match	01
+01	text/Fig summary	pySCENIC	nrank_mean	0.352	0.352489	0.0004890000000000172	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=83; reaggregate status=match	01
+01	text/Fig summary	decoupleR	nrank_mean	0.413	0.41296	3.999999999998449e-05	0.0005	match	text	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	PISCES	nrank_mean	0.427	0.426955	4.500000000001725e-05	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=156; reaggregate status=match	01
+01	text/Fig summary	hdWGCNA	nrank_mean	0.458	0.457817	0.00018300000000004424	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=117; reaggregate status=match	01
+01	text/Fig summary	scMINER	nrank_mean	0.42	0.419501	0.0004989999999999717	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=158; reaggregate status=match	01
+01	text/Fig summary	TIGER	nrank_mean	0.458	0.458285	0.0002849999999999797	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=128; reaggregate status=match	01
+01	text/Fig summary	scRegulate	nrank_mean	0.449	0.448504	0.0004959999999999964	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=95; reaggregate status=match	01
+01	text/Fig summary	random	nrank_mean	0.496	0.496219	0.00021900000000002473	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=174; reaggregate status=match	01
+01	text/Fig summary	metaTF_PUIC	auroc_mean	0.431	0.430811	0.00018899999999999473	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=174; reaggregate status=match	01
+01	text/Fig summary	metaTF_Prior	auroc_mean	0.549	0.54932	0.00031999999999998696	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=166; reaggregate status=match	01
+01	text/Fig summary	ULM_CollecTRI	auroc_mean	0.595	0.594506	0.0004939999999999944	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	AUCell_CollecTRI	auroc_mean	0.568	0.568325	0.0003250000000000197	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	VIPER_CollecTRI	auroc_mean	0.577	0.577077	7.699999999999374e-05	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	GSEA_CollecTRI	auroc_mean	0.517	0.517289	0.0002889999999999837	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	GSVA_CollecTRI	auroc_mean	0.577	0.577233	0.00023300000000003873	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	MDT_CollecTRI	auroc_mean	0.523	0.523009	8.999999999925734e-06	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	MLM_CollecTRI	auroc_mean	0.573	0.573309	0.0003090000000000037	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	ORA_CollecTRI	auroc_mean	0.498	0.497624	0.00037599999999998746	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=140; reaggregate status=match	01
+01	text/Fig summary	UDT_CollecTRI	auroc_mean	0.544	0.543685	0.00031500000000006523	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	WAGGR_CollecTRI	auroc_mean	0.594	0.59389	0.00010999999999994348	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	Zscore_CollecTRI	auroc_mean	0.595	0.595435	0.0004350000000000742	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=155; reaggregate status=match	01
+01	text/Fig summary	UCell_CollecTRI	auroc_mean	0.555	0.55462	0.00038000000000004697	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=149; reaggregate status=match	01
+01	text/Fig summary	Consensus_TFLink	auroc_mean	0.566	0.565859	0.00014099999999994672	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=98; reaggregate status=match	01
+01	text/Fig summary	Consensus_ChIP-Atlas	auroc_mean	0.584	0.584367	0.0003670000000000062	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=148; reaggregate status=match	01
+01	text/Fig summary	pySCENIC_ULM	auroc_mean	0.678	0.677789	0.00021100000000007224	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=81; reaggregate status=match	01
+01	text/Fig summary	metaTF_ULM	auroc_mean	0.701	0.700983	1.6999999999933735e-05	0.0005	match	fig	reaggregated_author_output	author_csv_b904196	n=173; reaggregate status=match	01
+01	per-perturbation (Dox, n=1)	ULM_CollecTRI	p01_ap_mean	0.9231246330924688	0.9231246330924688	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (Dox, n=1)	ULM_CollecTRI	p01_auroc_mean	0.9572395455644188	0.9572395455644188	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (Dox, n=1)	ULM_CollecTRI	p01_ep_mean	0.0	0.0	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (Dox, n=1)	ULM_CollecTRI	p01_nrank_mean	0.0632737390382656	0.0632737390382656	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (Mock, n=1)	ULM_CollecTRI	p01_ap_mean	0.4399298474520317	0.4378487565338536	0.0020810909181780968	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.002081	01
+01	per-perturbation (Mock, n=1)	ULM_CollecTRI	p01_auroc_mean	0.5467909410514267	0.5455313563840696	0.0012595846673570943	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.00126	01
+01	per-perturbation (Mock, n=1)	ULM_CollecTRI	p01_ep_mean	0.3576158940397351	0.3554817275747508	0.002134166464984266	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.002134	01
+01	per-perturbation (Mock, n=1)	ULM_CollecTRI	p01_nrank_mean	0.4582326226682997	0.4595374936790078	0.0013048710107080863	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.001305	01
+01	per-perturbation (PRJNA524331, n=20)	ULM_CollecTRI	p01_ap_mean	0.30637361224648896	0.3066056344689151	0.00023202222242613146	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.004788	01
+01	per-perturbation (PRJNA524331, n=20)	ULM_CollecTRI	p01_auroc_mean	0.5905573670610229	0.5909810704881449	0.0004237034271219464	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.00743	01
+01	per-perturbation (PRJNA524331, n=20)	ULM_CollecTRI	p01_ep_mean	0.021083181110357035	0.0211067575136594	2.3576403302364574e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.000548	01
+01	per-perturbation (PRJNA524331, n=20)	ULM_CollecTRI	p01_nrank_mean	0.4170362236579635	0.41661720868061414	0.00041901497734936344	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.007413	01
+01	per-perturbation (UPR_epistasis, n=1)	ULM_CollecTRI	p01_ap_mean	0.2866515790611855	0.2865994934774819	5.2085583703564975e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=5.209e-05	01
+01	per-perturbation (UPR_epistasis, n=1)	ULM_CollecTRI	p01_auroc_mean	0.6568708375043661	0.6567554284755331	0.0001154090288330023	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0001154	01
+01	per-perturbation (UPR_epistasis, n=1)	ULM_CollecTRI	p01_ep_mean	0.0113100848256361	0.0113100848256361	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (UPR_epistasis, n=1)	ULM_CollecTRI	p01_nrank_mean	0.3848314386484354	0.3851011744484922	0.00026973580005679176	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0002697	01
+01	per-perturbation (WTX_DIFFEX, n=2)	ULM_CollecTRI	p01_ap_mean	0.08545599709790469	0.08545599709790469	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (WTX_DIFFEX, n=2)	ULM_CollecTRI	p01_auroc_mean	0.5120806145328545	0.5120806145328545	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (WTX_DIFFEX, n=2)	ULM_CollecTRI	p01_ep_mean	0.060563603065475244	0.060563603065475244	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (WTX_DIFFEX, n=2)	ULM_CollecTRI	p01_nrank_mean	0.49675636945646173	0.49675636945646173	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (exp10, n=1)	ULM_CollecTRI	p01_ap_mean	0.4953702796080497	0.4953702796080497	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (exp10, n=1)	ULM_CollecTRI	p01_auroc_mean	0.895593957777982	0.895593957777982	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (exp10, n=1)	ULM_CollecTRI	p01_ep_mean	0.0	0.0	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (exp10, n=1)	ULM_CollecTRI	p01_nrank_mean	0.1052540913006029	0.1052540913006029	0.0	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0	01
+01	per-perturbation (exp7, n=7)	ULM_CollecTRI	p01_ap_mean	0.17334563167058012	0.17338152809226584	3.58964216857216e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0002513	01
+01	per-perturbation (exp7, n=7)	ULM_CollecTRI	p01_auroc_mean	0.5446768098035422	0.5447141186512342	3.730884769204135e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0002612	01
+01	per-perturbation (exp7, n=7)	ULM_CollecTRI	p01_ep_mean	0.06482483597104292	0.06479604109422742	2.8794876815507742e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0002016	01
+01	per-perturbation (exp7, n=7)	ULM_CollecTRI	p01_nrank_mean	0.4553647191756446	0.4553825831817466	1.7864006102041863e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.000125	01
+01	per-perturbation (exp8, n=26)	ULM_CollecTRI	p01_ap_mean	0.1485709550770136	0.14844710763630412	0.00012384744070947917	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.002234	01
+01	per-perturbation (exp8, n=26)	ULM_CollecTRI	p01_auroc_mean	0.5752342082429799	0.5746688515021474	0.0005653567408324678	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.005322	01
+01	per-perturbation (exp8, n=26)	ULM_CollecTRI	p01_ep_mean	0.0638532156412081	0.06386356642976238	1.0350788554269741e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.005988	01
+01	per-perturbation (exp8, n=26)	ULM_CollecTRI	p01_nrank_mean	0.4350270340497148	0.4355273707560893	0.0005003367063745046	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.004483	01
+01	per-perturbation (extend_61, n=14)	ULM_CollecTRI	p01_ap_mean	0.1292877646660608	0.12934397403610745	5.620937004666149e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.01021	01
+01	per-perturbation (extend_61, n=14)	ULM_CollecTRI	p01_auroc_mean	0.6193678814935771	0.6164267783414771	0.0029411031521000552	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.03698	01
+01	per-perturbation (extend_61, n=14)	ULM_CollecTRI	p01_ep_mean	0.08425094452932512	0.09250838506951096	0.008257440540185845	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.02299	01
+01	per-perturbation (extend_61, n=14)	ULM_CollecTRI	p01_nrank_mean	0.3903125891402322	0.3936087639912473	0.003296174851015077	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.03886	01
+01	per-perturbation (k562_tfs_7, n=1)	ULM_CollecTRI	p01_ap_mean	0.0970043313059974	0.0973418058050247	0.00033747449902730986	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0003375	01
+01	per-perturbation (k562_tfs_7, n=1)	ULM_CollecTRI	p01_auroc_mean	0.5452900722804658	0.5430681749078423	0.0022218973726234603	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.002222	01
+01	per-perturbation (k562_tfs_7, n=1)	ULM_CollecTRI	p01_ep_mean	0.0691358024691358	0.0709046454767726	0.0017688430076368	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.001769	01
+01	per-perturbation (k562_tfs_7, n=1)	ULM_CollecTRI	p01_nrank_mean	0.4679248250373516	0.4699788204880631	0.002053995450711499	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.002054	01
+01	per-perturbation (pilot, n=4)	ULM_CollecTRI	p01_ap_mean	0.1715281512787074	0.1713095896857597	0.00021856159294769695	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.00162	01
+01	per-perturbation (pilot, n=4)	ULM_CollecTRI	p01_auroc_mean	0.5068617140597198	0.5071400504886111	0.0002783364288913015	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.001059	01
+01	per-perturbation (pilot, n=4)	ULM_CollecTRI	p01_ep_mean	0.1019441320608632	0.10208855801531952	0.0001444259544563231	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.0008196	01
+01	per-perturbation (pilot, n=4)	ULM_CollecTRI	p01_nrank_mean	0.5025233661449795	0.5022138110447043	0.00030955510027519395	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.001051	01
+01	per-perturbation (pilot_14, n=9)	ULM_CollecTRI	p01_ap_mean	0.30957141870792393	0.3088224801080474	0.0007489385998765141	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.004309	01
+01	per-perturbation (pilot_14, n=9)	ULM_CollecTRI	p01_auroc_mean	0.6153747538755011	0.6148277903844547	0.0005469634910464372	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.002632	01
+01	per-perturbation (pilot_14, n=9)	ULM_CollecTRI	p01_ep_mean	0.15605775416012949	0.1560869918176558	2.9237657526326455e-05	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.005836	01
+01	per-perturbation (pilot_14, n=9)	ULM_CollecTRI	p01_nrank_mean	0.4017438290911791	0.402574432257869	0.0008306031666898694	0.02	match	author_output_csv	patched_official_rerun	r01_full_patched_v1	max per-perturbation |diff|=0.004341	01
+02	Fig 2B	collecTRI	mcAUROC	0.73	0.7266608774662018	0.0033391225337982	0.005	match	text	official_rerun	r02_official_v120	CollecTRI Zenodo 8192729	02
+02	Fig 2B	collecTRI	mcAUPRC	0.77	0.7708445191383362	0.0008445191383361639	0.005	match	text	official_rerun	r02_official_v120	CollecTRI Zenodo 8192729	02
+02	Fig 2B	ABC	mcAUROC	0.66	0.6818828582763672	0.021882858276367156	0.02	within_2x_tol	figure_read	official_rerun	r02_official_v120	current resource versions	02
+02	Fig 2B	ABC	mcAUPRC	0.7	0.7279972434043884	0.027997243404388472	0.02	within_2x_tol	figure_read	official_rerun	r02_official_v120	current resource versions	02
+02	Fig 2B	ABCD	mcAUROC	0.61	0.6253073811531067	0.015307381153106703	0.02	match	figure_read	official_rerun	r02_official_v120	current resource versions	02
+02	Fig 2B	ABCD	mcAUPRC	0.64	0.6703256666660309	0.03032566666603087	0.02	within_2x_tol	figure_read	official_rerun	r02_official_v120	current resource versions	02
+02	Fig 2B	chea3_ARCHS4_Coexpression	mcAUROC	0.57	0.6084656715393066	0.03846567153930669	0.02	within_2x_tol	figure_read	official_rerun	r02_official_v120	current resource versions	02
+02	Fig 2B	chea3_ARCHS4_Coexpression	mcAUPRC	0.61	0.6794753968715668	0.06947539687156679	0.02	mismatch	figure_read	official_rerun	r02_official_v120	current resource versions	02
+06	Fig 1A	Enrichr_Queries	ROC_AUC	0.73	0.7342823069187372	0.004282306918737211	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1		06
+06	Fig 1A	Enrichr_Queries	PR_AUC	0.725	0.7250409602755328	4.0960275532797574e-05	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC	06
+06	Fig 1A	ARCHS4_Coexpression	ROC_AUC	0.7	0.6972949481292099	0.002705051870790065	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1		06
+06	Fig 1A	ARCHS4_Coexpression	PR_AUC	0.71	0.7133311562207888	0.0033311562207888334	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC	06
+06	Fig 1A	GTEx_Coexpression	ROC_AUC	0.685	0.6878253057000809	0.0028253057000808823	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1		06
+06	Fig 1A	GTEx_Coexpression	PR_AUC	0.7	0.7035261289498094	0.003526128949809415	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC	06
+06	Fig 1A	Literature_ChIP-seq	ROC_AUC	0.685	0.6836436577393264	0.0013563422606736042	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1		06
+06	Fig 1A	Literature_ChIP-seq	PR_AUC	0.695	0.6889865261383649	0.006013473861635088	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC	06
+06	Fig 1A	ENCODE_ChIP-seq	ROC_AUC	0.635	0.6369311725933572	0.0019311725933571777	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1		06
+06	Fig 1A	ENCODE_ChIP-seq	PR_AUC	0.66	0.6638193855096278	0.003819385509627793	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC	06
+06	Fig 1A	ReMap_ChIP-seq	ROC_AUC	0.62	0.6221702775129481	0.002170277512948071	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1		06
+06	Fig 1A	ReMap_ChIP-seq	PR_AUC	0.63	0.6285860505844311	0.001413949415568938	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC	06
+06	Fig 1A	MeanRank	ROC_AUC	0.79	0.8057707978178957	0.0157707978178957	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1		06
+06	Fig 1A	MeanRank	PR_AUC	0.78	0.7948608117075969	0.0148608117075969	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC	06
+06	Fig 1A	TopRank	ROC_AUC	0.77	0.7812220920175749	0.011222092017574847	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1		06
+06	Fig 1A	TopRank	PR_AUC	0.77	0.7785494068906859	0.00854940689068584	0.02	match	figure_read	independent_reimpl	r06_chea3_reimpl_v1	PR: sklearn AP vs PRROC	06
+03	Fig. 3a (perturbseq_13)	DoRothEA	AUROC	0.5424876847290641	0.5424876847290641	0.0	1e-06	match	author_output_rds	reaggregated_author_output	r03_reaggregate_v1	pos/neg 14/116, coverage 5	03
+03	Fig. 3a (perturbseq_7)	DoRothEA	AUROC	0.752	0.7518472906403941	0.00015270935960587373	0.0005	match	text	reaggregated_author_output	r03_reaggregate_v1	pos/neg 14/116, coverage 5	03
+03	Fig. 3a (crispri)	DoRothEA	AUROC	0.608	0.6077771768523527	0.00022282314764732192	0.0005	match	text	reaggregated_author_output	r03_reaggregate_v1	pos/neg 43/2150, coverage 17	03
+03	Fig. 3a (perturbseq_13)	D-AUCell	AUROC	0.5301724137931034	0.5301724137931034	0.0	1e-06	match	author_output_rds	reaggregated_author_output	r03_reaggregate_v1	pos/neg 14/116, coverage 5	03
+03	Fig. 3a (perturbseq_7)	D-AUCell	AUROC	0.629	0.6286945812807881	0.0003054187192118585	0.0005	match	text	reaggregated_author_output	r03_reaggregate_v1	pos/neg 14/116, coverage 5	03
+03	Fig. 3a (crispri)	D-AUCell	AUROC	0.626	0.6259167117360735	8.328826392645095e-05	0.0005	match	text	reaggregated_author_output	r03_reaggregate_v1	pos/neg 43/2150, coverage 17	03
+03	Fig. 3a (perturbseq_13)	metaVIPER	AUROC	0.4464285714285714	0.4464285714285714	0.0	1e-06	match	author_output_rds	reaggregated_author_output	r03_reaggregate_v1	pos/neg 14/116, coverage 5	03
+03	Fig. 3a (perturbseq_7)	metaVIPER	AUROC	0.533	0.5326354679802956	0.0003645320197044333	0.0005	match	text	reaggregated_author_output	r03_reaggregate_v1	pos/neg 14/116, coverage 5	03
+03	Fig. 3a (crispri)	metaVIPER	AUROC	0.5171660356949702	0.5171660356949702	0.0	1e-06	match	author_output_rds	reaggregated_author_output	r03_reaggregate_v1	pos/neg 43/2150, coverage 17	03
+03	Fig. 3a (perturbseq_13)	SCENIC	AUROC	0.4744458128078818	0.4744458128078818	0.0	1e-06	match	author_output_rds	reaggregated_author_output	r03_reaggregate_v1	pos/neg 14/116, coverage 5	03
+03	Fig. 3a (perturbseq_7)	SCENIC	AUROC	0.631	0.6311576354679803	0.00015763546798031047	0.0005	match	text	reaggregated_author_output	r03_reaggregate_v1	pos/neg 14/116, coverage 5	03
+03	Fig. 3a (crispri)	SCENIC	AUROC	0.5243266630611141	0.5243266630611141	0.0	1e-06	match	author_output_rds	reaggregated_author_output	r03_reaggregate_v1	pos/neg 43/2150, coverage 17	03
+07	Fig. 5C B1 normal	DoRothEA level A	AUPRC	0.709	0.7084560548300967	0.0005439451699033038	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0020; coverage 49 (paper read 49)	07
+07	Fig. 5C B1 normal	DoRothEA level B	AUPRC	0.627	0.6364533197716798	0.009453319771679847	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0037; coverage 55 (paper read 55)	07
+07	Fig. 5C B1 normal	DoRothEA level C	AUPRC	0.606	0.6130523024759078	0.0070523024759078234	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0019; coverage 69 (paper read 69)	07
+07	Fig. 5C B1 normal	DoRothEA level D	AUPRC	0.611	0.6104481677506708	0.0005518322493291983	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0017; coverage 84 (paper read 84)	07
+07	Fig. 5C B1 normal	DoRothEA level E	AUPRC	0.551	0.5570240449263221	0.006024044926322025	0.02	match	figure_read	reaggregated_author_output	r07_b1_reaggregate_v1	seed SD 0.0023; coverage 93 (paper read 93)	07
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mlm	AUROC_median	0.62	0.6185607657946618	0.0014392342053382023	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mlm	AUPRC_median	0.667	0.6675593258938957	0.0005593258938956236	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	consensus	AUROC_median	0.611	0.6110180007483212	1.800074832125631e-05	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	consensus	AUPRC_median	0.661	0.6602706355660417	0.0007293644339583238	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	ulm	AUROC_median	0.589	0.5882157686038929	0.0007842313961070602	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	ulm	AUPRC_median	0.641	0.63932773630394	0.0016722636960599946	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_wsum	AUROC_median	0.59	0.5907279687647586	0.0007279687647586686	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_wsum	AUPRC_median	0.638	0.6385065996768912	0.0005065996768911507	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_wmean	AUROC_median	0.59	0.5907279687647586	0.0007279687647586686	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_wmean	AUPRC_median	0.638	0.6385065996768912	0.0005065996768911507	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	ora	AUROC_median	0.604	0.6017641975227042	0.002235802477295823	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	ora	AUPRC_median	0.632	0.6302362974107372	0.0017637025892628388	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	aucell	AUROC_median	0.612	0.6103437765901366	0.0016562234098633777	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	aucell	AUPRC_median	0.629	0.6248103759902992	0.004189624009700799	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	corr_wsum	AUROC_median	0.573	0.572718384984035	0.0002816150159649089	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	corr_wsum	AUPRC_median	0.628	0.6268716669856366	0.0011283330143634362	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	viper	AUROC_median	0.557	0.5595292145376651	0.002529214537665081	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	viper	AUPRC_median	0.613	0.6132929325817228	0.00029293258172280456	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	wsum	AUROC_median	0.554	0.5529047719085888	0.001095228091411271	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	wsum	AUPRC_median	0.611	0.6114046062801815	0.00040460628018146316	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_fgsea	AUROC_median	0.561	0.5607145254280502	0.0002854745719498286	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	norm_fgsea	AUPRC_median	0.599	0.5999182928404702	0.0009182928404701807	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mdt	AUROC_median	0.561	0.5619655103570772	0.0009655103570771484	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	mdt	AUPRC_median	0.584	0.5869402849187231	0.002940284918723113	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	corr_wmean	AUROC_median	0.571	0.5692862156046063	0.0017137843953936027	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	corr_wmean	AUPRC_median	0.58	0.5787824324556486	0.0012175675443513168	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	fgsea	AUROC_median	0.555	0.5515486033883333	0.0034513966116667127	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	fgsea	AUPRC_median	0.552	0.5505042101103519	0.001495789889648158	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	wmean	AUROC_median	0.543	0.5402177306889387	0.0027822693110612917	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	wmean	AUPRC_median	0.544	0.5451309190279526	0.0011309190279525927	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	gsva	AUROC_median	0.531	0.5331742586176119	0.0021742586176118905	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	gsva	AUPRC_median	0.532	0.5325013596696995	0.0005013596696994416	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	udt	AUROC_median	0.527	0.5264308303606756	0.0005691696393244072	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08
+08	Supp. Fig. S3C (RNA, 92 exp/40 TF)	udt	AUPRC_median	0.658	0.6575849432972247	0.00041505670277530715	0.02	match	figure_read	official_rerun	r08_official_rna_v1	300-dpi read, ~0.003	08

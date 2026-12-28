@@ -29,3 +29,7 @@ paper_id	method_or_resource	route	unit	N	confirmed	unknown	refuted	structural_ze
 01	scMINER	A	perturbation	174	0	0	0	174	de novo SJARACNe network; no external prior	docs/audits/01.md	0.0	0.0	1.0
 01	scMINER	B	perturbation	174	0	0	0	174	de novo SJARACNe network; no external prior	docs/audits/01.md	0.0	0.0	1.0
 01	scRegulate	A	perturbation	174	0	33	141	0	CollecTRI prior (same PMID check as decoupleR)	results/tables/p01_collectri_pmid_overlap.tsv	0.0	0.1896551724137931	0.8103448275862069
+03	D-AUCell	C	dataset	3	0	0	0	3	fixed DoRothEA regulons scored per cell with AUCell; no fit on evaluation data	docs/audits/03.md	0.0	0.0	1.0
+03	metaVIPER	C	dataset	3	0	0	0	3	pre-built GTEx ARACNe networks; no fit on evaluation data	docs/audits/03.md	0.0	0.0	1.0
+05	TFActProfiler	A	experiment	1423	0	1423	0	0	authors state benchmark perturbation datasets were not in training; ARCHS4/DISCO sample lists not published (unverified)	docs/literature/05.md	0.0	1.0	0.0
+05	TFActProfiler	C	experiment	1423	0	0	0	1423	fixed pre-computed resource; no fit on evaluation pseudobulk	docs/literature/05.md	0.0	0.0	1.0

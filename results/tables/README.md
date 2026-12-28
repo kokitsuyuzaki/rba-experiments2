@@ -35,3 +35,12 @@ files distributed by the authors), `official_rerun` (official code, unmodified a
 | `p06_chea3_bench.json` | 06: ChEA3 per-library ROC/PR AUC (independent re-implementation). |
 | `p07_b1_levels_vs_reported.tsv`, `p07_b1_pmid_overlap.tsv` | 07: DoRothEA A–E AUPRC on B1 (official accuracy function on distributed NES); B1 study PMIDs vs DoRothEA curated PMIDs. |
 | `p08_rna_official_vs_reported.tsv` | 08: official RNA benchmark medians vs Supp. Fig. S3C (figure read). |
+
+## Added for the manuscript (2026-12-28)
+
+| File | Built by | Content |
+|---|---|---|
+| `exposure_performance.tsv` | `scripts/analysis/exposure_vs_performance.py` | One row per paper × panel × task × metric × evaluation set × method × route: performance `y`, exposure interval `x_lower`/`x_upper`, `x_status` (point / interval / structural zero / not assessed), N, c, u. |
+| `exposure_performance_tests.tsv` | same | Per stratum: Spearman ρ (average ranks) or the reason it is not estimable / descriptive only. |
+| `p01_prior_vs_merge.tsv` | `scripts/analysis/p01_prior_vs_merge.py` | 01 metaTF_Merge − metaTF_Prior on perturbations scored by both; GSE-cluster bootstrap (B=10000, seed 20261228). Exploratory. |
+| `manuscript_values.tsv` | `scripts/manuscript/ms_values.py` | Every number quoted in the EN/JA manuscripts (key, formatted value, source). |

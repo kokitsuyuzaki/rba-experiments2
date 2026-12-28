@@ -1,0 +1,18 @@
+paper_id	panel	task	metric	eval_set	route	n_methods	n_not_assessed	n_interval	rho	status	reason	levels	mean_y_exposed	mean_y_unexposed
+01	Fig 2 / text (cell AUROC)	perturbed-TF recovery, single cells	mean cell AUROC	8-method common set (43 perturbations)	A	8.0	1.0	3.0		not estimable	exposure is an interval or not assessed for some methods			
+01	Fig 2 / text (cell AUROC)	perturbed-TF recovery, single cells	mean cell AUROC	8-method common set (43 perturbations)	B	8.0	3.0	1.0		not estimable	exposure is an interval or not assessed for some methods			
+01	Fig 2 / text (cell AUROC)	perturbed-TF recovery, single cells	mean cell AUROC	8-method common set (43 perturbations)	C	8.0	0.0	0.0	-0.08247860988423225	descriptive only	binary exposure; smallest group has 1 method(s)	x=0: n=1; x=1: n=7	0.5690543517573027	0.5928699271759604
+01	Fig 2 / text (cell AUROC)	perturbed-TF recovery, single cells	mean cell AUROC	own scorable set	A	8.0	1.0	3.0		not estimable	exposure is an interval or not assessed for some methods			
+01	Fig 2 / text (cell AUROC)	perturbed-TF recovery, single cells	mean cell AUROC	own scorable set	B	8.0	3.0	1.0		not estimable	exposure is an interval or not assessed for some methods			
+01	Fig 2 / text (cell AUROC)	perturbed-TF recovery, single cells	mean cell AUROC	own scorable set	C	8.0	0.0	0.0	-0.08247860988423225	descriptive only	binary exposure; smallest group has 1 method(s)	x=0: n=1; x=1: n=7	0.5899108147644563	0.5965488147784589
+03	Fig 3a	perturbed-TF recovery, crispri	pooled AUROC	shared TFs (coverage 17)	A	4.0	3.0	0.0		not estimable	exposure is an interval or not assessed for some methods			
+03	Fig 3a	perturbed-TF recovery, crispri	pooled AUROC	shared TFs (coverage 17)	C	4.0	0.0	0.0	-0.2581988897471611	descriptive only	binary exposure; smallest group has 1 method(s)	x=0: n=3; x=1: n=1	0.5243266630611141	0.583619974761132
+03	Fig 3a	perturbed-TF recovery, perturbseq_13	pooled AUROC	shared TFs (coverage 5)	A	4.0	3.0	0.0		not estimable	exposure is an interval or not assessed for some methods			
+03	Fig 3a	perturbed-TF recovery, perturbseq_13	pooled AUROC	shared TFs (coverage 5)	C	4.0	0.0	0.0	-0.2581988897471611	descriptive only	binary exposure; smallest group has 1 method(s)	x=0: n=3; x=1: n=1	0.4744458128078818	0.5063628899835796
+03	Fig 3a	perturbed-TF recovery, perturbseq_7	pooled AUROC	shared TFs (coverage 5)	A	4.0	3.0	0.0		not estimable	exposure is an interval or not assessed for some methods			
+03	Fig 3a	perturbed-TF recovery, perturbseq_7	pooled AUROC	shared TFs (coverage 5)	C	4.0	0.0	0.0	0.2581988897471611	descriptive only	binary exposure; smallest group has 1 method(s)	x=0: n=3; x=1: n=1	0.6311576354679803	0.6377257799671593
+02										not estimable	only CollecTRI has an exposure row (A: N=388, all unknown); comparators not assessed			
+05										not estimable	TFActProfiler A unknown for all 1423 experiments (training sample lists unpublished); comparators not assessed			
+06										not estimable	only ARCHS4 has an exposure row (A interval [0, 0.17]); other libraries not assessed			
+07										not estimable	single resource; exposure measured for the whole benchmark, not per confidence level			
+08										not estimable	C structural zero for every method (constant)			

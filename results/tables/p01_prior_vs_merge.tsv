@@ -1,0 +1,2 @@
+n_pairs	n_merge_higher	n_prior_higher	n_tie	mean_prior	mean_merge	mean_diff	n_source_groups	ci_lo	ci_hi	B	seed	unit	run_type	source
+165	126	39	0	0.5488071418497038	0.6816713637979941	0.1328642219482903	11	0.04242955752483197	0.2118349407453637	10000	20261228	perturbation; resampling unit GSE_ID	reaggregated_author_output	Zhu repo b904196 result/auc/auroc_cell.csv
