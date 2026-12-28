@@ -1,343 +1,167 @@
 key	value	source
-rep_total	176	reproduction.tsv
-rep_01_n	101	reproduction.tsv
-rep_01_match	101	reproduction.tsv
-rep_01_within_2x_tol	0	reproduction.tsv
-rep_01_mismatch	0	reproduction.tsv
-rep_02_n	8	reproduction.tsv
-rep_02_match	3	reproduction.tsv
-rep_02_within_2x_tol	4	reproduction.tsv
-rep_02_mismatch	1	reproduction.tsv
-rep_03_n	12	reproduction.tsv
-rep_03_match	12	reproduction.tsv
-rep_03_within_2x_tol	0	reproduction.tsv
-rep_03_mismatch	0	reproduction.tsv
-rep_06_n	16	reproduction.tsv
-rep_06_match	16	reproduction.tsv
-rep_06_within_2x_tol	0	reproduction.tsv
-rep_06_mismatch	0	reproduction.tsv
-rep_07_n	5	reproduction.tsv
-rep_07_match	5	reproduction.tsv
-rep_07_within_2x_tol	0	reproduction.tsv
-rep_07_mismatch	0	reproduction.tsv
-rep_08_n	34	reproduction.tsv
-rep_08_match	34	reproduction.tsv
-rep_08_within_2x_tol	0	reproduction.tsv
-rep_08_mismatch	0	reproduction.tsv
-rep_match_total	171	reproduction.tsv
-p08_maxdiff	0.0042	p08
-p08_n	34	p08
-p08_rna_top1	mlm	p08
-p08_rna_top1_v	0.619	p08
-p08_rna_top2	consensus	p08
-p08_rna_top2_v	0.611	p08
-p08_ulm_rank	7	p08
-p08_n_methods	17	p08
-p01_ulm_ds_ok	15	p01_ulm_repro
-p01_ulm_ds_n	16	p01_ulm_repro
-p01_ulm_bad_ds	extend_61	p01_ulm_repro
-p01_metatf_author_dox	0.7687	Zhu auroc_cell.csv
-p01_metatf_rerun_dox	0.7692	eval_arms
-p01_c_all_auroc	0.769	eval_arms
-p01_c_all_ap	0.687	eval_arms
-p01_c_ctrl_auroc	0.670	eval_arms
-p01_c_ctrl_ap	0.493	eval_arms
-p01_c_rand1_auroc	0.780	eval_arms
-p01_c_rand1_ap	0.697	eval_arms
-p01_c_npert	197	eval_arms
-p01_c_nctrl	420	eval_arms
-p01_c_nall	617	eval_arms
-p01_decoupler_own	0.597	p01_common_set_claims
-p01_decoupler_own_rank	4	p01_common_set_claims
-p01_decoupler_own_n	155	p01_common_set_claims
-p01_decoupler_com	0.593	p01_common_set_claims
-p01_decoupler_com_rank	4	p01_common_set_claims
-p01_decoupler_com_n	43	p01_common_set_claims
-p01_pyscenic_own	0.645	p01_common_set_claims
-p01_pyscenic_own_rank	2	p01_common_set_claims
-p01_pyscenic_own_n	83	p01_common_set_claims
-p01_pyscenic_com	0.598	p01_common_set_claims
-p01_pyscenic_com_rank	3	p01_common_set_claims
-p01_pyscenic_com_n	43	p01_common_set_claims
-p01_pisces_own	0.591	p01_common_set_claims
-p01_pisces_own_rank	5	p01_common_set_claims
-p01_pisces_own_n	156	p01_common_set_claims
-p01_pisces_com	0.555	p01_common_set_claims
-p01_pisces_com_rank	5	p01_common_set_claims
-p01_pisces_com_n	43	p01_common_set_claims
-p01_hdwgcna_own	0.552	p01_common_set_claims
-p01_hdwgcna_own_rank	6	p01_common_set_claims
-p01_hdwgcna_own_n	117	p01_common_set_claims
-p01_hdwgcna_com	0.544	p01_common_set_claims
-p01_hdwgcna_com_rank	7	p01_common_set_claims
-p01_hdwgcna_com_n	43	p01_common_set_claims
-p01_scminer_own	0.603	p01_common_set_claims
-p01_scminer_own_rank	3	p01_common_set_claims
-p01_scminer_own_n	158	p01_common_set_claims
-p01_scminer_com	0.609	p01_common_set_claims
-p01_scminer_com_rank	2	p01_common_set_claims
-p01_scminer_com_n	43	p01_common_set_claims
-p01_tiger_own	0.543	p01_common_set_claims
-p01_tiger_own_rank	7	p01_common_set_claims
-p01_tiger_own_n	128	p01_common_set_claims
-p01_tiger_com	0.548	p01_common_set_claims
-p01_tiger_com_rank	6	p01_common_set_claims
-p01_tiger_com_n	43	p01_common_set_claims
-p01_metatf_own	0.681	p01_common_set_claims
-p01_metatf_own_rank	1	p01_common_set_claims
-p01_metatf_own_n	173	p01_common_set_claims
-p01_metatf_com	0.636	p01_common_set_claims
-p01_metatf_com_rank	1	p01_common_set_claims
-p01_metatf_com_n	43	p01_common_set_claims
-p01_scregulate_own	0.514	p01_common_set_claims
-p01_scregulate_own_rank	8	p01_common_set_claims
-p01_scregulate_own_n	104	p01_common_set_claims
-p01_scregulate_com	0.494	p01_common_set_claims
-p01_scregulate_com_rank	8	p01_common_set_claims
-p01_scregulate_com_n	43	p01_common_set_claims
-p01_n_pert	174	fig4
-p01_n_common	43	fig4
-p02_n_exp	279	fig4
-p02_n_common	210	fig4
-p03_ps_full	10	fig4
-p03_ps_common	5	fig4
-p03_cri_full	48	fig4
-p03_cri_common	17	fig4
-p01_k1_median	141.5	k_vs_common
-rho01_own	−0.082	exposure_performance_tests
-rho01_com	−0.082	exposure_performance_tests
-rho03_d7	0.258	exposure_performance_tests
-rho03_d13	−0.258	exposure_performance_tests
-rho03_cri	−0.258	exposure_performance_tests
-n_strata_ne	12	exposure_performance_tests
-n_strata_desc	5	exposure_performance_tests
-n_strata_est	0	exposure_performance_tests
-n_strata	17	exposure_performance_tests
-p01_A_N	174	exposure
-p01_A_u	33	exposure
-p01_A_ref	141	exposure
-p01_A_hi	0.19	exposure
-p07_A_N	130	exposure
-p07_A_u	14	exposure
-p07_A_hi	0.11	exposure
-p06_A_N	946	exposure
-p06_A_u	160	exposure
-p06_A_hi	0.17	exposure
-n_expo_rows	34	exposure
-n_expo_unknown_rows	8	exposure
-n_expo_sz_rows	16	exposure
-n_expo_conf_rows	9	exposure
-p07_selfcite	3	p07_b1_pmid_overlap (own-study PMID cited, in_B1_130)
-pm_n_pairs	165	p01_prior_vs_merge
-pm_n_merge_higher	126	p01_prior_vs_merge
-pm_n_prior_higher	39	p01_prior_vs_merge
-pm_n_source_groups	11	p01_prior_vs_merge
-pm_B	10000	p01_prior_vs_merge
-pm_seed	20261228	p01_prior_vs_merge
-pm_prior	0.549	pm
-pm_merge	0.682	pm
-pm_diff	+0.133	pm
-pm_ci	[0.042, 0.212]	pm
-om_pyscenic	−0.057	own_mrna
-om_pyscenic_ci	[−0.129, 0.033]	own_mrna
-om_pyscenic_n	63	own_mrna
-om_metatf	−0.002	own_mrna
-om_metatf_ci	[−0.079, 0.055]	own_mrna
-om_metatf_n	126	own_mrna
-om_decoupler	−0.053	own_mrna
-om_decoupler_ci	[−0.097, 0.000]	own_mrna
-om_decoupler_n	121	own_mrna
-om_tiger	−0.104	own_mrna
-om_tiger_ci	[−0.129, −0.057]	own_mrna
-om_tiger_n	125	own_mrna
-om_scregulate	−0.145	own_mrna
-om_scregulate_ci	[−0.183, −0.106]	own_mrna
-om_scregulate_n	86	own_mrna
-om_pisces	−0.080	own_mrna
-om_pisces_ci	[−0.117, 0.014]	own_mrna
-om_pisces_n	113	own_mrna
-om_hdwgcna	−0.098	own_mrna
-om_hdwgcna_ci	[−0.195, −0.006]	own_mrna
-om_hdwgcna_n	89	own_mrna
-om_scminer	−0.068	own_mrna
-om_scminer_ci	[−0.099, −0.026]	own_mrna
-om_scminer_n	114	own_mrna
-om_n_ci_below0	5	own_mrna
-om_n_methods	8	own_mrna
-t01_vs_col	+0.004	p05_on_p01
-t01_vs_col_ci	[−0.024, 0.032]	p05_on_p01
-t01_n	146	p05_on_p01
-t01_nds	16	p05_on_p01
-t01_vs_om	−0.070	p05_on_p01
-t01_vs_om_ci	[−0.118, −0.012]	p05_on_p01
-c01_vs_om	−0.075	p05_on_p01
-c01_vs_om_ci	[−0.110, −0.022]	p05_on_p01
-t01_self	+0.049	p05_on_p01
-t01_self_ci	[0.032, 0.068]	p05_on_p01
-t01_dox	0.208	added_Dox
-c01_self	+0.025	paired
-c01_self_ci	[0.012, 0.044]	paired
-c01_self_n	121	paired
-p02_arem	+0.0047	paired
-p02_arem_ci	[0.0001, 0.0103]	paired
-p02_arem_null	+0.0003	paired
-p02_null_max	+0.0023	intervention_pmid.json
-p02_null_reps	20	intervention_pmid.json
-p02_edges_total	43,175	CollecTRI file
-p02_edges_cite	83	CollecTRI file (intervention_pmid.py rule)
-p02_edges_drop	54	CollecTRI file (intervention_pmid.py rule)
-p02_n_eval_studies	158	knockTF_meta logFC<-1
-p02_n_eval_exp	388	knockTF_meta logFC<-1
-p02_edges_drop_both_c	54	common_set.py logic
-p02_edges_drop_both_d	9	common_set.py logic
-p02_common_tf	101	common_set
-p02_common_src	270	common_set
-p02_nstud	120	common_set
-p02_diff	+0.062	common_set
-p02_diff_ci	[0.020, 0.109]	common_set
-p02_diff_a	+0.055	common_set_Aremoved
-p02_diff_a_ci	[0.012, 0.100]	common_set_Aremoved
-p02_col_com	0.736	common_set
-p02_abc_com	0.680	common_set
-p02_sign	+0.002	paired
-p02_sign_ci	[0.000, 0.012]	paired
-p02_sign_S	200	paired
-p02_sign_pub_n	159	sign_rule_split.json
-p02_sign_pmid_n	41	sign_rule_split.json
-p02_col_auroc_rep	0.73	rep
-p02_col_auroc	0.727	rep
-p02_col_auprc_rep	0.77	rep
-p02_col_auprc	0.771	rep
-p03_ds	+0.121	p03 bootstrap
-p03_ds_ci	[−0.094, 0.390]	p03 bootstrap
-p03_best	85	p03 bootstrap
-p03_dd	+0.123	p03
-p03_dd_ci	[−0.006, 0.228]	p03
-p03_as	+0.102	p03
-p03_as_ci	[−0.094, 0.272]	p03
-p03_npairs	18	p03
-p03_npairs_cross0	18	p03
-p03_ntf_ps	10	p03
-p03_ntf_cri	48	p03
-p03_dor_d7	0.752	p03
-p03_dor_d13	0.542	p03
-p03_dor_cri	0.608	p03
-p03_sce_d7	0.631	p03
-p03_sce_d13	0.474	p03
-p03_sce_cri	0.524	p03
-p03_dau_d7	0.629	p03
-p03_dau_d13	0.530	p03
-p03_dau_cri	0.626	p03
-p03_mvi_d7	0.533	p03
-p03_mvi_d13	0.446	p03
-p03_mvi_cri	0.517	p03
-kd_t_k562	0.728	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_t_rpe1	0.701	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_tn_k562	0.645	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_tn_rpe1	0.633	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_u_k562	0.598	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_u_rpe1	0.600	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_un_k562	0.576	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_un_rpe1	0.590	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_c_k562	0.700	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_c_rpe1	0.648	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_cn_k562	0.601	p05_kd_bench_selfedge (dc.bm AUPRC)
-kd_cn_rpe1	0.568	p05_kd_bench_selfedge (dc.bm AUPRC)
-kb_tc_k562	+0.103	p05_kd_bench_bootstrap
-kb_tc_k562_ci	[−0.032, 0.225]	p05_kd_bench_bootstrap
-kb_tc_k562_ntf	34	p05_kd_bench_bootstrap
-kb_tc_rpe1	+0.096	p05_kd_bench_bootstrap
-kb_tc_rpe1_ci	[−0.008, 0.205]	p05_kd_bench_bootstrap
-kb_tc_rpe1_ntf	49	p05_kd_bench_bootstrap
-kb_tcn_k562	+0.082	p05_kd_bench_bootstrap
-kb_tcn_k562_ci	[−0.043, 0.211]	p05_kd_bench_bootstrap
-kb_tcn_k562_ntf	34	p05_kd_bench_bootstrap
-kb_tcn_rpe1	+0.101	p05_kd_bench_bootstrap
-kb_tcn_rpe1_ci	[−0.026, 0.218]	p05_kd_bench_bootstrap
-kb_tcn_rpe1_ntf	48	p05_kd_bench_bootstrap
-kb_tu_k562	+0.074	p05_kd_bench_bootstrap
-kb_tu_k562_ci	[−0.010, 0.154]	p05_kd_bench_bootstrap
-kb_tu_k562_ntf	63	p05_kd_bench_bootstrap
-kb_tu_rpe1	+0.054	p05_kd_bench_bootstrap
-kb_tu_rpe1_ci	[−0.025, 0.129]	p05_kd_bench_bootstrap
-kb_tu_rpe1_ntf	82	p05_kd_bench_bootstrap
-kb_tun_k562	+0.034	p05_kd_bench_bootstrap
-kb_tun_k562_ci	[−0.048, 0.112]	p05_kd_bench_bootstrap
-kb_tun_k562_ntf	63	p05_kd_bench_bootstrap
-kb_tun_rpe1	+0.021	p05_kd_bench_bootstrap
-kb_tun_rpe1_ci	[−0.058, 0.095]	p05_kd_bench_bootstrap
-kb_tun_rpe1_ntf	82	p05_kd_bench_bootstrap
-kb_ts_k562	+0.051	p05_kd_bench_bootstrap
-kb_ts_k562_ci	[0.023, 0.082]	p05_kd_bench_bootstrap
-kb_ts_k562_ntf	63	p05_kd_bench_bootstrap
-kb_ts_rpe1	+0.040	p05_kd_bench_bootstrap
-kb_ts_rpe1_ci	[0.017, 0.063]	p05_kd_bench_bootstrap
-kb_ts_rpe1_ntf	82	p05_kd_bench_bootstrap
-kb_cs_k562	+0.069	p05_kd_bench_bootstrap
-kb_cs_k562_ci	[0.030, 0.119]	p05_kd_bench_bootstrap
-kb_cs_k562_ntf	51	p05_kd_bench_bootstrap
-kb_cs_rpe1	+0.063	p05_kd_bench_bootstrap
-kb_cs_rpe1_ci	[0.033, 0.101]	p05_kd_bench_bootstrap
-kb_cs_rpe1_ntf	73	p05_kd_bench_bootstrap
-t_nedges	2,606,176	TFactprofiler_all.csv
-t_nself	428	TFactprofiler_all.csv
-t_selfw	0.379	TFactprofiler_all.csv
-t_selfw_unique	1	TFactprofiler_all.csv
-t_medw	0.0076	TFactprofiler_all.csv
-t_pct_below	99.999	TFactprofiler_all.csv
-p06_rs	+0.042	archs4_vs_gtex_by_platform
-p06_rs_n	157	same
-p06_hm	+0.045	same
-p06_hm_n	276	same
-p06_did	−0.004	same
-p06_did_ci	[−0.070, 0.062]	query bootstrap B=2000 seed 1
-p06_mr_rep	0.79	rep
-p06_mr	0.806	rep
-p07_sel	−0.003	paired (chosen − A)
-p07_sel_ci	[−0.158, 0.061]	paired (chosen − A)
-p07_selA	+0.003	paired (A − chosen; Fig. 4c direction)
-p07_selA_ci	[−0.061, 0.158]	paired (A − chosen)
-p07_opt	+0.039	paired
-p07_opt_ci	[−0.109, 0.211]	paired
-p07_sel_int	−0.003	paired
-p07_sel_int_ci	[−0.081, 0.048]	paired
-p07_selA_int	+0.003	paired (A − chosen)
-p07_selA_int_ci	[−0.048, 0.081]	paired (A − chosen)
-p07_ch_2c	115	split json
-p07_ch_3c	60	split json
-p07_ch_A	16	split json
-p07_S	200	split json
-p07_nstud	91	split json
-p07_ncand	16	split json
-p07_A_rep	0.709	p07 levels
-p07_A_ours	0.708	p07 levels
-p07_B_rep	0.627	p07 levels
-p07_B_ours	0.636	p07 levels
-p07_C_rep	0.606	p07 levels
-p07_C_ours	0.613	p07 levels
-p07_D_rep	0.611	p07 levels
-p07_D_ours	0.610	p07 levels
-p07_E_rep	0.551	p07 levels
-p07_E_ours	0.557	p07 levels
-p07_cod_A	0.705	selection_split_as_coded.json full_set_auprc
-p07_cod_B	0.642	selection_split_as_coded.json full_set_auprc
-p07_cod_C	0.625	selection_split_as_coded.json full_set_auprc
-p07_cod_D	0.613	selection_split_as_coded.json full_set_auprc
-p07_cod_E	0.564	selection_split_as_coded.json full_set_auprc
-p07_cod_2c	0.735	same
-p07_int_A	0.760	selection_split_intended.json full_set_auprc
-p07_int_B	0.705	selection_split_intended.json full_set_auprc
-p07_int_C	0.674	selection_split_intended.json full_set_auprc
-p07_int_D	0.670	selection_split_intended.json full_set_auprc
-p07_int_E	0.633	selection_split_intended.json full_set_auprc
-p07_int_2c	0.779	same
-p01_c_conf	7	exposure
-p01_c_methods	8	exposure
-n_expo_rows_no05	32	exposure excl. 05
-n_expo_unknown_rows_no05	7	exposure excl. 05
-n_strata_no05	16	tests excl. 05
-n_strata_ne_no05	11	tests excl. 05
-n_studies_reproduced	6	reproduction.tsv
-lit_queries	149	search logs
-lit_cand	72	search_candidates
-lit_incl	24	search_candidates
+rep01_n	101	reproduction.tsv
+rep02_n	8	reproduction.tsv
+rep03_n	12	reproduction.tsv
+rep06_n	16	reproduction.tsv
+rep07_n	5	reproduction.tsv
+rep08_n	34	reproduction.tsv
+rep02_maxdiff	0.07	reproduction.tsv (02, other resources)
+ov_n07	130	B1 pairs
+ov_n02	363	KnockTF selected pairs
+ov_0708	26	B1 x decoupleR meta
+ov_0708_den	53	decoupleR meta
+ov_0702	31	B1 x KnockTF(sel)
+ov_sum	546	sum of TF-series pairs
+ov_union	485	union
+s02_n_all	907	knockTF_meta
+s02_n_sel	388	knockTF_meta logFC<-1
+s07_n_all	130	07 audit
+s07_n_sel	124	07 selfmrna agent: inclusion filter (DoRothEA paper)
+lit_n_screened	28	search_round3_selfmrna.tsv (non-duplicates)
+s01_n	172	p01_selfmrna_compare
+s01_metatf	0.681	p01
+s01_own	0.673	p01
+s01_metatf_diff	+0.009	p01
+s01_metatf_ci	[−0.062, 0.057]	p01
+s01_min_gap	0.040	p01 pairwise
+s01_max_gap	0.145	p01 pairwise
+s01_n_excl	6	p01 pairwise, CI excludes 0
+s01_n_auth	174	author auroc_cell rows
+s01_n_own	173	p01_selfmrna_v2_coverage (CDX2 extend_61 lost)
+s01_common_n	42	p01
+s01_common_own	0.650	p01
+s01_common_metatf	0.634	p01
+s01_selfedge	0.025	p01_selfexpr
+s01_ext_n	15	01 audit: extend_61 authors 15 TFs, rerun 14
+s02_n	279	r02 summary
+s02_src	746	r02 summary
+s02_col_mcauroc	0.728	r02
+s02_col_mcauprc	0.772	r02
+s02_own_mcauroc	0.987	r02
+s02_own_mcauprc	0.971	r02
+s02_d_auroc_ci	[−0.313, −0.204]	p02_selfmrna_boot
+s02_d_auroc	−0.259	p02_selfmrna_boot (pooled AUROC)
+s02_drop_col	20	r02 run.log own_gene_absent_sources
+s02_drop_dor	5	r02 run.log
+s02_dor_mcauroc	0.681	r02
+s02_dor_own_mcauroc	0.985	r02
+s02_nr_n	641	r02
+s02_nr_col	0.656	r02
+s02_nr_own	0.872	r02
+s02_nr_ci	[−0.253, −0.166]	p02_selfmrna_boot
+s02_nr_d	−0.216	p02_selfmrna_boot
+s02_ex_n	362	r02
+s02_ex_col	0.600	r02
+s02_ex_own	0.790	r02
+p02_rm_edges	54	p02_pmid_removal_affected
+p02_rm_all	0.005	p02_pmid_removal_affected
+p02_rm_all_n	279	p02_pmid_removal_affected
+p02_rm_all_rlo	−0.004	p02_pmid_removal_affected
+p02_rm_all_rhi	0.002	p02_pmid_removal_affected
+p02_rm_aff	0.021	p02_pmid_removal_affected
+p02_rm_aff_n	61	p02_pmid_removal_affected
+p02_rm_aff_rlo	−0.017	p02_pmid_removal_affected
+p02_rm_aff_rhi	0.010	p02_pmid_removal_affected
+p02_ar_n	210	common_set_Aremoved.json
+p02_ar_d	+0.055	common_set_Aremoved.json
+p02_ar_ci	[0.012, 0.100]	common_set_Aremoved.json
+s03_cri_own	0.920	p03
+s03_cri_dor	0.608	p03
+s03_cri_d	−0.312	p03
+s03_cri_ci	[−0.456, −0.178]	p03
+s03_cri_dau	0.626	p03
+s03_d13_dor	0.542	p03
+s03_d13_d	−0.089	p03
+s03_d13_ci	[−0.331, 0.167]	p03
+s03_d7_own	0.714	p03
+s03_d7_dor	0.752	p03
+s03_d7_d	+0.038	p03
+s03_d7_ci	[−0.230, 0.329]	p03
+s03_d13_own	0.631	p03
+s03_noqc_own	0.790	p03
+s03_noqc_dor	0.606	p03
+s03_noqc_n	51	p03
+s05_rpe1_tap	0.701	p05_selfmrna
+s05_rpe1_own	0.940	p05_selfmrna
+s05_rpe1_d	−0.239	p05_selfmrna (AUPRC)
+s05_rpe1_ci	[−0.312, −0.168]	p05_selfmrna (AUPRC)
+s05_rpe1_tap_auroc	0.660	p05_selfmrna
+s05_rpe1_tapns_auroc	0.610	p05_selfmrna
+s05_rpe1_col_auroc	0.615	p05_selfmrna
+s05_rpe1_colns_auroc	0.535	p05_selfmrna
+s05_k562_tap	0.728	p05_selfmrna
+s05_k562_own	0.984	p05_selfmrna
+s05_k562_d	−0.256	p05_selfmrna (AUPRC)
+s05_k562_ci	[−0.325, −0.186]	p05_selfmrna (AUPRC)
+s05_k562_tap_auroc	0.678	p05_selfmrna
+s05_k562_tapns_auroc	0.613	p05_selfmrna
+s05_k562_col_auroc	0.646	p05_selfmrna
+s05_k562_colns_auroc	0.573	p05_selfmrna
+s05_nr_added	3	p05_selfmrna
+s05_rpe1_nr_d	−0.234	p05_selfmrna (AUPRC)
+s06_mem_d	+0.054	p06
+s06_mem_ci	[0.018, 0.092]	p06
+s06_cd_d	−0.004	p06
+s06_cd_ci	[−0.055, 0.058]	p06
+s06_n	236	p06
+s06_contain	432	p06 agent (gene sets containing the perturbed TF)
+s06_match	141	p06
+s07_a	0.711	p07
+s07_a_own	0.908	p07
+s07_a_d	−0.197	p07
+s07_a_ci	[−0.278, −0.105]	p07
+s07_b_d	−0.284	p07
+s07_b_ci	[−0.356, −0.190]	p07
+s07_a_int_d	−0.169	p07
+s07_a_int_ci	[−0.238, −0.100]	p07
+s08_own	0.780	p08_selfmrna
+s08_mlm	0.622	p08_selfmrna
+s08_mlm_d	−0.158	p08
+s08_mlm_ci	[−0.282, −0.040]	p08
+s08_cons	0.615	p08_selfmrna
+s08_cons_d	−0.166	p08
+s08_cons_ci	[−0.298, −0.042]	p08
+s08_ulm	0.593	p08_selfmrna
+s08_drop	3	p08: HOXA9, MEF2B, POU5F1 own gene absent
+s08_eval_maxdiff	0.007	p08 re-implementation vs official
+s08_wrong_dir	15	rna_expr own t x sign
+n_added	6	studies with baseline under original conditions
+n_beats	5	baseline ahead, interval excludes 0
+n_added_no05	5	without 05
+n_beats_no05	4	without 05
+s04_n	37	p04 primary
+s04_own	0.662	p04
+s04_mtf	0.622	p04 published metaTF, same TFs
+s04_mtf_d	−0.040	p04
+s04_mtf_ci	[−0.062, −0.019]	p04 TF bootstrap
+s04_dor_d	−0.132	p04
+s04_dor_ci	[−0.163, −0.101]	p04
+s04_dor_n	36	p04
+s04_nr_d	−0.025	p04 secondary
+s04_nr_ci	[−0.048, −0.001]	p04 secondary
+s04_nr_n	40	p04 secondary
+s04_cells	8,230	p04_cellset_summary primary
+s04_cells_pub	4,325	paper
+rep04_n	139	p04_tableS1_repro rows in Table S1
+rep04_match	139	p04_tableS1_repro type_match
+c_min	0.3%	composition
+c_max	42.7%	composition
+c_med	1.8%	composition
+c_ngse	11	composition
+c_merge_n	165	p01_composition_v2
+c_merge_rho	+0.089	p01_composition_v2
+c_merge_ci	[−0.290, 0.416]	p01_composition_v2
+c_ulm_within	+0.112	p01_composition_v2
+c_ulm_within_ci	[0.029, 0.213]	p01_composition_v2
+c_gap	0.030	author auroc_cell means
+dox_n	617	Dox
+dox_fit	420	rand1
+dox_in	0.794	p01_overlap_swap
+dox_out	0.749	p01_overlap_swap
+dox_prior_in	0.962	p01_overlap_swap
+dox_prior_out	0.978	p01_overlap_swap
+d01_did	0.061	p01_overlap_diag_did
+d01_did_ci	[−0.022, 0.153]	p01_overlap_diag_did
+dox_fp_true	0	fingerprint.tsv
+dox_fp_min	99	fingerprint.tsv
+dox_fp_max	137	fingerprint.tsv

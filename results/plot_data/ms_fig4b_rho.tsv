@@ -1,0 +1,9 @@
+run_type	kind	method	control	n_perturbations	n_datasets	n_gse	spearman_rho	ci_dataset_lo	ci_dataset_hi	ci_gse_lo	ci_gse_hi	loo_gse_min	loo_gse_max	within_rho	within_ci_gse_lo	within_ci_gse_hi	within_n_perturbations	within_n_gse	within_datasets_excluded	lab
+reaggregated_author_output	gain_vs_no_fit	pySCENIC	ULM_CollecTRI	82	15	10	-0.1043	-0.3841	0.1336	-0.4383	0.1415	-0.2823	-0.0171	-0.1641	-0.3109	0.0229	72	6	7	pySCENIC − ULM
+reaggregated_author_output	gain_vs_no_fit	hdWGCNA	ULM_CollecTRI	112	15	9	-0.0732	-0.3358	0.1864	-0.3949	0.1883	-0.1906	-0.0041	-0.1024	-0.3508	0.1443	106	7	5	hdWGCNA − ULM
+reaggregated_author_output	gain_vs_no_fit	metaTF_Merge	ULM_CollecTRI	154	16	10	-0.0532	-0.3454	0.1722	-0.3792	0.1774	-0.2673	0.0397	-0.0788	-0.2465	0.068	147	7	6	metaTF − ULM
+reaggregated_author_output	gain_vs_no_fit	scMINER	ULM_CollecTRI	139	16	10	-0.0441	-0.263	0.1498	-0.3071	0.1455	-0.1608	0.0274	-0.1411	-0.3656	0.1626	132	7	6	scMINER − ULM
+reaggregated_author_output	gain_vs_no_fit	scRegulate_CollecTRI	ULM_CollecTRI	104	16	10	-0.0259	-0.2373	0.1137	-0.2264	0.1143	-0.0704	0.011	-0.1254	-0.3641	0.1231	95	6	7	scRegulate − ULM
+reaggregated_author_output	gain_vs_no_fit	TIGER_CollecTRI	ULM_CollecTRI	122	15	9	0.0412	-0.0862	0.1425	-0.1135	0.1595	0.0064	0.063	-0.0867	-0.1692	0.0774	115	6	6	TIGER − ULM
+reaggregated_author_output	gain_vs_no_fit	metaTF_Merge	metaTF_Prior	165	17	11	0.0891	-0.2503	0.3884	-0.2905	0.4162	-0.1752	0.2122	0.0866	-0.0664	0.2603	157	7	7	metaTF − prior
+reaggregated_author_output	gain_vs_no_fit	PISCES	ULM_CollecTRI	138	16	10	0.0894	-0.1043	0.3543	-0.1113	0.2947	0.0311	0.1963	0.0279	-0.0986	0.1847	131	7	6	PISCES − ULM

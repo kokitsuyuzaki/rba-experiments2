@@ -1,0 +1,11 @@
+run_type	dataset	tf	analysis	model	eval_subset	n_tp53	n_ctrl	auroc	note
+additional_condition	Dox	TP53	full_cells	merge_all	all_617	197	420	0.7691563935218758	
+additional_condition	Dox	TP53	full_cells	prior	all_617	197	420	0.9672347111433406	
+additional_condition	Dox	TP53	full_cells	merge_rand1	all_617	197	420	0.7801426154218032	
+additional_condition	Dox	TP53	full_cells	merge_ctrlonly	all_617	197	420	0.6701111916847957	
+additional_condition	Dox	TP53	rand1_in_vs_out	merge_rand1	rand1_in_fit	133	287	0.7935081606455162	
+additional_condition	Dox	TP53	rand1_in_vs_out	merge_rand1	rand1_out_of_fit	64	133	0.7489426691729323	
+additional_condition	Dox	TP53	rand1_in_vs_out	prior	rand1_in_fit	133	287	0.9621178381493805	
+additional_condition	Dox	TP53	rand1_in_vs_out	prior	rand1_out_of_fit	64	133	0.9781484962406015	
+additional_condition	Dox	TP53	rand1_in_vs_out	merge_all	rand1_in_fit	133	287	0.7717639045348564	
+additional_condition	Dox	TP53	rand1_in_vs_out	merge_all	rand1_out_of_fit	64	133	0.7686795112781954	

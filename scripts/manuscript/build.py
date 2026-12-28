@@ -16,7 +16,7 @@ import json, re, subprocess, sys, pathlib, collections
 ROOT = pathlib.Path(__file__).resolve().parents[2]; MS = ROOT / "manuscript"; SRC = MS / "src"; B = MS / "build"; OUT = MS / "review"
 DOC = "/data/conda/envs/rba2-doc/bin"; FONT_DIR = "/data/rba/fonts"
 NUM = json.loads((B / "numbers.json").read_text())
-NFIG = 6
+NFIG = 4
 errors = []
 
 def sub(text, where):
@@ -125,6 +125,7 @@ if errors:
 # ---------------- render ----------------
 PRE_EN = """// Figures and tables may split across a page boundary instead of being overprinted.
 #show figure: set block(breakable: true)
+#show figure.where(kind: table): set block(breakable: false)
 #set table(inset: 4pt)
 #show table: set par(justify: false)
 #show table: set text(size: 0.8em)
@@ -145,6 +146,11 @@ OUT.mkdir(exist_ok=True)
 for L in ["EN", "JA"]:
     src = str(B / f"RBA2_{L}_built.md"); lang = ["--metadata=lang:" + ("en" if L == "EN" else "ja")]
     subprocess.run([f"{DOC}/pandoc", *COMMON, *lang, "--toc", "--toc-depth=2", "-o", str(OUT / f"RBA2_{L}.docx"), src], check=True, env=env, cwd=MS)
+    # PDF only: keep each table caption on the same page as its table (typst sticky block)
+    pdfsrc = B / f"RBA2_{L}_pdf.md"
+    pdfsrc.write_text(re.sub(r"^\*\*((?:Table|表) \d+ \| [^*\n]+)\*\*$", lambda m: "```{=typst}\n#block(sticky: true)[*" + m.group(1) + "*]\n```",
+                             (B / f"RBA2_{L}_built.md").read_text(), flags=re.M))
+    src = str(pdfsrc)
     subprocess.run([f"{DOC}/pandoc", *COMMON, *lang, "--pdf-engine=typst", f"--pdf-engine-opt=--font-path={FONT_DIR}",
                     f"--include-in-header={B / ('preamble_' + L.lower() + '.typ')}", "-V", "margin.x=22mm", "-V", "margin.y=22mm",
                     "-V", "fontsize=10pt", "-V", "papersize=a4", "-V", "mainfont=" + ("Libertinus Serif" if L == "EN" else "Noto Sans JP"), "--wrap=none", "-o", str(OUT / f"RBA2_{L}.pdf"), src], check=True, env=env, cwd=MS)

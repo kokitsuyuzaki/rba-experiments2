@@ -1,0 +1,19 @@
+run_type	statistic	auroc	auprc_ap	n_pos	n_neg	n_sources	n_experiments	official_auroc_all_sources	official_auprc_all_sources	rank_auroc	diff_vs_own_auroc	diff_ci_lo	diff_ci_hi	diff_vs_own_ap	diff_ap_ci_lo	diff_ap_ci_hi	n_gse	sources_dropped_no_own_gene
+additional_condition	ownmrna	0.7802	0.7997	92	3588	40	92			1							52	3
+additional_condition	mlm	0.6223	0.6704	92	3588	40	92	0.6186	0.6676	2	-0.1579	-0.2819	-0.0399	-0.1292	-0.2461	-0.0165	52	3
+additional_condition	consensus	0.6146	0.6644	92	3588	40	92	0.6110	0.6603	3	-0.1656	-0.2984	-0.0416	-0.1353	-0.2677	-0.0179	52	3
+additional_condition	aucell	0.6124	0.6262	92	3588	40	92	0.6103	0.6248	4	-0.1678	-0.2572	-0.0806	-0.1735	-0.2465	-0.0982	52	3
+additional_condition	ora	0.6017	0.6298	92	3588	40	92	0.6018	0.6302	5	-0.1785	-0.2887	-0.0736	-0.1698	-0.2591	-0.0825	52	3
+additional_condition	norm_wmean	0.5953	0.6449	92	3588	40	92	0.5907	0.6385	6	-0.1849	-0.3271	-0.0588	-0.1547	-0.2817	-0.0459	52	3
+additional_condition	norm_wsum	0.5953	0.6449	92	3588	40	92	0.5907	0.6385	7							52	3
+additional_condition	ulm	0.5927	0.6456	92	3588	40	92	0.5882	0.6393	8	-0.1875	-0.3295	-0.0620	-0.1541	-0.2808	-0.0426	52	3
+additional_condition	corr_wsum	0.5763	0.6351	92	3588	40	92	0.5727	0.6269	9							52	3
+additional_condition	corr_wmean	0.5728	0.5870	92	3588	40	92	0.5693	0.5788	10							52	3
+additional_condition	norm_fgsea	0.5668	0.6083	92	3588	40	92	0.5607	0.5999	11							52	3
+additional_condition	mdt	0.5630	0.5908	92	3588	40	92	0.5620	0.5869	12							52	3
+additional_condition	viper	0.5593	0.6163	92	3588	40	92	0.5595	0.6133	13							52	3
+additional_condition	wsum	0.5583	0.6203	92	3588	40	92	0.5529	0.6114	14							52	3
+additional_condition	fgsea	0.5563	0.5592	92	3588	40	92	0.5515	0.5505	15							52	3
+additional_condition	wmean	0.5468	0.5549	92	3588	40	92	0.5402	0.5451	16							52	3
+additional_condition	gsva	0.5354	0.5397	92	3588	40	92	0.5332	0.5325	17							52	3
+additional_condition	udt	0.5262	0.5320	92	3588	40	92	0.5264	0.6576	18							52	3

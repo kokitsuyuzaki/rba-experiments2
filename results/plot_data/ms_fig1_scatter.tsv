@@ -1,0 +1,57 @@
+paper	panel	metric	method	primary	method_value	own_value
+01	cell AUROC, pairwise set	mean cell AUROC	metaTF	True	0.6814	0.6726
+01	cell AUROC, pairwise set	mean cell AUROC	pySCENIC	False	0.6441	0.6843
+01	cell AUROC, pairwise set	mean cell AUROC	scMINER	False	0.6015	0.6828
+01	cell AUROC, pairwise set	mean cell AUROC	decoupleR	False	0.5967	0.6687
+01	cell AUROC, pairwise set	mean cell AUROC	PISCES	False	0.5914	0.6846
+01	cell AUROC, pairwise set	mean cell AUROC	hdWGCNA	False	0.5499	0.6614
+01	cell AUROC, pairwise set	mean cell AUROC	TIGER	False	0.5437	0.6468
+01	cell AUROC, pairwise set	mean cell AUROC	scRegulate	False	0.5148	0.6603
+02	KnockTF, CollecTRI, authors_selection	mcAUROC	CollecTRI (consensus)	True	0.7277	0.9868
+02	KnockTF, DoRothEA_ABC, authors_selection	mcAUROC	DoRothEA_ABC (consensus)	False	0.6814	0.9851
+03	Fig. 3a, perturbseq_7	pooled AUROC	DoRothEA	True	0.7518	0.7137
+03	Fig. 3a, perturbseq_7	pooled AUROC	D-AUCell	False	0.6287	0.7137
+03	Fig. 3a, perturbseq_7	pooled AUROC	metaVIPER	False	0.5326	0.7137
+03	Fig. 3a, perturbseq_7	pooled AUROC	SCENIC	False	0.6312	0.7137
+03	Fig. 3a, perturbseq_13	pooled AUROC	DoRothEA	True	0.5425	0.6312
+03	Fig. 3a, perturbseq_13	pooled AUROC	D-AUCell	False	0.5302	0.6312
+03	Fig. 3a, perturbseq_13	pooled AUROC	metaVIPER	False	0.4464	0.6312
+03	Fig. 3a, perturbseq_13	pooled AUROC	SCENIC	False	0.4744	0.6312
+03	Fig. 3a, crispri	pooled AUROC	DoRothEA	True	0.6078	0.9198
+03	Fig. 3a, crispri	pooled AUROC	D-AUCell	True	0.6259	0.9198
+03	Fig. 3a, crispri	pooled AUROC	metaVIPER	False	0.5172	0.9198
+03	Fig. 3a, crispri	pooled AUROC	SCENIC	False	0.5243	0.9198
+05	KD benchmark, RPE1, authors_selection	calibrated AUPRC (pi0=0.5)	TFActProfiler + ulm	True	0.7009	0.9402
+05	KD benchmark, RPE1, authors_selection	calibrated AUPRC (pi0=0.5)	CollecTRI + ulm	False	0.648	0.9491
+05	KD benchmark, K562, authors_selection	calibrated AUPRC (pi0=0.5)	TFActProfiler + ulm	True	0.7281	0.9838
+05	KD benchmark, K562, authors_selection	calibrated AUPRC (pi0=0.5)	CollecTRI + ulm	False	0.6996	0.9862
+07	B1, level A	AUPRC (as_coded)	DoRothEA A	True	0.7106	0.9079
+07	B1, level B	AUPRC (as_coded)	DoRothEA B	True	0.6316	0.9157
+07	B1, level C	AUPRC (as_coded)	DoRothEA C	False	0.6108	0.9248
+07	B1, level D	AUPRC (as_coded)	DoRothEA D	False	0.6095	0.9314
+07	B1, level E	AUPRC (as_coded)	DoRothEA E	False	0.5588	0.9355
+08	RNA benchmark	AUROC	mlm	True	0.6223	0.7802
+08	RNA benchmark	AUROC	consensus	True	0.6146	0.7802
+08	RNA benchmark	AUROC	aucell	False	0.6124	0.7802
+08	RNA benchmark	AUROC	ora	False	0.6017	0.7802
+08	RNA benchmark	AUROC	norm_wmean	False	0.5953	0.7802
+08	RNA benchmark	AUROC	norm_wsum	False	0.5953	0.7802
+08	RNA benchmark	AUROC	ulm	True	0.5927	0.7802
+08	RNA benchmark	AUROC	corr_wsum	False	0.5763	0.7802
+08	RNA benchmark	AUROC	corr_wmean	False	0.5728	0.7802
+08	RNA benchmark	AUROC	norm_fgsea	False	0.5668	0.7802
+08	RNA benchmark	AUROC	mdt	False	0.563	0.7802
+08	RNA benchmark	AUROC	viper	False	0.5593	0.7802
+08	RNA benchmark	AUROC	wsum	False	0.5583	0.7802
+08	RNA benchmark	AUROC	fgsea	False	0.5563	0.7802
+08	RNA benchmark	AUROC	wmean	False	0.5468	0.7802
+08	RNA benchmark	AUROC	gsva	False	0.5354	0.7802
+08	RNA benchmark	AUROC	udt	False	0.5262	0.7802
+06	CREEDS human 236, |CD| own-mRNA from recomputed full signature (different input information)	ROC AUC (5000 down-sampled bootstraps; CI on pooled AUROC difference)	ARCHS4_Coexpression	False	0.7202	0.8238
+06	CREEDS human 236, |CD| own-mRNA from recomputed full signature (different input information)	ROC AUC (5000 down-sampled bootstraps; CI on pooled AUROC difference)	GTEx_Coexpression	False	0.6515	0.8261
+06	CREEDS human 236, |CD| own-mRNA from recomputed full signature (different input information)	ROC AUC (5000 down-sampled bootstraps; CI on pooled AUROC difference)	ENCODE_ChIP-seq	False	0.5635	0.8184
+06	CREEDS human 236, |CD| own-mRNA from recomputed full signature (different input information)	ROC AUC (5000 down-sampled bootstraps; CI on pooled AUROC difference)	ReMap_ChIP-seq	False	0.6304	0.8331
+06	CREEDS human 236, |CD| own-mRNA from recomputed full signature (different input information)	ROC AUC (5000 down-sampled bootstraps; CI on pooled AUROC difference)	Literature_ChIP-seq	False	0.7066	0.8389
+06	CREEDS human 236, |CD| own-mRNA from recomputed full signature (different input information)	ROC AUC (5000 down-sampled bootstraps; CI on pooled AUROC difference)	Enrichr_Queries	False	0.7163	0.8141
+06	CREEDS human 236, |CD| own-mRNA from recomputed full signature (different input information)	ROC AUC (5000 down-sampled bootstraps; CI on pooled AUROC difference)	MeanRank	True	0.8199	0.8238
+06	CREEDS human 236, |CD| own-mRNA from recomputed full signature (different input information)	ROC AUC (5000 down-sampled bootstraps; CI on pooled AUROC difference)	TopRank	False	0.7848	0.8238

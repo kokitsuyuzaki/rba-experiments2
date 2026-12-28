@@ -1,0 +1,25 @@
+run_type	cell_line	condition	net	n_experiments	n_tfs	own_missing_frac	n_sources	ulm_auroc	ulm_auprc	own_auroc	own_auprc	diff_auroc	diff_auroc_ci_lo	diff_auroc_ci_hi	diff_auprc	diff_auprc_ci_lo	diff_auprc_ci_hi	note
+additional_condition	RPE1	authors_selection	TFActProfiler	64	56.0000	0.0001	313.0000	0.6598	0.7009	0.9399	0.9402	-0.2801	-0.3656	-0.1943	-0.2393	-0.3120	-0.1683	
+additional_condition	RPE1	authors_selection	CollecTRI	65	60.0000	0.0002	288.0000	0.6151	0.6480	0.9492	0.9491	-0.3342	-0.4171	-0.2532	-0.3012	-0.3740	-0.2296	
+additional_condition	RPE1	authors_selection	TFActProfiler_noself	64	56.0000	0.0001	313.0000	0.6095	0.6326	0.9399	0.9402	-0.3305	-0.4141	-0.2471	-0.3076	-0.3794	-0.2306	
+additional_condition	RPE1	authors_selection	CollecTRI_noself	64	59.0000	0.0002	281.0000	0.5348	0.5682	0.9487	0.9483	-0.4138	-0.5075	-0.3291	-0.3802	-0.4572	-0.2979	
+additional_condition	RPE1	selection_removed	TFActProfiler	67	59.0000	0.0001	313.0000	0.6410	0.6862	0.9051	0.9202	-0.2641	-0.3543	-0.1796	-0.2340	-0.3076	-0.1629	
+additional_condition	RPE1	selection_removed	CollecTRI	67	62.0000	0.0002	288.0000	0.6119	0.6505	0.9281	0.9368	-0.3162	-0.4015	-0.2224	-0.2864	-0.3633	-0.2084	
+additional_condition	RPE1	selection_removed	TFActProfiler_noself	67	59.0000	0.0001	313.0000	0.5925	0.6194	0.9051	0.9202	-0.3126	-0.3991	-0.2239	-0.3008	-0.3706	-0.2207	
+additional_condition	RPE1	selection_removed	CollecTRI_noself	66	61.0000	0.0002	281.0000	0.5338	0.5735	0.9272	0.9359	-0.3934	-0.4882	-0.2957	-0.3624	-0.4399	-0.2730	
+additional_condition	RPE1	excluded_only	TFActProfiler	3	3.0000	0.0000	313.0000	0.1834	0.4304	0.1606	0.4250	0.0228	-0.0353	0.1410	0.0054	-0.0311	0.0429	
+additional_condition	RPE1	excluded_only	CollecTRI	2	2.0000	0.0000	288.0000	0.5061	0.7441	0.1768	0.4649	0.3293	-0.0279	0.8711	0.2792	-0.0073	0.4606	
+additional_condition	RPE1	excluded_only	TFActProfiler_noself	3	3.0000	0.0000	313.0000	0.1927	0.4333	0.1606	0.4250	0.0321	-0.0242	0.1538	0.0083	-0.0280	0.0450	
+additional_condition	RPE1	excluded_only	CollecTRI_noself	2	2.0000	0.0000	281.0000	0.5071	0.7442	0.1759	0.4646	0.3312	-0.0286	0.8714	0.2796	-0.0075	0.4606	
+additional_condition	K562	authors_selection	TFActProfiler	57	55.0000	0.0000	335.0000	0.6780	0.7281	0.9840	0.9838	-0.3060	-0.3918	-0.2190	-0.2557	-0.3253	-0.1862	
+additional_condition	K562	authors_selection	CollecTRI	49	49.0000	0.0000	263.0000	0.6456	0.6996	0.9864	0.9862	-0.3408	-0.4300	-0.2556	-0.2867	-0.3674	-0.2104	
+additional_condition	K562	authors_selection	TFActProfiler_noself	57	55.0000	0.0000	335.0000	0.6129	0.6446	0.9840	0.9838	-0.3711	-0.4534	-0.2948	-0.3392	-0.4064	-0.2695	
+additional_condition	K562	authors_selection	CollecTRI_noself	48	48.0000	0.0000	248.0000	0.5732	0.6010	0.9875	0.9868	-0.4142	-0.4962	-0.3347	-0.3858	-0.4661	-0.3076	
+additional_condition	K562	selection_removed	TFActProfiler	57	55.0000	0.0000	335.0000	0.6780	0.7281	0.9840	0.9838	-0.3060	-0.3918	-0.2190	-0.2557	-0.3253	-0.1862	
+additional_condition	K562	selection_removed	CollecTRI	49	49.0000	0.0000	263.0000	0.6456	0.6996	0.9864	0.9862	-0.3408	-0.4300	-0.2556	-0.2867	-0.3674	-0.2104	
+additional_condition	K562	selection_removed	TFActProfiler_noself	57	55.0000	0.0000	335.0000	0.6129	0.6446	0.9840	0.9838	-0.3711	-0.4534	-0.2948	-0.3392	-0.4064	-0.2695	
+additional_condition	K562	selection_removed	CollecTRI_noself	48	48.0000	0.0000	248.0000	0.5732	0.6010	0.9875	0.9868	-0.4142	-0.4962	-0.3347	-0.3858	-0.4661	-0.3076	
+additional_condition	K562	excluded_only	TFActProfiler	29														not computable: No sources with more than tmin=5 targets after
+additional_condition	K562	excluded_only	CollecTRI	29														not computable: No sources with more than tmin=5 targets after
+additional_condition	K562	excluded_only	TFActProfiler_noself	29														not computable: No sources with more than tmin=5 targets after
+additional_condition	K562	excluded_only	CollecTRI_noself	29														not computable: No sources with more than tmin=5 targets after

@@ -1,0 +1,8 @@
+set	n_cells	n_ctrl_cells	n_pert_cells	n_guides	n_ctrl_guides	n_tfs	n_in_p03	p03_same_guide	note
+geo_all	17234	594.0	16640.0	154	10.0	50	5281.0	3446.0	GEO filtered matrices, both replicates
+single_guide	10676	594.0	10082.0	154	10.0	50	3446.0	3446.0	exactly one guide feature with UMI>0
+primary_alldiff	8329	594.0	7735.0	109	10.0	43	2713.0	2713.0	Rmd col_data_filter: Table S1 diff guides (all 43 TFs) + Scramble
+primary	8230	594.0	7636.0	102	10.0	37	2682.0	2682.0	primary evaluation: Table S1 diff guides of the 40 Table S2 TFs + Scramble
+secondary	9611	594.0	9017.0	125	10.0	40	3120.0	3120.0	secondary: all >=10-cell guides of the 40 Table S2 TFs (no own-mRNA guide selection) + Scramble
+p03_extract	5281	186.0	5095.0	150	10.0	49	5281.0	3446.0	cells present in 03's Zenodo extract (in_vitro_benchmark/crispri)
+paper_reported	4325			106		40			Experimental Section: 4325 cells, 40 TFs, 106 samples

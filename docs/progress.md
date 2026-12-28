@@ -1,4 +1,4 @@
-# 進捗（最終更新 2026-12-27 21:45）
+# 進捗（最終更新 2026-12-28）
 
 ## 現在のフェーズ
 再現（01/02/06/08）と介入（01/02）。03/07 はデータ部分取得中。04 は環境作成中。
@@ -43,8 +43,13 @@
 - 文献 20 件を Crossref から作成（references.bib）。別モデルによる独立検証結果は docs/references_verification.tsv。
 - PDF は Markdown→Typst で生成（LibreOffice/Word なし。DOCX からの直接書き出しは不可）。
 
+## 2026-12-28 仕切り直し（主題を①→②へ。`docs/phase_decision.md`、`docs/amendments.md` 2026-12-28 の3行）
+- ①（同じ細胞で学習すると同じ細胞で性能が上がるか）: 構成比と参加率を分離（`p01_participation.tsv`）、構成比×利得の相関は3種の再抽出ですべて0を含む（`p01_composition_v2.tsv`）。Dox の rand1 学習細胞を復元・指紋照合し、学習内外の差の差 +0.061（細胞ブートストラップ記述区間 [−0.022, 0.153]）。入替設計のモデルBは nice 19 で実行中（`/data/rba2/runs/r01_overlap_swap_v1/DONE_modelB` で完了判定）。旧稿の「Merge−Prior +0.133 はリーケージ寄与の上限」は削除。
+- ②（自身のmRNAを1手法として原著比較に追加）: 01/02/03/05/06/07/08 完了（`selfmrna_summary.tsv`）。04 はエージェント実行中（`scripts/p04/`）。02 の研究単位ブートストラップ実行中（`p02_selfmrna_boot.tsv`）。
+- 原稿 v2（白紙から）: `manuscript/src/RBA2_{EN,JA}.md`、図4枚（`scripts/manuscript/figures.py`）、`ms_values.py` 書き換え、補足表 S1–S5。旧稿は `manuscript/archive/v1_leakage_eed0a81/`。
+- 未記入プレースホルダ: `<<REP04>> <<T1_04>> <<T2_04>> <<BULLET04>> <<METH04>> <<SWAP>>` と `n_added`/`n_beats`（04 の結果後に確定）。
+
 ## 次の作業
-1. 著者による原稿確認（研究資金・著者貢献・謝辞は初代RBAの記載に合わせて記入済み（著者確認待ち））。Genome Biology 投稿規定のページは取得不能（503）で本文語数上限は未確認。
-2. 用量反応実験（評価細胞の学習細胞中の割合を段階的に変える）は未実施。
-3. 02: RegNetwork / Pathway Commons。04 は 01 経由の監査に限定（metaTF）するかを amendments に記録。
-4. 原稿（ローカル）と最終報告。
+- 済（2026-12-28）: 04 監査完了（ガイド選別は Table S1 139/139 一致、評価細胞集合は不一致 8,230 vs 4,325、metaTF は公表値との部分比較）。件数規則を確定（追加 6 件、上回り 5 件、05 除外で 5 件中 4 件。amendments に記録）。EN/JA 改稿、図2に 04 行、補足表 S1b/S1c/S3e/S3f 追加、表を分割せず表題を表と同じページに置く組版。
+1. 02 区間（`p02_selfmrna_boot.tsv`）とモデルB（`DONE_modelB`）の完了後に `ms_values.py`・`figures.py`・`build.py` を再実行し、本文 `<<SWAP>>` と `phase_decision.md` の入替行を埋める。モデルBが終わらなければ「入替は未完了」と書く。
+2. 全ページ目視、最終報告。commit/push はユーザー指示まで行わない。

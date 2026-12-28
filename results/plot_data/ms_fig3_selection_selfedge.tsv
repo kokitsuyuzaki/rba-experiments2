@@ -1,0 +1,16 @@
+panel	paper	group	cond	method	own
+a	02	CollecTRI	sel	0.7277271151542664	0.9868192970752716
+a	02	CollecTRI	nosel	0.6559319198131561	0.871742844581604
+a	02	CollecTRI	excl	0.6000731587409973	0.7897984087467194
+a	03	DoRothEA, CRISPRi	sel	0.6078	0.9198
+a	03	DoRothEA, CRISPRi	nosel	0.6062	0.7903
+a	05	TFActProfiler, RPE1	sel	0.6598	0.9399
+a	05	TFActProfiler, RPE1	nosel	0.641	0.9051
+b	05	TFActProfiler, RPE1	withself	0.6598	0.9399
+b	05	TFActProfiler, RPE1	noself	0.6095	0.9399
+b	05	CollecTRI, RPE1	withself	0.6151	0.9492
+b	05	CollecTRI, RPE1	noself	0.5348	0.9487
+b	05	TFActProfiler, K562	withself	0.678	0.984
+b	05	TFActProfiler, K562	noself	0.6129	0.984
+b	05	CollecTRI, K562	withself	0.6456	0.9864
+b	05	CollecTRI, K562	noself	0.5732	0.9875

@@ -1,0 +1,10 @@
+run_type	method	fit_input	participation_perturbed	participation_control	note
+code_inspection	metaTF_Merge	full dataset matrix (all filtered cells)	1.0	1.0	
+code_inspection	pySCENIC	full dataset matrix (all filtered cells)	1.0	1.0	
+code_inspection	PISCES	full dataset matrix (all filtered cells)	0.632	0.632	ARACNe3 one subnetwork, default --subsample 0.63212 (expected value; cell IDs not recoverable)
+code_inspection	hdWGCNA	full dataset matrix (all filtered cells)	1.0	1.0	
+code_inspection	scMINER	full dataset matrix (all filtered cells)	1.0	1.0	
+code_inspection	TIGER_CollecTRI	full dataset matrix (all filtered cells)	1.0	1.0	
+code_inspection	scRegulate_CollecTRI	full dataset matrix (all filtered cells)	1.0	1.0	
+code_inspection	ULM_CollecTRI	none (fixed prior, scoring only)	0.0	0.0	structural zero
+code_inspection	metaTF_Prior	none (fixed prior, scoring only)	0.0	0.0	structural zero

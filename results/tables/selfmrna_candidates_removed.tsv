@@ -1,0 +1,13 @@
+paper_id	panel	unit	n_total	n_removed	note
+02	KnockTF, CollecTRI, authors selection	candidate source TFs	766.0	20.0	own gene absent from the KnockTF matrix; removed for all methods
+02	KnockTF, DoRothEA_ABC, authors selection	candidate source TFs	297.0	5.0	own gene absent from the KnockTF matrix; removed for all methods
+08	RNA benchmark	perturbed TFs	43.0	3.0	HOXA9, MEF2B, POU5F1: own gene absent; their experiments removed for all statistics
+01	cell AUROC	perturbations	174.0	1.0	CDX2 (extend_61) lost in the rerun of the study filtering; not a missing-gene removal
+05	RPE1, TFActProfiler	fraction of candidate entries with missing own value		0.0001	methods: non-finite set to 0 as in the original code; baseline: left missing
+05	RPE1, CollecTRI	fraction of candidate entries with missing own value		0.0002	methods: non-finite set to 0 as in the original code; baseline: left missing
+05	RPE1, TFActProfiler_noself	fraction of candidate entries with missing own value		0.0001	methods: non-finite set to 0 as in the original code; baseline: left missing
+05	RPE1, CollecTRI_noself	fraction of candidate entries with missing own value		0.0002	methods: non-finite set to 0 as in the original code; baseline: left missing
+05	K562, TFActProfiler	fraction of candidate entries with missing own value		0.0	methods: non-finite set to 0 as in the original code; baseline: left missing
+05	K562, CollecTRI	fraction of candidate entries with missing own value		0.0	methods: non-finite set to 0 as in the original code; baseline: left missing
+05	K562, TFActProfiler_noself	fraction of candidate entries with missing own value		0.0	methods: non-finite set to 0 as in the original code; baseline: left missing
+05	K562, CollecTRI_noself	fraction of candidate entries with missing own value		0.0	methods: non-finite set to 0 as in the original code; baseline: left missing

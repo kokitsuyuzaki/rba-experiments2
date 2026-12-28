@@ -3,6 +3,7 @@
 #show heading: set text(stroke: 0.03em)
 // Figures and tables may split across a page boundary instead of being overprinted.
 #show figure: set block(breakable: true)
+#show figure.where(kind: table): set block(breakable: false)
 #set table(inset: 4pt)
 #show table: set par(justify: false)
 #show table: set text(size: 0.8em)

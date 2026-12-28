@@ -3,6 +3,7 @@
 # arm=ctrl: PIDC GRN inferred on control cells only; prior, integraNets, filterRegulons(on control-cell GRN) unchanged;
 #           VIPER activity then computed on ALL cells with the resulting regulons.
 # Note: official code calls regulonActivity(gene_list = merge_regulons), so filterRegulons output is unused there too.
+# arm=cells: PIDC on an explicit list of fit cells given in CTRL_CELLS_TXT (overlap-swap design).
 # arm=randS: PIDC on a random subset of all cells with the same size as the control set (seed S): sample-size control.
 # Usage: Rscript metatf_merge_crestrict.R EXPR_CSV GO_TF_CSV PRIOR_RDS CTRL_CELLS_TXT ARM OUTPREFIX [NCORES]
 args <- commandArgs(trailingOnly = TRUE)
@@ -23,6 +24,10 @@ if (grepl("^rand", arm)) {  # size-matched random subset of ALL cells (seed from
   bycol <- sum(colnames(exp_data) %in% ctrl) > 0
   k <- if (bycol) sum(colnames(exp_data) %in% ctrl) else sum(rownames(exp_data) %in% ctrl)
   fit_data <- if (bycol) exp_data[, sample(ncol(exp_data), k), drop = FALSE] else exp_data[sample(nrow(exp_data), k), , drop = FALSE]
+}
+if (arm == "cells") {  # explicit fit-cell list (overlap-swap design, r01_overlap_swap_v1): CTRL_CELLS_TXT holds the fit cells
+  keep <- readLines(ctrl_txt); stopifnot(all(keep %in% colnames(exp_data)))
+  fit_data <- exp_data[, colnames(exp_data) %in% keep, drop = FALSE]; message("fit cells: ", ncol(fit_data))
 }
 fit <- scATFR(exp_data = fit_data)
 fit <- inferGRNs(x = fit, method = "pidc", ncores = N)
