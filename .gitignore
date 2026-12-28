@@ -12,12 +12,16 @@ raw/
 # per-cell matrices / large intermediate
 results/**/cells_*
 results/**/*_act.csv
-# manuscript body/PDF kept local until explicit publication instruction
-manuscript/*.pdf
+# manuscript: src/, review/ (PDF/DOCX), build inputs and figures are published (user instruction 2026-12-28);
+# superseded skeleton and regenerable intermediates stay local
 manuscript/main.qmd
 manuscript/supplement.qmd
 manuscript/_freeze/
 manuscript/*_files/
+manuscript/build/RBA2_*.md
+manuscript/build/numbers.json
+manuscript/build/consistency_report.txt
+manuscript/build/ref_default.docx
 # envs / notebooks checkpoints
 .ipynb_checkpoints/
 __pycache__/

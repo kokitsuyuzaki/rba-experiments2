@@ -32,7 +32,7 @@
   公式コードは `runs/` に独立コピーして実行（既存結果CSVへの追記を避ける）。
 - 修正は `patches/<ID>/` に最小diff。分類: env（パス等の環境修正）/ compute（計算に影響する修正）/ intervention（監査介入）。
 - 結果表は `results/tables/*.tsv`（データ辞書: `results/tables/README.md`）。図は `results/figures/`（PDF+PNG）、図の元データ `results/plot_data/`。
-- 公開リポジトリ: 生データ・細胞別行列・再配布制限資料・APIキー・個人情報・未確認の断定はコミットしない。原稿本体とPDFは明示の公開指示まで `manuscript/` に置くが git 管理外（.gitignore）。
+- 公開リポジトリ: 生データ・細胞別行列・再配布制限資料・APIキー・個人情報・未確認の断定はコミットしない。原稿（`manuscript/src`, `manuscript/review` の PDF/DOCX, ビルド入力と図）は 2026-12-28 のユーザー指示で公開済み。中間生成物と旧骨子 main.qmd は管理外。
 - force push 禁止。クラウド課金追加・システム変更・既存データ削除をしない。
 
 ## 5. 再開手順
@@ -40,5 +40,5 @@
 2. 完了済み run は `/data/rba2/runs/<run_id>/DONE` と `results/tables/runs.tsv` で判定し、再計算しない。
 3. テスト: `/data/conda/envs/rba2-dcp/bin/python -m pytest -q tests/`。
 4. 言語: 進捗・判断材料は日本語。README・公開用図表・論文は英語。加えて著者確認用に、論文は内容を省略しない自然な日本語全文を毎回英語版とセットで出力する
-   （`manuscript/src/RBA2_{EN,JA}.md` → `scripts/manuscript/{ms_values,figures,build}.py` → `manuscript/review/RBA2_{EN,JA}.{pdf,docx}`、いずれも git 管理外）。
+   （`manuscript/src/RBA2_{EN,JA}.md` → `scripts/manuscript/{ms_values,figures,build}.py` → `manuscript/review/RBA2_{EN,JA}.{pdf,docx}`）。
    数値は `{{key}}` で共通表から差し込み、build.py の日英整合検査（差し込み記号・小数・図表番号・引用・文献）を通す。
