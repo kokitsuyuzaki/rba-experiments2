@@ -19,20 +19,20 @@ FS, FT = 7.5, 8.5   # body and panel-title sizes (pt); minimum used anywhere is 
 STUDY = {"01": ("Zhu benchmark", "Zhu らのベンチマーク"), "02": ("CollecTRI study", "CollecTRI 論文"), "03": ("Holland comparison", "Holland らの比較"),
          "04": ("metaTF study", "metaTF 論文"), "05": ("TFActProfiler study", "TFActProfiler 論文"), "06": ("ChEA3 study", "ChEA3 論文"),
          "07": ("DoRothEA study", "DoRothEA 論文"), "08": ("decoupleR study", "decoupleR 論文")}
-ROUTE = {"A": ("same experiment", "同一実験"), "B": ("same TF, other experiments", "同じTFの別実験"), "C": ("fit on evaluation data", "評価データで推定")}
+ROUTE = {"A": ("same-experiment leakage", "同一実験リーケージ"), "B": ("same-TF leakage", "同一TFリーケージ"), "C": ("fitting on evaluation data", "評価データでの推定")}
 L = {
  # Fig 1
- "f1a": ("Where evaluation information can enter a TF activity benchmark", "TF活性ベンチマークに評価情報が入り得る経路"),
+ "f1a": ("Three routes of data leakage into a TF activity benchmark", "TF活性ベンチマークへのデータリーケージの3経路"),
  "b1": ("Perturbation experiment\nTF X knocked down,\nknocked out or overexpressed", "摂動実験\nTF X をノックダウン・\nノックアウト・過剰発現"),
  "b2": ("Expression profiles\nof perturbed and\ncontrol cells or samples", "摂動・対照の\n細胞や試料の\n発現プロファイル"),
  "b3": ("Inference method\n+ regulatory knowledge\n(TF → target genes)", "推定手法\n＋ 制御の知識\n（TF → 標的遺伝子）"),
  "b4": ("Activity score for every TF\nIs TF X ranked first?\n(AUROC, AUPRC)", "全TFの活性スコア\nTF X が1位になるか\n（AUROC, AUPRC）"),
  "b5": ("Other experiments\nthat perturbed TF X", "TF X を摂動した\n別の実験"),
- "r1": ("1  same experiment: its result becomes evidence for TF X's targets", "1  同一実験：その結果が TF X の標的の根拠になる"),
- "r2": ("2  same TF, other experiments", "2  同じTFの別実験"),
- "r3": ("3  fit on evaluation data: a network is learned from these very cells or samples", "3  評価データで推定：まさにこの細胞や試料からネットワークを学習"),
- "also": ("Examined separately: a TF listed as its own target (self-edge), and evaluation units kept only if the TF's own mRNA moved",
-          "別に調べたもの：TF を自身の標的に含めること（自己エッジ）、TF 自身の mRNA が動いた評価単位だけを残すこと"),
+ "r1": ("1  same-experiment leakage: its result becomes evidence for TF X's targets", "1  同一実験リーケージ：その結果が TF X の標的の根拠になる"),
+ "r2": ("2  same-TF leakage", "2  同一TFリーケージ"),
+ "r3": ("3  fitting on evaluation data: a network is learned from these very cells or samples", "3  評価データでの推定：まさにこの細胞や試料からネットワークを学習"),
+ "also": ("Related shortcut, examined separately: units kept only if the TF's own mRNA moved, and that mRNA scored via a self-edge",
+          "別に調べた近道：TF 自身の mRNA が動いた評価単位だけを残し、その mRNA が自己エッジでスコアに入ること"),
  "f1b": ("Reproduced vs reported", "再現値と報告値"), "rep": ("Value reported in the original paper", "原著の報告値"),
  "ours": ("Value obtained in this study", "本研究で得た値"),
  "f1c": ("Agreement with reported values", "報告値との一致"), "nrep": ("Number of values compared", "比較した値の数"),
@@ -40,7 +40,7 @@ L = {
  "reaggregated_author_output": ("authors' outputs re-aggregated", "著者出力の再集計"), "patched_official_rerun": ("official code, minimal fix", "公式コード（最小修正）"),
  "official_rerun": ("official code rerun", "公式コード再実行"), "independent_reimpl": ("independent re-implementation", "独立再実装"),
  # Fig 2
- "f2x": ("Fraction of evaluation units exposed (identification interval)", "暴露のある評価単位の割合（識別区間）"),
+ "f2x": ("Fraction of evaluation units exposed to leakage (identification interval)", "リーケージのある評価単位の割合（識別区間）"),
  "conf": ("confirmed for every unit", "全単位で確証"), "iv": ("interval (unknown units)", "区間（不明の単位）"),
  "sz": ("impossible or refuted", "あり得ない・否定"),
  # Fig 3
@@ -58,7 +58,7 @@ L = {
  "f4b": ("metaTF, TP53 (Dox data): fitting cells", "metaTF・TP53（Dox）：推定に使う細胞"),
  "f4by": ("Cell AUROC", "細胞AUROC"), "all": ("all cells\n(as published)", "全細胞\n（原著どおり）"), "ctrl": ("control\ncells only", "対照細胞\nのみ"),
  "rand1": ("random cells,\nsame number", "同数の\n無作為細胞"), "single": ("one dataset, one random draw: no interval", "1データセット・無作為抽出1回：区間なし"),
- "f4c": ("Changing one information source on fixed evaluation units", "評価単位を固定し情報源を1つだけ変える"),
+ "f4c": ("Removing one source of leakage on fixed evaluation units", "評価単位を固定しリーケージ源を1つだけ除く"),
  "f4cx": ("Δ = original − changed (positive: performance depended on what was changed)", "Δ = 原条件 − 変更後（正：変えたものに性能が依存）"),
  # Fig 5
  "f5a": ("Zhu benchmark: the common set shrinks", "Zhu らのベンチマーク：共通集合が縮む"),
