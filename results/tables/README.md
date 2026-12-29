@@ -162,3 +162,7 @@ Merged from the README fragments in `docs/audits/r4_*.md` (each fragment's wordi
 - `r4_trapt_repro.tsv`: Reported and re-aggregated values for the Fig. 2a TF panel.
 - `r4_trapt_sources.tsv`: Correspondence table for the 570 experiments (KnockTF v1 Sample_ID, GSE/ENCSR, PMID, ID in 02 format, whether in the TF panel).
 
+
+## `p01_dox_dcp_rerun.tsv` (2026-12-29)
+Producer: `scripts/p01/dox_dcp_rerun_eval.py`. Study 01, Dox dataset, eval unit TP53__Dox. One row per decoupleR method × prior (12 × 3) × metric (cell_auroc, cell_ap, nrank, ep).
+Columns: `author_output_csv` (authors' distributed result/auc CSV), `official_rerun_official_eval` (official dcp.py rerun in r01_dox_patched_v1, scored by the official auc.py in r01_dox_dcp_eval_v1), `official_rerun_reimpl_eval` (same outputs scored by `scripts/rba2/p01_eval.py`), `abs_diff_vs_author`, `status` (exact < 1e-9; within 0.001; differs; not produced by rerun). run_type: official code rerun vs author output.

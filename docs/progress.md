@@ -14,7 +14,7 @@
 
 ## 実行中（バックグラウンド）
 - 01: PRJNA551220 の filter（Mixscape, >7 h）。metaTF C 制限 ctrl アームと rand1 アーム（各 ~6 h, `/data/rba2/runs/r01_metatf_crestrict_v1/status.txt`）。
-- 01: dcp.py Dox 全手法（r01_dox_patched_v1, 長時間）。
+- 01: dcp.py Dox 全手法（r01_dox_patched_v1）完了 2026-12-29。公式評価器で著者値と 131/136 が 0.001 以内、差は ORA の NRank と MDT（乱数）。原稿への影響なし（`docs/audits/01.md`）。
 
 ## 完了（21:45 追加分）
 - 08 公式 RNA ベンチマーク一致（34/34）。03 Fig 3a 一致（12/12）と TF 単位 bootstrap。07 B1 再集計一致・PMID 経路A・設計選択 split-half・評価器の問題。
