@@ -1,0 +1,19 @@
+unit	test	truth	k	sum	ownDE	enrich	ownDE_onesided	orig_row	n_negLogPDEA_zero	n_enrich_nan	n_enrich_at_floor	own_logFC
+ST486_FOXM1	GSEA	FOXM1	1048	1.0	1.0	35.0	1.0	1.0	0.0	21.0	131.0	
+ST486_FOXM1	FET	FOXM1	787	2.0	1.0	11.0	1.0	2.0	0.0	0.0	2.0	
+Ramos_BCL6	GSEA	BCL6	1051	11.0	10.0	271.0	8.0	11.0	0.0	9.0	105.0	
+Ramos_BCL6	FET	BCL6	774	32.0	10.0	85.0	8.0	32.0	0.0	0.0	4.0	
+ST486_MYB_additional	GSEA	MYB	1048	835.0	855.0	674.0	443.0	835.0	0.0	27.0	150.0	
+ST486_MYB_additional	FET	MYB	816	743.0	743.0	581.5	386.0	743.0	0.0	0.0	5.0	
+BTIC_STAT3	approx_ownDE_all_default_regs	STAT3	1473		1.0							-1.08072387729689
+ST486_FOXM1	approx_ownDE_all_default_regs	FOXM1	1074		1.0							-0.417627731328307
+SNB19_STAT3	approx_ownDE_all_default_regs	STAT3	1473		5.0							-0.477594936878313
+Ramos_BCL6	approx_ownDE_all_default_regs	BCL6	1074		10.0							-0.192703542367801
+SNB19_CEBPB	approx_ownDE_all_default_regs	CEBPB	1473		24.0							-0.721415274722503
+BTIC_STAT3&CEBPB:STAT3	approx_ownDE_all_default_regs	STAT3	1473		1.0							-0.963548315231364
+BTIC_STAT3&CEBPB:CEBPB	approx_ownDE_all_default_regs	CEBPB	1473		323.0							-0.448116281188996
+SNB19_STAT3&CEBPB:STAT3	approx_ownDE_all_default_regs	STAT3	1473		34.0							-0.49453296296904
+SNB19_STAT3&CEBPB:CEBPB	approx_ownDE_all_default_regs	CEBPB	1473		11.0							-0.963840117528735
+IMR32_CHAF1A_day5	approx_ownDE_all_default_regs	CHAF1A	1513		15.0							-0.235667177145695
+IMR32_CHAF1A_day10	approx_ownDE_all_default_regs	CHAF1A	1513		46.0							-0.159476043628685
+BTIC_CEBPB	approx_ownDE_all_default_regs	CEBPB	1473		1410.0							0.0151821802540013

@@ -1,0 +1,55 @@
+candidate_id	figure_panel	method	metric	reported	reproduced	tolerance	status	source	run_type
+c017	Fig. 6 (G=200)	BART	n lists with perturbed TR in top 10	38.0	38.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	BART	n lists with perturbed TR in top 50	67.0	69.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	BART	n lists with perturbed TR in top 100	100.0	102.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Lisa	n lists with perturbed TR in top 10	32.0	32.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Lisa	n lists with perturbed TR in top 50	66.0	67.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Lisa	n lists with perturbed TR in top 100	95.0	97.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChIP-Atlas	n lists with perturbed TR in top 10	29.0	29.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChIP-Atlas	n lists with perturbed TR in top 50	54.0	54.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChIP-Atlas	n lists with perturbed TR in top 100	77.0	77.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	MAGIC	n lists with perturbed TR in top 10	24.0	24.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	MAGIC	n lists with perturbed TR in top 50	55.0	55.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	MAGIC	n lists with perturbed TR in top 100	88.0	88.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	TFEA.ChIP	n lists with perturbed TR in top 10	21.0	21.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	TFEA.ChIP	n lists with perturbed TR in top 50	63.0	63.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	TFEA.ChIP	n lists with perturbed TR in top 100	107.0	107.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Enrichr	n lists with perturbed TR in top 10	18.0	18.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Enrichr	n lists with perturbed TR in top 50	69.0	69.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Enrichr	n lists with perturbed TR in top 100	109.0	110.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	RcisTarget	n lists with perturbed TR in top 10	17.0	17.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	RcisTarget	n lists with perturbed TR in top 50	44.0	45.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	RcisTarget	n lists with perturbed TR in top 100	63.0	64.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	i-cisTarget	n lists with perturbed TR in top 10	15.0	15.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	i-cisTarget	n lists with perturbed TR in top 50	22.0	22.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	i-cisTarget	n lists with perturbed TR in top 100	22.0	22.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	HOMER	n lists with perturbed TR in top 10	11.0	11.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	HOMER	n lists with perturbed TR in top 50	34.0	34.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	HOMER	n lists with perturbed TR in top 100	61.0	61.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Cscan	n lists with perturbed TR in top 10	11.0	11.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Cscan	n lists with perturbed TR in top 50	40.0	40.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Cscan	n lists with perturbed TR in top 100	62.0	62.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	RegulatorTrail	n lists with perturbed TR in top 10	9.0	10.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	RegulatorTrail	n lists with perturbed TR in top 50	48.0	50.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	RegulatorTrail	n lists with perturbed TR in top 100	70.0	72.0	2.0	near_match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChEA3	n lists with perturbed TR in top 10	8.0	8.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChEA3	n lists with perturbed TR in top 50	45.0	45.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChEA3	n lists with perturbed TR in top 100	82.0	82.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Pscan	n lists with perturbed TR in top 10	8.0	8.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Pscan	n lists with perturbed TR in top 50	38.0	38.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	Pscan	n lists with perturbed TR in top 100	56.0	56.0	2.0	match	Zenodo 11391962 ranking lists; reported = bar labels read from Fig. 6 image	reaggregated_author_output
+c017	Fig. 6 (G=200)	BART	n lists with perturbed TR in top 1%	38.0	38.0	3.0	match	denominator = padded CSV length (with non-empty list length: 38)	reaggregated_author_output
+c017	Fig. 6 (G=200)	BART	n lists with perturbed TR in top 5%	67.0	69.0	3.0	near_match	denominator = padded CSV length (with non-empty list length: 67)	reaggregated_author_output
+c017	Fig. 6 (G=200)	BART	n lists with perturbed TR in top 10%	100.0	102.0	3.0	near_match	denominator = padded CSV length (with non-empty list length: 97)	reaggregated_author_output
+c017	Fig. 6 (G=200)	Lisa	n lists with perturbed TR in top 1%	76.0	79.0	3.0	near_match	denominator = padded CSV length (with non-empty list length: 79)	reaggregated_author_output
+c017	Fig. 6 (G=200)	Lisa	n lists with perturbed TR in top 5%	158.0	160.0	3.0	near_match	denominator = padded CSV length (with non-empty list length: 160)	reaggregated_author_output
+c017	Fig. 6 (G=200)	Lisa	n lists with perturbed TR in top 10%	212.0	214.0	3.0	near_match	denominator = padded CSV length (with non-empty list length: 214)	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChIP-Atlas	n lists with perturbed TR in top 1%	117.0	117.0	3.0	match	denominator = padded CSV length (with non-empty list length: 114)	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChIP-Atlas	n lists with perturbed TR in top 5%	234.0	235.0	3.0	near_match	denominator = padded CSV length (with non-empty list length: 231)	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChIP-Atlas	n lists with perturbed TR in top 10%	313.0	315.0	3.0	near_match	denominator = padded CSV length (with non-empty list length: 310)	reaggregated_author_output
+c017	Fig. 6 (G=200)	BART	hit rate @10	0.067	0.0667	0.001	match	line-plot label	reaggregated_author_output
+c017	Fig. 6 (G=200)	BART	MRR @10	0.033	0.0329	0.001	match	line-plot label	reaggregated_author_output
+c017	Fig. 6 (G=200)	Lisa	hit rate @10	0.056	0.0561	0.001	match	line-plot label	reaggregated_author_output
+c017	Fig. 6 (G=200)	Lisa	MRR @10	0.025	0.0245	0.001	match	line-plot label	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChIP-Atlas	hit rate @10	0.051	0.0509	0.001	match	line-plot label	reaggregated_author_output
+c017	Fig. 6 (G=200)	ChIP-Atlas	MRR @10	0.028	0.0283	0.001	match	line-plot label	reaggregated_author_output

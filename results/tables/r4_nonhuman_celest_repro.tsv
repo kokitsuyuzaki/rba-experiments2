@@ -1,0 +1,3 @@
+candidate_id	figure_panel	method	metric	original_value	reproduced_value	abs_diff	tolerance	within_tolerance	run_type	notes
+nonhuman_celest	Fig1f	CelEsT mlm	pooled_AUROC	0.638	0.7004684763385192	0.06246847633851915		False	additional_condition	different input (GEO counts, 31 of 87 experiments, no RAPToR, different alignment); not a reproduction
+nonhuman_celest	Fig1f	CelEsT mlm	pooled_AUPRC_calibrated	0.719	0.7696818071044297	0.05068180710442971		False	additional_condition	different input (GEO counts, 31 of 87 experiments, no RAPToR, different alignment); not a reproduction

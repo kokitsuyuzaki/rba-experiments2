@@ -1,0 +1,38 @@
+--- BITFAM.orig.R	2026-12-28 21:59:17.256504525 +0000
++++ /data/rba2/runs/r4_c020_v1/BITFAM.patched.R	2026-12-28 21:59:17.282860349 +0000
+@@ -28,7 +28,7 @@
+   }
+   
+   rownames(data) <- toupper(rownames(data))
+-  All_TFs <-system.file("extdata", paste0(TF_targets_dir, "all_TFs.txt"), package = "BITFAM")
++  All_TFs <-file.path(BITFAM_EXTDATA, paste0(TF_targets_dir, "all_TFs.txt"))
+   All_TFs <- read.table(All_TFs, stringsAsFactors = F)$V1
+   TF_used <- rownames(data)[rownames(data) %in% All_TFs]
+   if(is.na(interseted_TF)){
+@@ -37,7 +37,7 @@
+   }
+   gene_list <- list()
+   for(i in TF_used){
+-    TF_targets_path <-system.file("extdata", paste0(TF_targets_dir, i), package = "BITFAM")
++    TF_targets_path <-file.path(BITFAM_EXTDATA, paste0(TF_targets_dir, i))
+     tmp_gene <- read.table(TF_targets_path, stringsAsFactors = F)
+     tmp_gene <- toupper(tmp_gene$V1)
+     gene_list[[which(TF_used == i)]] <- rownames(data)[rownames(data) %in% tmp_gene]
+@@ -47,7 +47,7 @@
+ 
+   gene_list <- list()
+   for(i in TF_used){
+-    TF_targets_path <-system.file("extdata", paste0(TF_targets_dir, i), package = "BITFAM")
++    TF_targets_path <-file.path(BITFAM_EXTDATA, paste0(TF_targets_dir, i))
+     tmp_gene <- read.table(TF_targets_path, stringsAsFactors = F)
+     tmp_gene <- toupper(tmp_gene$V1)
+     gene_list[[which(TF_used == i)]] <- rownames(data)[rownames(data) %in% tmp_gene]
+@@ -120,7 +120,7 @@
+ 
+   m_beta_prior <- stan_model(model_code = pca_beta_piror)
+   fit.vb <- vb(m_beta_prior, data = data_to_model, algorithm = "meanfield",
+-                                  iter = 8000, output_samples = 300, tol_rel_obj = 0.005)
++                                  iter = 8000, output_samples = 300, tol_rel_obj = 0.005, seed = 100)
+   BITFAM_list <- list(Model = fit.vb,
+                       TF_used = TF_used,
+                       Genes = rownames(data),

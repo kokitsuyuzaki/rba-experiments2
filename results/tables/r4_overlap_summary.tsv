@@ -1,0 +1,14 @@
+candidate_id	existing	new	unknown	n_source_series	n_new_series
+C010	42	7	0	2	2
+C013	116	0	248	36	0
+C015	4	1	1	3	1
+C018	10	0	0	1	0
+bartweb	306	0	206	227	0
+c017	364	0	206	266	0
+c020	50	0	0	1	0
+gedi	98	0	0	1	0
+nonhuman_celest	0	90	0	73	73
+nonhuman_hollandmouse	0	458	0	283	283
+nonhuman_mabrent	0	0	198	0	0
+regenrich	1	4	0	4	3
+trapt	364	0	206	266	0

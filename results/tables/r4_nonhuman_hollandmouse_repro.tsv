@@ -1,0 +1,2 @@
+candidate_id	figure_panel	method	metric	original_value	reproduced_value	abs_diff	tolerance	within_tolerance	run_type	notes
+nonhuman_hollandmouse	Fig3	DoRothEA AB	pooled_AUROC	0.711	0.7107	0.0003	0.001	True	reaggregated_author_output	author figure object (auroc_vs_conf.rds), not a recomputation

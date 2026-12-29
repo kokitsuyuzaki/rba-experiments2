@@ -1,0 +1,5 @@
+candidate_id	figure_panel	method	metric	reported	reproduced	tolerance	status	source	run_type
+bartweb	Fig. 3A	(dataset selection)	n datasets with >=100 up or down FC1.5 genes	512.0	512.0	0.0	match	KnockTF v1 tables up_down counts (>100) vs authors deg_FC1.5_name_list.txt (identical 512 IDs)	independent_reimpl
+bartweb	Fig. 3A	(dataset selection)	n datasets with KD/KO TR in BARTweb library	354.0	354.0	0.0	match	918-TR list from authors example BARTweb output (figure4_example)	independent_reimpl
+bartweb	Fig. 3B	(dataset selection)	n unique KD/KO TRs in library	181.0	191.0	0.0	mismatch	61/181=33.7% in text; 191 unique TF names among the 354	independent_reimpl
+bartweb	Fig. 3A	BARTweb	true-prediction rate (top10% & P<0.01)	0.2937853107344633			not_recoverable	Supplementary Tables S3/S4 not published as files (PDF has titles only); no per-dataset BARTweb output in GitHub	reported

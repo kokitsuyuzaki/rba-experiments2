@@ -1,0 +1,7 @@
+candidate_id	figure_panel	method	metric	original_value	reproduced_value	abs_diff	tolerance	within_tolerance	run_type	notes
+nonhuman_mabrent	Fig2A text	ChIP-CC	median_rank_pct_mean2dir	76.5	78.5	2.0	0.5	False	reaggregated_author_output	Supplementary TFA files may come from a different random start / stopping rule than the figure (unconfirmed; Zenodo record not reachable, HTTP 403)
+nonhuman_mabrent	Fig2A text	ChIP-CC	direction_fraction_mean2dir	0.66	0.66	0.0	0.01	True	reaggregated_author_output	Supplementary TFA files may come from a different random start / stopping rule than the figure (unconfirmed; Zenodo record not reachable, HTTP 403)
+nonhuman_mabrent	Fig2A text	ChIP-PC	median_rank_pct_mean2dir	92.0	91.5	0.5	0.5	True	reaggregated_author_output	Supplementary TFA files may come from a different random start / stopping rule than the figure (unconfirmed; Zenodo record not reachable, HTTP 403)
+nonhuman_mabrent	Fig2A text	DE-PC	median_rank_pct_mean2dir	96.0	94.5	1.5	0.5	False	reaggregated_author_output	Supplementary TFA files may come from a different random start / stopping rule than the figure (unconfirmed; Zenodo record not reachable, HTTP 403)
+nonhuman_mabrent	Paper_Inputs README (S5)	ChIP-CC	median_rank_pct	86.0	86.0	0.0	0.0	True	reaggregated_author_output	expected output printed in the authors' README
+nonhuman_mabrent	Paper_Inputs README (S5)	ChIP-CC	direction	0.66	0.66	0.0	0.0	True	reaggregated_author_output	expected output printed in the authors' README

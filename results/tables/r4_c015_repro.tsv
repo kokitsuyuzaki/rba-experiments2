@@ -1,0 +1,23 @@
+candidate_id	item	unit	original	reproduced	tolerance	within_tolerance	run_type	notes
+C015	Table2 DEG p<0.01 (probe-level)	FOXM1_ST486_MAS5	276	341	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	FOXM1_ST486_MAS5	276	268	+-15%	True	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (probe-level)	FOXM1_ST486_gcrma	276	454	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	FOXM1_ST486_gcrma	276	371	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (probe-level)	MYB_ST486_MAS5	469	521	+-15%	True	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	MYB_ST486_MAS5	469	432	+-15%	True	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (probe-level)	MYB_ST486_gcrma	469	781	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	MYB_ST486_gcrma	469	635	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (probe-level)	BCL6_Ly7	646	1212	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	BCL6_Ly7	646	703	+-15%	True	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (probe-level)	BCL6_Pfeiffer	1311	2192	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	BCL6_Pfeiffer	1311	1250	+-15%	True	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (probe-level)	STAT3_SNB19_a	501	1251	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	STAT3_SNB19_a	501	998	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (probe-level)	STAT3_SNB19_b	501	1247	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	STAT3_SNB19_b	501	965	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (probe-level)	STAT3_SNB19_c	501	1246	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	Table2 DEG p<0.01 (gene-level)	STAT3_SNB19_c	501	992	+-15%	False	independent_reimpl	Student t equal variance on GEO-processed log2 values
+C015	msVIPER 3T_IC rank of silenced TF	FOXM1	2	1	exact rank not expected (different network)		independent_reimpl	bcellViper 621 regulators vs original 633; SuppTable2 3T/IC column
+C015	msVIPER 3T_IC_PC rank of silenced TF	FOXM1	2	1	exact rank not expected (different network)		independent_reimpl	bcellViper 621 regulators vs original 633; SuppTable2 3T/IC/PC column
+C015	msVIPER 3T_IC rank of silenced TF	MYB	1	2	exact rank not expected (different network)		independent_reimpl	bcellViper 621 regulators vs original 633; SuppTable2 3T/IC column
+C015	msVIPER 3T_IC_PC rank of silenced TF	MYB	1	2	exact rank not expected (different network)		independent_reimpl	bcellViper 621 regulators vs original 633; SuppTable2 3T/IC/PC column

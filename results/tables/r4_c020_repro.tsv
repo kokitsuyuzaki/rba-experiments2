@@ -1,0 +1,9 @@
+item	original	reproduced	tolerance	status	note	candidate_id	run_type
+CRISPRi cells (Supp Fig S1)	5174	5281.0	exact	not_reproduced	Holland/03 Zenodo matrix; BITFAM_preprocess min.cells 3/min.features 200 removes 0 cells	c020	patched_official_rerun
+perturbation experiments (Methods)	141	141.0	exact	match	141 TF guides in the 03 matrix (+10 Scramble guides)	c020	patched_official_rerun
+targeted TFs (Methods)	50	50.0	exact	match		c020	patched_official_rerun
+most variable genes (Supp Fig S1)	4844	5000.0	exact	not_reproduced	Seurat 4.3.0.1 FindVariableFeatures(nfeatures=5000) as in BITFAM_preprocess	c020	patched_official_rerun
+TFs inferred (Supp Fig S1)	103	233.0	exact	not_reproduced	TF_used rule of BITFAM() with bundled GTRD lists; perturbed TFs among them = 21	c020	patched_official_rerun
+BITFAM [-2000,+200] pooled AUROC (Fig 6B)	0.575		|diff|<=0.02	not_attempted_compute	rerun aborted (bitfam_ABORTED.txt)	c020	patched_official_rerun
+BITFAM [-1000,+100] pooled AUROC (Fig 6B)	0.581		|diff|<=0.02	not_recoverable	target lists for this region not distributed	c020	patched_official_rerun
+SCENIC pooled AUROC (Fig 6B)	0.537 / 0.557		|diff|<=0.02	not_attempted_compute	SCENIC not rerun (11.8 h in the paper)	c020	patched_official_rerun

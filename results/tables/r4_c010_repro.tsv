@@ -1,0 +1,24 @@
+candidate_id	figure_panel	item	original	reproduced	tolerance	status
+C010	Fig3a+3b	normalised input (A375 16 cols, MCF7 29 cols) rebuilt from deposited rds vs deposited CMF/expr.csv	deposited CMF/expr.csv	max|diff| 5.1e-15 (A375), 5.3e-15 (MCF7)	1e-10	match
+C010	Fig3a	A375 VIPER scores re-run (viper 1.44.0, dorothea 1.6.0 pancancer A-E) vs deposited VIPER.rds	deposited VIPER.rds	max|diff| < 1e-14; identical ranks	1e-10	match
+C010	Fig3a	A375 TIGER median rank (box in Fig. 3)	figure: median ~1 (A375) / ~4 (MCF7) (visual read)	1 (mean 3.50)	visual (+-1 rank)	match
+C010	Fig3a	A375 Wilcoxon rank-sum TIGER vs VIPER (significance level)	**	** (p=0.0072; medians TIGER 1 vs 7.5)	same star level	match
+C010	Fig3a	A375 Wilcoxon rank-sum TIGER vs CMF (significance level)	**	** (p=0.0077; medians TIGER 1 vs 9)	same star level	match
+C010	Fig3a	A375 Wilcoxon rank-sum TIGER vs GSVA (significance level)	*	* (p=0.0125; medians TIGER 1 vs 6.5)	same star level	match
+C010	Fig3a	A375 Wilcoxon rank-sum TIGER vs MLM (significance level)	**	** (p=0.0066; medians TIGER 1 vs 6)	same star level	match
+C010	Fig3a	A375 Wilcoxon rank-sum TIGER vs ULM (significance level)	**	** (p=0.0095; medians TIGER 1 vs 7)	same star level	match
+C010	Fig3a	A375 Wilcoxon rank-sum TIGER vs WMEAN (significance level)	**	** (p=0.0067; medians TIGER 1 vs 8)	same star level	match
+C010	Fig3a	A375 Wilcoxon rank-sum TIGER vs WSUM (significance level)	*	* (p=0.0173; medians TIGER 1 vs 6)	same star level	match
+C010	Fig3a	A375 Wilcoxon rank-sum TIGER vs AUCELL (significance level)	*	* (p=0.0180; medians TIGER 1 vs 5.5)	same star level	match
+C010	Fig3a	A375 INFERELATOR	shown in Fig. 3	NA		not_recoverable (outputs/settings not deposited)
+C010	Fig3b	MCF7 VIPER scores re-run (viper 1.44.0, dorothea 1.6.0 pancancer A-E) vs deposited VIPER.rds	deposited VIPER.rds	max|diff| < 1e-14; identical ranks	1e-10	match
+C010	Fig3b	MCF7 TIGER median rank (box in Fig. 3)	figure: median ~1 (A375) / ~4 (MCF7) (visual read)	4 (mean 7.16)	visual (+-1 rank)	match
+C010	Fig3b	MCF7 Wilcoxon rank-sum TIGER vs VIPER (significance level)	*	* (p=0.0113; medians TIGER 4 vs 12)	same star level	match
+C010	Fig3b	MCF7 Wilcoxon rank-sum TIGER vs CMF (significance level)	*	* (p=0.0338; medians TIGER 4 vs 10)	same star level	match
+C010	Fig3b	MCF7 Wilcoxon rank-sum TIGER vs GSVA (significance level)	*	* (p=0.0158; medians TIGER 4 vs 11)	same star level	match
+C010	Fig3b	MCF7 Wilcoxon rank-sum TIGER vs MLM (significance level)	*	* (p=0.0137; medians TIGER 4 vs 11)	same star level	match
+C010	Fig3b	MCF7 Wilcoxon rank-sum TIGER vs ULM (significance level)	*	* (p=0.0120; medians TIGER 4 vs 12)	same star level	match
+C010	Fig3b	MCF7 Wilcoxon rank-sum TIGER vs WMEAN (significance level)	**	** (p=0.0083; medians TIGER 4 vs 13)	same star level	match
+C010	Fig3b	MCF7 Wilcoxon rank-sum TIGER vs WSUM (significance level)	**	* (p=0.0115; medians TIGER 4 vs 14)	same star level	mismatch (one level)
+C010	Fig3b	MCF7 Wilcoxon rank-sum TIGER vs AUCELL (significance level)	**	** (p=0.0019; medians TIGER 4 vs 15)	same star level	match
+C010	Fig3b	MCF7 INFERELATOR	shown in Fig. 3	NA		not_recoverable (outputs/settings not deposited)

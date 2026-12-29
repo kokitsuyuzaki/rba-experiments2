@@ -170,6 +170,40 @@ if SW.exists():
     put("swap_d", f(s.estimate, sign=True), "p01_overlap_swap_primary"); put("swap_ci", ci(s.ci_lo, s.ci_hi), "p01_overlap_swap_primary")
     put("swap_a", f(s.on_A_modelA_minus_modelB, sign=True), "p01_overlap_swap_primary"); put("swap_b", f(s.on_B_modelB_minus_modelA, sign=True), "p01_overlap_swap_primary")
 
+
+# ---------------- round 4: further published benchmarks ----------------
+R4 = pd.read_csv(T / "r4_primary.tsv", sep="\t"); A4 = pd.read_csv(T / "r4_selfmrna_all.tsv", sep="\t")
+def r4(label, i=0): return R4[R4.label == label].iloc[i]
+x = r4("TIGER, A375"); put("r4_tig_a_m", f(x.method_value, 2), "r4 C010"); put("r4_tig_a_o", f(x.own_value, 2), "r4 C010"); put("r4_tig_a_n", str(int(x.n_units)), "r4 C010")
+x = r4("TIGER, MCF7"); put("r4_tig_m_m", f(x.method_value, 2), "r4 C010"); put("r4_tig_m_o", f(x.own_value, 2), "r4 C010"); put("r4_tig_m_n", str(int(x.n_units)), "r4 C010")
+for cl in ["MCF7", "K562", "HepG2"]:
+    x = r4(f"M2Kb, {cl}"); k = cl.lower()
+    put(f"r4_min_{k}_m", f(x.method_value), "r4 C013"); put(f"r4_min_{k}_o", f(x.own_value), "r4 C013"); put(f"r4_min_{k}_n", str(int(x.n_units)), "r4 C013")
+x = r4("M2Kb, MCF7"); put("r4_min_mcf7_d", f(x["diff"], sign=True), "r4 C013"); put("r4_min_mcf7_ci", ci(x.ci_lo, x.ci_hi), "r4 C013")
+v = R4[(R4.label == "VIPER, per experiment") & R4.own_value.notna()]
+put("r4_vip_n", str(len(v)), "r4 C015 recovered"); put("r4_vip_better", str(int((v["diff"] > 0).sum())), "r4 C015 VIPER better"); put("r4_vip_tie", str(int((v["diff"] == 0).sum())), "r4 C015 ties")
+for i, b in enumerate(["a", "b"]):
+    x = r4("GEDI, batch swap", i)
+    put(f"r4_gedi_{b}_m", f(x.method_value), "r4 GEDI"); put(f"r4_gedi_{b}_o", f(x.own_value), "r4 GEDI"); put(f"r4_gedi_{b}_d", f(x["diff"], sign=True), "r4 GEDI")
+    put(f"r4_gedi_{b}_ci", ci(x.ci_lo, x.ci_hi), "r4 GEDI"); put(f"r4_gedi_{b}_n", str(int(x.n_units)), "r4 GEDI")
+g = A4[(A4.candidate_id == "gedi") & (A4.method == "GEDI hyperellipsoid") & (A4.comparison_class == "aggregate_only")]
+put("r4_gedi_all_m", f(g.method_value.iloc[0]), "r4 GEDI all TFs"); put("r4_gedi_all_o", f(g.own_value.iloc[0]), "r4 GEDI all TFs")
+x = r4("DE-PC, yeast deletion"); put("r4_yeast_del_m", f"{x.method_value:.0f}", "r4 Ma&Brent"); put("r4_yeast_del_o", f"{x.own_value:.0f}", "r4 Ma&Brent")
+x = r4("DE-PC, yeast induction"); put("r4_yeast_ind_m", f"{x.method_value:.0f}", "r4 Ma&Brent"); put("r4_yeast_ind_o", f"{x.own_value:.0f}", "r4 Ma&Brent")
+x = r4("CelEsT mlm (rebuilt subset)"); put("r4_cel_m", f(x.method_value), "r4 CelEsT"); put("r4_cel_o", f(x.own_value), "r4 CelEsT"); put("r4_cel_d", f(x["diff"], sign=True), "r4 CelEsT"); put("r4_cel_ci", ci(x.ci_lo, x.ci_hi), "r4 CelEsT"); put("r4_cel_n", str(int(x.n_units)), "r4 CelEsT")
+for m, k in [("BART", "bart"), ("ChIP-Atlas", "chip"), ("Lisa", "lisa")]:
+    x = r4(f"{m} (top 200 genes)"); put(f"r4_lu_{k}_d", f(x["diff"], sign=True), "r4 C017"); put(f"r4_lu_{k}_ci", ci(x.ci_lo, x.ci_hi), "r4 C017")
+x = r4("TRAPT"); put("r4_trapt_d", f(x["diff"], sign=True), "r4 TRAPT primary"); put("r4_trapt_ci", ci(x.ci_lo, x.ci_hi), "r4 TRAPT primary")
+t = A4[(A4.candidate_id == "trapt") & A4.notes.astype(str).str.startswith("own -Log2FC (KD direction); optimistic")].iloc[0]
+put("r4_trapt_opt_d", f(t["diff"], sign=True), "r4 TRAPT measured-only"); put("r4_trapt_opt_ci", ci(t.ci_lo, t.ci_hi), "r4 TRAPT measured-only")
+b = A4[(A4.candidate_id == "bartweb") & (A4.figure_panel == "Fig. 3A") & A4.metric.str.startswith("true-prediction rate, composite")]
+put("r4_bart_m", f"{100 * b.method_value.dropna().iloc[0]:.1f}", "r4 BARTweb"); bc = b[b.notes.str.contains("conservative own rank") & b.notes.str.contains("own direction -Log2FC")]; bo = b[b.notes.str.contains("optimistic own rank") & b.notes.str.contains("own direction -Log2FC")]
+put("r4_bart_lo", f"{100 * bc.own_value.iloc[0]:.1f}", "r4 BARTweb conservative"); put("r4_bart_hi", f"{100 * bo.own_value.iloc[0]:.1f}", "r4 BARTweb optimistic")
+c = A4[(A4.candidate_id == "c020") & (A4.figure_panel == "Fig6B")]
+put("r4_bit_o", f(c.own_value.iloc[0]), "r4 C020 own pooled"); put("r4_bit_m1", f(c.method_value.iloc[0]), "r4 C020 reported"); put("r4_bit_m2", f(c.method_value.iloc[1]), "r4 C020 reported")
+OV = pd.read_csv(T / "r4_overlap_summary.tsv", sep="\t", index_col=0)
+put("r4_new_tig", str(int(OV.loc["C010", "new"])), "r4_overlap_summary"); put("r4_new_vip", str(int(OV.loc["C015", "new"])), "r4_overlap_summary"); put("r4_new_reg", str(int(OV.loc["regenrich", "new"])), "r4_overlap_summary")
+
 out = pathlib.Path(sys.argv[1]); out.parent.mkdir(parents=True, exist_ok=True)
 json.dump(V, open(out, "w"), indent=1, ensure_ascii=False)
 pd.DataFrame([dict(key=k, value=v, source=SRC[k]) for k, v in V.items()]).to_csv(T / "manuscript_values.tsv", sep="\t", index=False)

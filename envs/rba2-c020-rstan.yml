@@ -1,0 +1,12 @@
+name: rba2-c020-rstan
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.3
+  - r-rstan
+  - r-matrix
+  - r-data.table
+  - r-bh
+  - r-rcppeigen
+  - r-rcppparallel
+  - r-stanheaders

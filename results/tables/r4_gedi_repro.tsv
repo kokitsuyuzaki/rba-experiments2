@@ -1,0 +1,19 @@
+candidate_id	item	original	reproduced	tolerance	status	note	run_type
+gedi	R1 TF set p<=1e-5 (SuppFig11a), PCA variant i_top500var_wholenorm	14.0	15.0	exact set	superset	extra=ZBTB33; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11b), PCA variant i_top500var_wholenorm	15.0	16.0	exact set	superset	extra=CREB3; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11a), PCA variant ii_top500var_batchnorm	14.0	15.0	exact set	superset	extra=ZBTB33; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11b), PCA variant ii_top500var_batchnorm	15.0	16.0	exact set	superset	extra=CREB3; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11a), PCA variant iii_hvg2000_center	14.0	16.0	exact set	superset	extra=CREB3,NFE2L2; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11b), PCA variant iii_hvg2000_center	15.0	17.0	exact set	superset	extra=CREB3,GATA6; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11a), PCA variant iv_hvg2000_scale	14.0	14.0	exact set	match	extra=; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11b), PCA variant iv_hvg2000_scale	15.0	18.0	exact set	superset	extra=ESRRA,GATA6,TGIF2; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11a), PCA variant v_all_center_irlba	14.0	14.0	exact set	match	extra=; missing=	independent_reimpl
+gedi	R1 TF set p<=1e-5 (SuppFig11b), PCA variant v_all_center_irlba	15.0	17.0	exact set	superset	extra=CREB3,GATA6; missing=	independent_reimpl
+gedi	R2 mlm [decoupler-py 2.1.1] per-TF AUROC (p<=1e-5 TFs) (SuppFig11a_right)	0.8582	0.8514	per-TF |diff|<=0.02	partial: 13/14 TFs within tolerance (outlier GSC)	max|diff|=0.092; within 0.02: 13/14; pearson=0.972	independent_reimpl
+gedi	R2 mlm [decoupler-py 2.1.1] mean AUROC all TFs (p<=1) (SuppFig11a_left_p1)	0.6688	0.659	|diff|<=0.02	reproduced	max|diff|=0.010	independent_reimpl
+gedi	R2 ulm [decoupler-py 2.1.1] per-TF AUROC (p<=1e-5 TFs) (SuppFig11a_right)	0.8424	0.8374	per-TF |diff|<=0.02	partial: 13/14 TFs within tolerance (outlier GSC)	max|diff|=0.082; within 0.02: 13/14; pearson=0.977	independent_reimpl
+gedi	R2 ulm [decoupler-py 2.1.1] mean AUROC all TFs (p<=1) (SuppFig11a_left_p1)	0.7207	0.7051	|diff|<=0.02	reproduced	max|diff|=0.016	independent_reimpl
+gedi	R2 mlm [decoupler-py 2.1.1] per-TF AUROC (p<=1e-5 TFs) (SuppFig11b_right)	0.8447	0.8412	per-TF |diff|<=0.02	partial: 14/15 TFs within tolerance (outlier GSC)	max|diff|=0.064; within 0.02: 14/15; pearson=0.988	independent_reimpl
+gedi	R2 mlm [decoupler-py 2.1.1] mean AUROC all TFs (p<=1) (SuppFig11b_left_p1)	0.6649	0.6554	|diff|<=0.02	reproduced	max|diff|=0.010	independent_reimpl
+gedi	R2 ulm [decoupler-py 2.1.1] per-TF AUROC (p<=1e-5 TFs) (SuppFig11b_right)	0.8268	0.8245	per-TF |diff|<=0.02	partial: 14/15 TFs within tolerance (outlier GSC)	max|diff|=0.056; within 0.02: 14/15; pearson=0.991	independent_reimpl
+gedi	R2 ulm [decoupler-py 2.1.1] mean AUROC all TFs (p<=1) (SuppFig11b_left_p1)	0.7153	0.6967	|diff|<=0.02	reproduced	max|diff|=0.019	independent_reimpl

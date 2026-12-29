@@ -165,3 +165,63 @@ d01_did_ci	[−0.022, 0.153]	p01_overlap_diag_did
 dox_fp_true	0	fingerprint.tsv
 dox_fp_min	99	fingerprint.tsv
 dox_fp_max	137	fingerprint.tsv
+r4_tig_a_m	3.50	r4 C010
+r4_tig_a_o	1.00	r4 C010
+r4_tig_a_n	14	r4 C010
+r4_tig_m_m	7.16	r4 C010
+r4_tig_m_o	3.76	r4 C010
+r4_tig_m_n	25	r4 C010
+r4_min_mcf7_m	0.653	r4 C013
+r4_min_mcf7_o	0.978	r4 C013
+r4_min_mcf7_n	9	r4 C013
+r4_min_k562_m	0.547	r4 C013
+r4_min_k562_o	0.987	r4 C013
+r4_min_k562_n	15	r4 C013
+r4_min_hepg2_m	0.832	r4 C013
+r4_min_hepg2_o	1.000	r4 C013
+r4_min_hepg2_n	2	r4 C013
+r4_min_mcf7_d	−0.325	r4 C013
+r4_min_mcf7_ci	[−0.439, −0.202]	r4 C013
+r4_vip_n	5	r4 C015 recovered
+r4_vip_better	3	r4 C015 VIPER better
+r4_vip_tie	2	r4 C015 ties
+r4_gedi_a_m	0.855	r4 GEDI
+r4_gedi_a_o	0.691	r4 GEDI
+r4_gedi_a_d	+0.164	r4 GEDI
+r4_gedi_a_ci	[0.119, 0.209]	r4 GEDI
+r4_gedi_a_n	14	r4 GEDI
+r4_gedi_b_m	0.844	r4 GEDI
+r4_gedi_b_o	0.707	r4 GEDI
+r4_gedi_b_d	+0.136	r4 GEDI
+r4_gedi_b_ci	[0.078, 0.193]	r4 GEDI
+r4_gedi_b_n	15	r4 GEDI
+r4_gedi_all_m	0.658	r4 GEDI all TFs
+r4_gedi_all_o	0.641	r4 GEDI all TFs
+r4_yeast_del_m	91	r4 Ma&Brent
+r4_yeast_del_o	100	r4 Ma&Brent
+r4_yeast_ind_m	98	r4 Ma&Brent
+r4_yeast_ind_o	100	r4 Ma&Brent
+r4_cel_m	0.701	r4 CelEsT
+r4_cel_o	0.760	r4 CelEsT
+r4_cel_d	−0.059	r4 CelEsT
+r4_cel_ci	[−0.230, 0.123]	r4 CelEsT
+r4_cel_n	31	r4 CelEsT
+r4_lu_bart_d	−0.172	r4 C017
+r4_lu_bart_ci	[−0.260, −0.109]	r4 C017
+r4_lu_chip_d	−0.132	r4 C017
+r4_lu_chip_ci	[−0.218, −0.080]	r4 C017
+r4_lu_lisa_d	−0.169	r4 C017
+r4_lu_lisa_ci	[−0.258, −0.106]	r4 C017
+r4_trapt_d	+0.063	r4 TRAPT primary
+r4_trapt_ci	[0.040, 0.097]	r4 TRAPT primary
+r4_trapt_opt_d	−0.215	r4 TRAPT measured-only
+r4_trapt_opt_ci	[−0.299, −0.146]	r4 TRAPT measured-only
+r4_bart_m	29.4	r4 BARTweb
+r4_bart_lo	22.0	r4 BARTweb conservative
+r4_bart_hi	40.4	r4 BARTweb optimistic
+r4_bit_o	0.715	r4 C020 own pooled
+r4_bit_m1	0.575	r4 C020 reported
+r4_bit_m2	0.581	r4 C020 reported
+r4_new_tig	7	r4_overlap_summary
+r4_new_vip	1	r4_overlap_summary
+r4_new_reg	4	r4_overlap_summary

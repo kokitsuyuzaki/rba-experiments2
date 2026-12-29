@@ -1,0 +1,24 @@
+item	original	reproduced	tolerance	status	run_type	notes
+decoupleR delta ELK1 (Fig.S6A)	-0.57	-0.5653	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR delta IRF1 (Fig.S6A)	-0.13	-0.1262	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR delta EGR1 (Fig.S6A)	-0.1	-0.0977	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR delta GABPA (Fig.S6A)	0.11	0.1094	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR delta E2F4 (Fig.S6A)	-0.1	-0.1025	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR delta NR2C2 (Fig.S6A)	-0.7	-0.6978	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR delta CREB1 (Fig.S6A)	-0.26	-0.2613	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR delta ELF1 (Fig.S6A)	-0.06	-0.0566	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR delta ETS1 (Fig.S6A)	0.03	0.0296	abs<=0.02 (2-dec print)	reproduced	independent_reimpl	ULM, CollecTRI (repo prior), tmin=5, decoupler 2.1.1, X of pertpy dixit_2016
+decoupleR LFC ELK1 (Fig.S6B)	-0.98	-0.9828	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+decoupleR LFC IRF1 (Fig.S6B)	0.12	0.1232	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+decoupleR LFC EGR1 (Fig.S6B)	-0.47	-0.4674	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+decoupleR LFC GABPA (Fig.S6B)	0.07	0.0718	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+decoupleR LFC E2F4 (Fig.S6B)	-0.03	-0.0307	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+decoupleR LFC NR2C2 (Fig.S6B)	-0.54	-0.538	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+decoupleR LFC CREB1 (Fig.S6B)	-0.11	-0.1137	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+decoupleR LFC ELF1 (Fig.S6B)	0.09	0.0926	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+decoupleR LFC ETS1 (Fig.S6B)	0.07	0.0729	abs<=0.02	reproduced	independent_reimpl	LFC = log2(mean_KD/mean_ctrl) of activity (ratio of two negative means for IRF1, ELF1)
+cells post-QC (Table S2)	9439	9439.0	exact	reproduced	official_rerun	notebook Data_Preparation cells 20-22 logic; 561 double-KD + 8,878 'control'
+genes post-QC (Table S2)	18531	18531.0	exact	reproduced	official_rerun	filters are no-ops (min n_genes 620, min n_cells 20)
+TFs retained (Table S2)	241	357.0	exact	not_reproduced	independent_reimpl	adapt_prior_and_data rule (min_targets=10 on weight sums) with repo CollecTRI; prior version used in paper unconfirmed
+targets retained (Table S2)	4213	4306.0	exact	not_reproduced	independent_reimpl	as above
+TFs in Fig.3B	10 in text / 9 in figure	9.0	exact	reconciled	official_rerun	YY1 lost: guide sgYY1_10 parsed as 'YY10' -> 'YY10+YY1' labelled mixed (18 cells)

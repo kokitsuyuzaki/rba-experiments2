@@ -1,0 +1,10 @@
+# Round 4 (regenrich): RegEnrich closest to the version used by Tao et al. 2022 (v0.99.14, R 4.0.1)
+name: rba2-regenrich
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.0
+  - bioconductor-regenrich=1.0.1
+  - bioconductor-limma
+  - r-wgcna

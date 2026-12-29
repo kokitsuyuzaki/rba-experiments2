@@ -1,0 +1,6 @@
+candidate_id	figure_panel	source_study	accession	samples_or_cells	control	tf	perturbation_type	timepoint	contrast_id	cell_line	notes
+regenrich	Table1	GSE19114 (PMID20032975)	GSE19114	BTIC 11 STAT3 / 11 CEBPB / 11 STAT3+CEBPB shRNA (44 samples incl. NT)	11 BTIC NT	STAT3;CEBPB	shRNA	72h	GSE19114.BTIC.{STAT3,CEBPB,STAT3_CEBPB}	BTIC	C012 uses GSE19114 FOSL2 (SNB19, different contrast)
+regenrich	Table1	GSE19114 (PMID20032975)	GSE19114	GSM473827-29 STAT3, GSM473830-32 CEBPB, GSM473833-35 double	GSM473824-26 NT (same chip)	STAT3;CEBPB	shRNA	72h	GSE19114.SNB19.third.{STAT3,CEBPB,STAT3_CEBPB}	SNB19	overlaps C015 STAT3 (same STAT3 samples)
+regenrich	Table1	GSE17172 (PMID20531406)	GSE17172	GSM429557-59 FOXM1 (MAS5); network on all 9 incl. MYB	GSM429563-65 NT	FOXM1	shRNA	24h	FOXM1.GSE17172	ST486	C015, 07 B1, C012; MYB contrast excluded from Table1
+regenrich	Table1	GSE2350 (PMID15778709 series)	GSE2350	GSM476225-28 siBCL6	GSM476221-24 siCTR	BCL6	siRNA (lentiviral)	NA	BCL6.GSE2350.Ramos	Ramos	different cell line/experiment from GSE45838
+regenrich	Table1	GSE51978 (PMID24335960)	GSE51978	GSM1256618-20 day5, GSM1256621-23 day10 (inducible shRNA)	GSM1256615-17 uninduced	CHAF1A	inducible shRNA	day5;day10	CHAF1A.GSE51978.{d5,d10}	IMR32	CHAF1A is a chromatin assembly factor (non-TF regulator)

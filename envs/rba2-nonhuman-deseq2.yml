@@ -1,0 +1,8 @@
+# R environment for r4 nonhuman (CelEsT additional condition): DESeq2 Wald statistics from GEO-supplied counts
+name: rba2-nonhuman-deseq2
+channels: [conda-forge, bioconda]
+dependencies:
+  - r-base=4.4
+  - bioconductor-deseq2
+  - r-data.table
+  - r-readxl

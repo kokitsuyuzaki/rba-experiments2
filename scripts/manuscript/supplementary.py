@@ -1,4 +1,4 @@
-"""Write Additional file 1 (Supplementary Tables S1-S5) as one XLSX workbook.
+"""Write Additional file 1 (Supplementary Tables S1-S6) as one XLSX workbook.
 
     /data/conda/envs/rba2-dcp/bin/python scripts/manuscript/supplementary.py
 Each sheet is a copy of a result table in results/tables/, with a title row and the column dictionary note.
@@ -21,10 +21,15 @@ SHEETS = [("S1", T / "reproduction.tsv", "Reproduced values against reported val
           ("S4a", T / "p01_participation.tsv", "Zhu benchmark: participation of evaluated cells in network fitting, by method"),
           ("S4b", T / "p01_composition_v2.tsv", "Zhu benchmark: perturbed-cell composition against performance and gains, with three resampling schemes"),
           ("S4c", T / "p01_overlap_swap.tsv", "TP53 knockdown (doxorubicin): AUROC on cells used and not used in fitting"),
-          ("S5", T / "manuscript_values.tsv", "Every number quoted in the manuscript, with its source table")]
+          ("S5a", ROOT / "docs/search_round4_selfmrna.tsv", "Further published benchmarks: search record (dates, sources, queries, decisions and reasons)"),
+          ("S5b", T / "r4_primary.tsv", "Further published benchmarks: pre-specified primary comparisons"),
+          ("S5c", T / "r4_selfmrna_all.tsv", "Further published benchmarks: all comparisons, with class, reproduction status and denominators"),
+          ("S5d", T / "r4_overlap_summary.tsv", "Further published benchmarks: TF-series pairs shared with or new to the first eight studies"),
+          ("S5e", T / "r4_overlap_map.tsv", "Further published benchmarks: evaluation units and their sources"),
+          ("S6", T / "manuscript_values.tsv", "Every number quoted in the manuscript, with its source table")]
 wb = Workbook(); wb.remove(wb.active)
 readme = wb.create_sheet("README")
-readme.append(["Additional file 1. Supplementary Tables S1-S5 for 'Does Inferred Transcription Factor Activity Beat the Transcription Factor's Own mRNA?'."]); readme["A1"].font = Font(bold=True)
+readme.append(["Additional file 1. Supplementary Tables S1-S6 for 'Does Inferred Transcription Factor Activity Beat the Transcription Factor's Own mRNA?'."]); readme["A1"].font = Font(bold=True)
 readme.append(["Column definitions: results/tables/README.md in https://github.com/kokitsuyuzaki/rba-experiments2. Unknown values are left as recorded (never set to zero); NA means not estimable. Differences are method minus own-mRNA baseline."])
 readme.append([])
 for s, f, d in SHEETS: readme.append([f"Table {s}", d])

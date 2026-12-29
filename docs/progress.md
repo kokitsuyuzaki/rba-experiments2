@@ -49,7 +49,13 @@
 - 原稿 v2（白紙から）: `manuscript/src/RBA2_{EN,JA}.md`、図4枚（`scripts/manuscript/figures.py`）、`ms_values.py` 書き換え、補足表 S1–S5。旧稿は `manuscript/archive/v1_leakage_eed0a81/`。
 - 未記入プレースホルダ: `<<REP04>> <<T1_04>> <<T2_04>> <<BULLET04>> <<METH04>> <<SWAP>>` と `n_added`/`n_beats`（04 の結果後に確定）。
 
+## 第4ラウンド（2026-12-29、自己mRNA比較を既報へ拡張）
+- 事前指定 `docs/r4_prespec/`、共通関数 `scripts/rba2/selfmrna.py` とテスト `tests/test_selfmrna_common.py`。候補ごとの監査記録 `docs/audits/r4_*.md`、表 `results/tables/r4_*`、統合 `r4_selfmrna_all.tsv`・`r4_primary.tsv`・`r4_overlap_*.tsv`、検索記録 `docs/search_round4_selfmrna.tsv`。
+- 直接（ヒト）: TIGER（ベースライン上位、区間なし）、細胞株別レギュロン（MCF7 でベースライン優位。02 の部分集合）、VIPER（6 中 5 実験、手法が上位か同順位）、GEDI（手法優位、区間あり）、RegEnrich（2 実験、自身の発現項だけで同等以上）。
+- 事前の判定規則による集計（ヒト 5 件）: ベースライン優位 3（TIGER・細胞株別レギュロン・RegEnrich）、手法優位 1（GEDI、補足図のみ）、判定できず 1（VIPER: 3 上位・2 同順位で「全実験で上位」を満たさない）。本文の図表に限ると 3 対 0。
+- 比較不能・補足: BITFAM（再実行 >12 h）、scRegulate（共通指標なし）、CelEsT・マウス（復元不能）、NeighbourNet（著者が比較済み）、REGA-perturb（未査読、別表）。入力違い: Lu（ベースライン優位）、BARTweb（判定できず）、TRAPT（未測定候補の置き方に依存）。酵母: ベースライン上位（区間なし）。
+- 原稿: 結果 7 節、表 3、図 5、方法・考察・限界・結論・要旨に追記。補足表 S5（第4ラウンド）と S6（数値一覧）を入れ替え。
+
 ## 次の作業
-- 済（2026-12-28）: 04 監査完了（ガイド選別は Table S1 139/139 一致、評価細胞集合は不一致 8,230 vs 4,325、metaTF は公表値との部分比較）。件数規則を確定（追加 6 件、上回り 5 件、05 除外で 5 件中 4 件。amendments に記録）。EN/JA 改稿、図2に 04 行、補足表 S1b/S1c/S3e/S3f 追加、表を分割せず表題を表と同じページに置く組版。
-1. 02 区間（`p02_selfmrna_boot.tsv`）とモデルB（`DONE_modelB`）の完了後に `ms_values.py`・`figures.py`・`build.py` を再実行し、本文 `<<SWAP>>` と `phase_decision.md` の入替行を埋める。モデルBが終わらなければ「入替は未完了」と書く。
-2. 全ページ目視、最終報告。commit/push はユーザー指示まで行わない。
+1. 初見読者・数値検証の指摘を反映し、全ページ目視。
+2. 著者確認（commit/push は指示があるまで行わない）。

@@ -222,6 +222,61 @@ def fig4(lang):
     ax.set_ylabel(t("cauroc", lang)); clean(ax); ptitle(ax, "c", t("f4c", lang))
     save(fig, "fig4", lang)
 
+# ---------------- Fig 5: round 4, further published benchmarks ----------------
+F5 = pd.read_csv(PD / "ms_fig5_r4.tsv", sep="\t")
+F5C = {"TIGER (Chen 2024)": ("#257de0", "o", "TIGER"), "Cell-line regulons (Minaeva 2025)": ("#f47230", "o", "Cell-line regulons"),
+       "VIPER (Alvarez 2016)": ("#00a383", "o", "VIPER"), "GEDI (Madrigal 2024)": ("#d6559a", "o", "GEDI"),
+       "RegEnrich (Tao 2022)": ("#6a4ce2", "s", "RegEnrich"), "Ma & Brent 2021 (yeast)": ("#008a17", "o", "Yeast networks"),
+       "Lu 2024": ("#ec4647", "o", "Lu benchmark"), "TRAPT (Zhang 2025)": ("#f2a600", "D", "TRAPT")}
+F5JA = {"TIGER": "TIGER", "Cell-line regulons": "細胞株別レギュロン", "VIPER": "VIPER", "GEDI": "GEDI", "RegEnrich": "RegEnrich",
+        "Yeast networks": "酵母のネットワーク", "Lu benchmark": "Lu のベンチマーク", "TRAPT": "TRAPT"}
+F5P = [  # (letter, filter, title en, title ja, axis en, axis ja, log, rank-like)
+ ("a", lambda d: d.label.str.startswith("M2Kb"), "Regulons, MC-AUPRC", "レギュロン、MC-AUPRC", "MC-AUPRC", "MC-AUPRC", False, False),
+ ("b", lambda d: d.label.str.startswith("GEDI"), "GEDI, cell AUROC", "GEDI、細胞AUROC", "AUROC", "AUROC", False, False),
+ ("c", lambda d: d.label.str.startswith("TIGER"), "TIGER, mean rank", "TIGER、平均順位", "mean rank (1 = best)", "平均順位（1 が最良）", False, True),
+ ("d", lambda d: d.label.str.startswith(("VIPER", "RegEnrich")), "VIPER, RegEnrich, rank", "VIPER・RegEnrich、順位", "rank (1 = best)", "順位（1 が最良）", True, True),
+ ("e", lambda d: d.group == "nonhuman", "Yeast, percentile", "酵母、パーセンタイル", "rank percentile (100 = best)", "順位のパーセンタイル（100 が最良）", False, False),
+ ("f", lambda d: d.group == "different_input", "Gene-set input, MRR", "遺伝子集合入力、MRR", "MRR (Lu: MRR@100)", "MRR（Lu：MRR@100）", False, False)]
+F5L = {"en": ("Own-mRNA baseline", "Method promoted by the study", "points above the line: method better", "points below the line: method better"),
+       "ja": ("自身のmRNAによるベースライン", "研究が優位と主張した手法", "線より上：手法のほうが良い", "線より下：手法のほうが良い")}
+def f5tag(r, lang):
+    l = r.label
+    if l.startswith(("M2Kb", "TIGER")): return l.split(", ")[1]
+    if l.startswith("GEDI"): return ("batch 1→2" if lang == "en" else "バッチ1→2") if "11a" in str(r.figure_panel) else ("batch 2→1" if lang == "en" else "バッチ2→1")
+    if l.startswith("DE-PC"): return ("deletion" if lang == "en" else "欠失") if "deletion" in l else ("induction" if lang == "en" else "誘導")
+    if r.group == "different_input": return l.split(" (")[0]
+    return ""
+def fig5(lang):
+    style(lang); fig, axs = plt.subplots(2, 3, figsize=(7.2, 5.2)); E = lang == "en"
+    for ax, (let, flt, te, tj, ae, aj, lg, rk) in zip(axs.flat, F5P):
+        d = F5[flt(F5) & F5.own_value.notna() & F5.method_value.notna()].copy()
+        x, y = d.own_value.values, d.method_value.values
+        lo, hi = min(x.min(), y.min()), max(x.max(), y.max())
+        if lg: lo, hi = 0.7, hi * 1.5
+        else: pad = (hi - lo) * 0.15 + 1e-9; lo, hi = lo - pad, hi + pad
+        ax.plot([lo, hi], [lo, hi], color=GRID, lw=0.9, zorder=0)
+        seen = {}
+        for _, r in d.iterrows():
+            c, mk, _n = F5C[r.paper_short]; xx, yy = r.own_value, r.method_value
+            k = (round(xx, 3), round(yy, 3)); n = seen.get(k, 0); seen[k] = n + 1
+            if lg and n: xx, yy = xx * (1 + 0.09 * n), yy * (1 + 0.09 * n)
+            ax.scatter(xx, yy, s=24, marker=mk, facecolor=c if n == 0 else "white", edgecolor=c, lw=1.0, zorder=3)
+            tg = f5tag(r, lang)
+            OFF = {"batch 2→1": (5, -8), "バッチ2→1": (5, -8), "ChIP-Atlas": (-30, -10), "Lisa": (4, -10), "BART": (4, 4), "MCF7": (-24, -9)}
+            if tg: ax.annotate(tg, (xx, yy), xytext=OFF.get(tg, (4, 3)), textcoords="offset points", fontsize=5.5, color=INK2)
+        if lg: ax.set_xscale("log"); ax.set_yscale("log")
+        ax.set_xlim(lo, hi); ax.set_ylim(lo, hi); ax.set_aspect("equal", adjustable="box"); clean(ax)
+        ptitle(ax, let, te if E else tj); ax.set_xlabel(ae if E else aj, fontsize=7); ax.set_ylabel(ae if E else aj, fontsize=7)
+        fx = [(ax.transAxes.inverted().transform(ax.transData.transform((u, v)))) for u, v in zip(x, y)]
+        corners = [(0.03, 0.97, "left", "top"), (0.97, 0.03, "right", "bottom"), (0.03, 0.03, "left", "bottom"), (0.97, 0.97, "right", "top")]
+        def busy(cx, cy): return sum(1 for u, v in fx if abs(u - cx) < 0.55 and abs(v - cy) < 0.22)
+        cx, cy, ha, va = min(corners, key=lambda c: busy(c[0], c[1]))
+        ax.text(cx, cy, F5L[lang][3] if rk else F5L[lang][2], transform=ax.transAxes, fontsize=6, color=INK2, ha=ha, va=va)
+    h = [plt.Line2D([], [], marker=mk, ls="", color=c, label=(n if E else F5JA[n])) for c, mk, n in F5C.values()]
+    fig.legend(handles=h, loc="lower center", ncol=4, frameon=False, fontsize=6.5, bbox_to_anchor=(0.5, 0.0))
+    fig.supxlabel(F5L[lang][0], fontsize=FS, color=INK2, y=0.085); fig.supylabel(F5L[lang][1], fontsize=FS, color=INK2)
+    fig.tight_layout(rect=(0.02, 0.1, 1, 1), w_pad=1.2, h_pad=1.0); save(fig, "fig5", lang)
+
 for lang in ["en", "ja"]:
-    fig1(lang); fig2(lang); fig3(lang); fig4(lang)
+    fig1(lang); fig2(lang); fig3(lang); fig4(lang); fig5(lang)
 print("figures written to", OUT)

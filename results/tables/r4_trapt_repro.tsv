@@ -1,0 +1,17 @@
+candidate_id	figure_panel	method	metric	reported	reproduced	tolerance	status	source	run_type
+trapt	Fig. 2a (TF)	TRAPT	mrr	0.067	0.0671493421059921	0.0005	match	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	TRAPT	top10		88.0	0.0	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	TRAPT	auc	0.643	0.643	0.0005	match	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	Lisa	mrr	0.057	0.0572419056772345	0.0005	match	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	Lisa	top10		78.0	0.0	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	Lisa	auc		0.578	0.0005	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	BART	mrr	0.038	0.0381581057634917	0.0005	match	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	BART	top10		47.0	0.0	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	BART	auc		0.351	0.0005	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	i-cisTarget	mrr		0.0226562349765174	0.0005	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	i-cisTarget	top10		29.0	0.0	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	i-cisTarget	auc		0.177	0.0005	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	ChEA3	mrr		0.0055557402833727	0.0005	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	ChEA3	top10		6.0	0.0	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	ChEA3	auc		0.019	0.0005	not_reported_in_text	Supplementary Data 6 + Source Data Fig 2a-c (per-method multisets identical)	reaggregated_author_output
+trapt	Fig. 2a (TF)	TRAPT vs Lisa	top10 ratio	1.13	1.128	0.005	match	text: 13% more top-10 TFs than Lisa (88/78)	reaggregated_author_output

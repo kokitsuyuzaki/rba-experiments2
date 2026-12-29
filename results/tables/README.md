@@ -74,3 +74,91 @@ Differences are always method − own-mRNA baseline. `run_type` is `additional_c
 | `p08_selfmrna.tsv` | `scripts/p08/selfmrna.py` (run `r08_selfmrna_v1`) | 08 RNA benchmark: per statistic AUROC with decoupleRBench `calc_curve` re-implemented (abs score, filter_tn, 100 negative down-samplings, seed 420); official values alongside; GSE cluster bootstrap (B=1000) of method − own. |
 | `selfmrna_summary.tsv` | `scripts/analysis/selfmrna_summary.py` | One row per paper × panel × metric × method: method value, own-mRNA value, difference, CI and its unit, denominators, rank without/with own-mRNA, own-mRNA selection note, whether the study had compared it. |
 | `selfmrna_candidates_removed.tsv` | inline script (2026-12-28, from run summaries) | Per study/panel: candidates (or entries) removed because the own gene was not measured; for 05 the fraction of missing own-mRNA entries. |
+
+## Round 4: further published benchmarks (2026-12-29)
+
+Merged from the README fragments in `docs/audits/r4_*.md` (each fragment's wording kept). Rules: `docs/r4_prespec/README.md`.
+
+| Table | Producer | Contents |
+|---|---|---|
+| `r4_selfmrna_all.tsv` | `scripts/analysis/r4_merge.py` | All `r4_<ID>_selfmrna.tsv` rows stacked, with `source_file` and `verdict` (method ahead / baseline ahead / not resolved when an interval exists; otherwise direction without interval). |
+| `r4_overlap_map.tsv` | `r4_merge.py`, `r4_overlap_existing.py` | All `r4_<ID>_sources.tsv` rows; `overlap_key`, `n_candidates_sharing`, `gse`, `vs_first_round` (existing / new / unknown: TF × GEO series against DoRothEA B1, decoupleR RNA set, all KnockTF v1 profiles, GSE127202, GSE90063). |
+| `r4_overlap_summary.tsv` | `scripts/analysis/r4_overlap_existing.py` | Per candidate: counts of TF–series pairs existing / new / unknown, number of source series and of new series. |
+| `r4_primary.tsv` | `scripts/analysis/r4_primary.py` | Pre-specified primary comparison rows per candidate (from `docs/r4_prespec/<ID>.md`), with `label`, `group` (direct / nonhuman / nonhuman_additional / different_input) and `verdict`. Also written to `results/plot_data/ms_fig5_r4.tsv`. |
+
+### From `docs/audits/r4_bartweb.md`
+- `r4_bartweb_selfmrna.tsv`: Common columns. metric = true prediction rate (combined criterion, or top % only). method_value is filled only with the value reported in Fig. 3A (104/354); all others are NaN. diff/ci are all NaN (aggregate_only). The reference interval for the own-mRNA baseline is in notes.
+- `r4_bartweb_repro.tsv`: Reproduction of the 512/354 selection, and a record that the method values cannot be recovered.
+- `r4_bartweb_sources.tsv`: Correspondence table for the 512 experiments.
+
+### From `docs/audits/r4_c010.md`
+- `r4_c010_selfmrna.tsv`: Mean ranks per method and for the own-mRNA baseline, and mean differences, in C010 (TIGER) Fig. 3a/3b (round-4 common columns). figure_panel: Fig3a, Fig3b,
+  Fig3a+3b (pooled), Fig3b_S2 (07 B1 overlap excluded), Fig3b_S1 (additional condition with the authors' own-expression filter removed). ci_lo/ci_hi are NA because there is only one source study.
+- `r4_c010_repro.tsv`: Reproduction of the input matrix and VIPER, and check of the Wilcoxon stars in Fig. 3 (candidate_id, figure_panel, item, original, reproduced, tolerance, status).
+- `r4_c010_sources.tsv`: GEO samples (GSM), controls, TF, perturbation type and overlap notes per evaluation unit (round-4 common columns).
+- `results/plot_data/r4_c010_unit_ranks.tsv`: Per unit × method: rank of the perturbed TF (method_rank), own-mRNA rank (own_rank), difference, number of candidates k, 07 B1 overlap flag.
+
+### From `docs/audits/r4_c013.md`
+- `results/tables/r4_c013_selfmrna.tsv` — C013 (Minaeva 2025 Fig. 2C): MC-AUPRC/MC-AUROC (mean of 1000 iterations) of consensus and of the own-mRNA baseline per cell line × condition (authors_selection / selection_removed / excluded_only) × regulon.
+  Common columns follow the round-4 format. `notes` records comparison (primary / secondary_top / secondary_selection_removed / other / all_method_common), the condition, the cell line, the value on the original set, the number of candidates, the fraction of exact zeros, the sensitivity value with zeros excluded, and intervals at the ENCSR/GSE unit level.
+  `ci_lo/ci_hi` are paired bootstrap intervals over source-study units (PMID; ENCODE counts as one source) (NA with fewer than 5 units). `CollecTri_z8192729` is sensitivity analysis (d).
+- `results/tables/r4_c013_repro.tsv` — For the 9 regulons × 3 cell lines × 4 metrics of Fig. 2C: value in the authors' distributed table, value in the main text, official-code re-run, re-implementation, difference, tolerance (0.005) and status.
+- `results/tables/r4_c013_sources.tsv` — Correspondence table for the 364 KnockTF experiments in the 3 cell lines (DataSet ID, GSE/ENCSR, TF, perturbation method). `notes` records the original selection, membership in 02's 388/279, whether the experiment was evaluated in C013, the check against the KnockTF 2.0 web table, and the source key for resampling.
+- `results/plot_data/r4_c013_per_unit.tsv` — Source-study-pooled MC metrics for the primary and secondary comparisons (unit_type=source_study_pooled) and the per-experiment scaled rank of the perturbed TF (unit_type=experiment_scaled_rank, 1 = top).
+
+### From `docs/audits/r4_c015.md`
+- `r4_c015_selfmrna.tsv`: Per-experiment ranks for C015 (VIPER). method_value = rank reported in Supplementary Tables 2/3, own_value = rank-equivalent value for the own-mRNA baseline (converted to the number of candidates N_orig), diff = own − method (positive = method ranks higher). Includes rows from an approximate re-run with bcellViper.
+- `r4_c015_repro.tsv`: Original vs recomputed values for the DEG counts and msVIPER ranks in Table 2.
+- `r4_c015_sources.tsv`: Sources, GSM and controls of the 6 experiments (for the overlap map).
+- `results/plot_data/r4_c015_sensitivity.tsv`: Own-mRNA ranks for all combinations of design, normalization, probe aggregation, candidate set and direction.
+
+### From `docs/audits/r4_c017.md`
+- `r4_c017_selfmrna.tsv`: Common columns. metric = mrr100/mrr10/mrr50/hit10/hit50/hit100/top1pct/top5pct/top10pct/scaled_rank (mean of per-experiment values).
+  notes records the baseline type (own |Log2FC|, −Log2FC, set membership), the candidate set (method-specific reduced set / common set of the 3 methods), and the marker PRIMARY for the primary comparison. G in figure_panel is the size of the method's input set.
+- `r4_c017_repro.tsv`: Values read from Fig. 6 and re-aggregated values (Top-K counts, Top %, Hit@10, MRR@10).
+- `r4_c017_sources.tsv`: Correspondence table for the 570 experiments (Sample_ID, GSE/ENCSR, PMID, ID in 02 format, whether included in 02's selection, duplicates within the same table, ranking column ID).
+
+### From `docs/audits/r4_c018.md`
+- `r4_c018_selfmrna.tsv` — C018 scRegulate Fig. 3B/S6: per-TF reported activity changes (Fig. S6A delta, S6B LFC, text P) alongside own-mRNA on the same 9,439 cells (aggregate_only, diff = NA); decoupleR ULM re-implementation vs own-mRNA cell AUROC (direct_partial_panel, secondary; post-hoc rows with High-MOI controls marked in notes); own-only TF-identification ranks (S4). Common r4 column schema.
+- `r4_c018_repro.tsv` — original vs reproduced values (decoupleR S6A/S6B values, Table S2 cell/gene/TF counts, 10→9 TF reconciliation), tolerance and status.
+- `r4_c018_sources.tsv` — overlap map rows (GSE90063 GSM per group and screen; overlap notes for papers 03 and 01).
+- `results/plot_data/r4_c018_per_tf.tsv` — per-TF own-mRNA delta/LFC/P/AUROC with reported scRegulate and decoupleR values and decoupleR re-implementation AUROC/P.
+
+### From `docs/audits/r4_c020.md`
+- `results/tables/r4_c020_selfmrna.tsv`: Round-4 common columns. C020 has only aggregate_only rows (method_value = value reported in the original paper, own_value = own-mRNA baseline on the 03 matrix, diff/CI empty).
+- `results/tables/r4_c020_repro.tsv`: Original and reproduced values. BITFAM and SCENIC were not reproduced (not_attempted_compute). Includes the check of the data description (numbers of cells, genes and TFs).
+- `results/tables/r4_c020_sources.tsv`: Overlap table (one row per TF contrast).
+
+### From `docs/audits/r4_gedi.md`
+- `results/tables/r4_gedi_selfmrna.tsv`: Round-4 common columns. Primary rows = GEDI hyperellipsoid (run_type reported, Source Data) vs the own-mRNA baseline in the right-hand panels of Supplementary Fig. 11a/11b (p ≤ 1e-5),
+  direct_partial_panel. Also includes rows for the other 9 methods, rows combining both directions, rows for all TFs (aggregate_only), and rows for re-implemented ulm/mlm vs own-mRNA (independent_reimpl, additional).
+- `results/tables/r4_gedi_repro.tsv`: R1 (TF selection, per PCA setting) and R2 (per-TF and mean AUROC of the re-implemented decoupler methods vs the original).
+- `results/tables/r4_gedi_sources.tsv`: Overlap table (one row per panel × TF contrast; cell overlap with 01 and 04 in notes).
+- `results/plot_data/r4_gedi_threshold_curve.tsv`: Original-paper means per threshold (two GEDI variants, ulm, top-ranked method), and means of own-mRNA and re-implemented ulm on the reproduced TF set.
+
+### From `docs/audits/r4_nonhuman.md`
+- `r4_nonhuman_{mabrent,celest,hollandmouse}_selfmrna.tsv`: Round-4 common columns (candidate_id … notes). Non-human candidates, tabulated separately. celest rows with run_type=additional_condition use a substitute input based on GEO submission counts and are not included in the denominator of the direct comparison (comparison_class=not_recoverable). stratum is the part inside [ ] in figure_panel (all / LoF_mutant / LoF_RNAi / OE). For mabrent, diff is a difference in percentile points (method − own) or a difference in proportions.
+- `r4_nonhuman_{...}_repro.tsv`: original_value, reproduced_value, abs_diff, tolerance, within_tolerance, run_type, notes.
+- `r4_nonhuman_{...}_sources.tsv`: For the overlap map (candidate_id, figure_panel, source_study, accession, samples_or_cells, control, tf, perturbation_type, timepoint, contrast_id, cell_line, notes). For hollandmouse, all 458 CREEDS candidates are listed (which of them were used in Fig.3 is unknown).
+- `results/plot_data/r4_nonhuman_mabrent_per_tf.tsv`: Method and own rank percentiles, direction, and own log2FC for 400 units (8 sets × 50 TFs).
+- `results/plot_data/r4_nonhuman_celest_per_experiment.tsv`: Scaled ranks (mlm/ulm/wsum/own), own DE stat (after sign flip for OE), and stratum for 31 experiments.
+
+### From `docs/audits/r4_regenrich.md`
+- `r4_regenrich_selfmrna.tsv`: RegEnrich. (a) In the 2 recomputed experiments (plus the additional MYB), method = sum (Eq. 6) or the enrichment term only, own = own-DE term only. All use the same candidate set.
+  (b) For all 12 ground truths, method = rank reported in Table 1 / Supplementary Table 2, own = own-DE rank among the default regulators (approximate). diff = own − method (positive = method ranks higher).
+- `r4_regenrich_repro.tsv`: Original vs recomputed values for the FOXM1/BCL6 ranks in Table 1.
+- `r4_regenrich_sources.tsv`: Samples, controls and contrasts of the 4 GEO series.
+- `results/plot_data/r4_regenrich_variants.tsv`: Ranks, numbers of candidates and diagnostics (number of cases with NA enrichment p, number stuck at the lower bound) for the 3 variants.
+
+### From `docs/audits/r4_search4.md`
+- `docs/search_round4_selfmrna.tsv`: Round-4 search log. Columns: search_date, source, query, n_hits_examined, candidate_id, citation, doi, figure_panel, url, first_decision, reason.
+  - Rows whose `candidate_id` starts with `Q-` are search-record rows (first_decision = `query_record`).
+  - All other rows are candidate rows, and first_decision is one of include / exclude / already_compared / different_input / supplementary / unresolved.
+  - For registered candidates, the responsible ID is written in reason.
+- `docs/search_round4_selfmrna_preprints.tsv`: Candidates not yet peer reviewed (REGA-perturb). The columns above plus review_status, metric_direction_rule, fixed_direction_available, per_unit_values_available.
+
+### From `docs/audits/r4_trapt.md`
+- `r4_trapt_selfmrna.tsv`: Common columns. metric = "MRR (rank<=1500)" or "top-10 rate"; eval_unit = gene set (experiment × up/down) or experiment. own_value depends on the rank type given in notes (conservative bound / optimistic bound / post hoc proportional conversion).
+- `r4_trapt_repro.tsv`: Reported and re-aggregated values for the Fig. 2a TF panel.
+- `r4_trapt_sources.tsv`: Correspondence table for the 570 experiments (KnockTF v1 Sample_ID, GSE/ENCSR, PMID, ID in 02 format, whether in the TF panel).
+

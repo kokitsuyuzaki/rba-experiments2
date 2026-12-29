@@ -16,7 +16,7 @@ import json, re, subprocess, sys, pathlib, collections
 ROOT = pathlib.Path(__file__).resolve().parents[2]; MS = ROOT / "manuscript"; SRC = MS / "src"; B = MS / "build"; OUT = MS / "review"
 DOC = "/data/conda/envs/rba2-doc/bin"; FONT_DIR = "/data/rba/fonts"
 NUM = json.loads((B / "numbers.json").read_text())
-NFIG = 4
+NFIG = 5
 errors = []
 
 def sub(text, where):
