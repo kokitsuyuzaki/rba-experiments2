@@ -142,6 +142,13 @@ s04_nr_ci	[−0.048, −0.001]	p04 secondary
 s04_nr_n	40	p04 secondary
 s04_cells	8,230	p04_cellset_summary primary
 s04_cells_pub	4,325	paper
+rep01dcp_n	136	p01_dox_dcp_rerun comparable rows (of 144)
+rep01dcp_within	134	p01_dox_dcp_rerun tolerance_0_02 == within
+rep01dcp_auroc_n	34	p01_dox_dcp_rerun cell_auroc rows (all within)
+rep01dcp_ora_col_r	0.622	p01_dox_dcp_rerun ORA_CollecTRI nrank rerun
+rep01dcp_ora_col_a	0.760	p01_dox_dcp_rerun ORA_CollecTRI nrank author
+rep01dcp_ora_tfl_r	0.612	p01_dox_dcp_rerun ORA_TFLink nrank rerun
+rep01dcp_ora_tfl_a	0.757	p01_dox_dcp_rerun ORA_TFLink nrank author
 rep04_n	139	p04_tableS1_repro rows in Table S1
 rep04_match	139	p04_tableS1_repro type_match
 c_min	0.3%	composition

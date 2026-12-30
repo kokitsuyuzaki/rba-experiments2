@@ -154,4 +154,4 @@ for L in ["EN", "JA"]:
     subprocess.run([f"{DOC}/pandoc", *COMMON, *lang, "--pdf-engine=typst", f"--pdf-engine-opt=--font-path={FONT_DIR}",
                     f"--include-in-header={B / ('preamble_' + L.lower() + '.typ')}", "-V", "margin.x=22mm", "-V", "margin.y=22mm",
                     "-V", "fontsize=10pt", "-V", "papersize=a4", "-V", "mainfont=" + ("Libertinus Serif" if L == "EN" else "Noto Sans JP"), "--wrap=none", "-o", str(OUT / f"RBA2_{L}.pdf"), src], check=True, env=env, cwd=MS)
-print("written:", ", ".join(sorted(p.name for p in OUT.glob("RBA2_*.*"))))
+print("written:", ", ".join(sorted(p.name for p in OUT.glob("RBA2_*.*") if p.suffix in (".docx", ".pdf"))), "(the supplementary workbook is written by supplementary.py)")

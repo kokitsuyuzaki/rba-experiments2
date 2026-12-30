@@ -139,6 +139,12 @@ put("s04_dor_n", str(int(r.n_tfs)), "p04")
 r = P4.loc[("secondary", "metaTF_reported")]; put("s04_nr_d", f(r.mean_diff, sign=True), "p04 secondary"); put("s04_nr_ci", ci(r.diff_lo, r.diff_hi), "p04 secondary"); put("s04_nr_n", str(int(r.n_tfs)), "p04 secondary")
 CS = pd.read_csv(T / "p04_cellset_summary.tsv", sep="\t").set_index("set")
 put("s04_cells", f"{int(CS.loc['primary', 'n_cells']):,}", "p04_cellset_summary primary"); put("s04_cells_pub", f"{int(CS.loc['paper_reported', 'n_cells']):,}", "paper")
+DX = pd.read_csv(T / "p01_dox_dcp_rerun.tsv", sep="\t"); DXc = DX[DX.tolerance_0_02 != "not comparable"]
+put("rep01dcp_n", str(len(DXc)), "p01_dox_dcp_rerun comparable rows (of %d)" % len(DX)); put("rep01dcp_within", str(int((DXc.tolerance_0_02 == "within").sum())), "p01_dox_dcp_rerun tolerance_0_02 == within")
+put("rep01dcp_auroc_n", str(int((DXc.metric == "cell_auroc").sum())), "p01_dox_dcp_rerun cell_auroc rows (all within)")
+def dxv(mth, col): return f(DX[(DX.method == mth) & (DX.metric == "nrank")][col].item())
+put("rep01dcp_ora_col_r", dxv("ORA_CollecTRI", "official_rerun_official_eval"), "p01_dox_dcp_rerun ORA_CollecTRI nrank rerun"); put("rep01dcp_ora_col_a", dxv("ORA_CollecTRI", "author_output_csv"), "p01_dox_dcp_rerun ORA_CollecTRI nrank author")
+put("rep01dcp_ora_tfl_r", dxv("ORA_TFLink", "official_rerun_official_eval"), "p01_dox_dcp_rerun ORA_TFLink nrank rerun"); put("rep01dcp_ora_tfl_a", dxv("ORA_TFLink", "author_output_csv"), "p01_dox_dcp_rerun ORA_TFLink nrank author")
 R4 = pd.read_csv(T / "p04_tableS1_repro.tsv", sep="\t"); R4 = R4[R4.in_tableS1 == True]; put("rep04_n", str(len(R4)), "p04_tableS1_repro rows in Table S1")
 put("rep04_match", str(int(R4.type_match.astype(str).str.lower().isin(["true", "1"]).sum())), "p04_tableS1_repro type_match")
 # ---------------- composition and Dox ----------------
